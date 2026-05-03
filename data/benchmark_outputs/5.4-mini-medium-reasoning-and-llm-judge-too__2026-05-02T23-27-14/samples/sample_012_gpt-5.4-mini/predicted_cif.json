@@ -1,0 +1,180 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Robert",
+    "middle_names": null,
+    "last_name": "Henderson",
+    "known_as": "Bob",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Linda",
+    "middle_names": null,
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "Maple Avenue",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Cincinnati",
+    "county": null,
+    "country": "USA",
+    "move_in_date": "2018",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former high school maths teacher",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former admin worker; later part-time at a library",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Social Security",
+      "amount": "$1,780",
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Teacher pension",
+      "amount": "$640",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Social Security",
+      "amount": "$1,240",
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Monthly retirement income is paid mostly into the joint account.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$1,150",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "$165",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Teacher pension",
+      "provider": "Ohio Teachers Retirement System",
+      "value": "$640",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client 1 receives an Ohio Teachers Retirement System pension.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": null,
+      "value": "$8,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Certificate of deposit",
+      "provider": null,
+      "value": "$5,000"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "IRA",
+      "provider": null,
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Joint savings and CD are the main liquid assets; the CD was described as having limited access and maturing in a few months. Client 2 also mentioned a tiny IRA with no amount given.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Managed blood pressure; otherwise no major issues.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is the financial agent for the other."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Minor arthritis in the fingers; otherwise fine.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is the financial agent for the other."
+  },
+  "objectives": "Improve cash flow in a low-risk way while keeping emergency money accessible and not locked up; preserve liquidity and security."
+}

@@ -1,0 +1,190 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Emma",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": "Emma",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": "Dan",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": "24",
+    "street_name": "Blenheim Grove",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Leeds",
+    "county": null,
+    "country": "United Kingdom",
+    "move_in_date": "2021",
+    "previous_addresses": "Previously lived in Beeston."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": null,
+    "occupation": "Assistant Store Manager",
+    "employer": "Marks and Spencer",
+    "employment_started": "About 5 years ago",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Monthly net salary. Occasional overtime and sometimes a small bonus. Workplace pension; contribution possibly around 5-6% via salary sacrifice."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": null,
+    "occupation": "Police Constable",
+    "employer": "West Yorkshire Police",
+    "employment_started": "2016",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Monthly net pay. Occasional overtime and allowances. Defined benefit police pension; no AVCs."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£2,100",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£2,500",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "No other regular income. Occasional overtime only.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "£1,200",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£200",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "£200",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Marks and Spencer",
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": "West Yorkshire Police",
+      "value": null,
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Both clients mentioned possible tiny old pension pots from previous jobs, but providers were uncertain (possibly Legal & General for client1 and Aviva for client2). No AVCs.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Easy-access cash savings",
+      "provider": null,
+      "value": "£8,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": null,
+      "value": "£4,200"
+    }
+  ],
+  "savings_and_investments_notes": "No other investments, bonds, shares, crypto, buy-to-let or workplace share schemes mentioned. Joint savings are accessible to both clients.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build a larger emergency fund, save for a first home deposit over the next 3 to 5 years, and review pension contributions/retirement provision. Preference is to keep deposit money safe and accessible, with only limited risk for long-term pension savings."
+}

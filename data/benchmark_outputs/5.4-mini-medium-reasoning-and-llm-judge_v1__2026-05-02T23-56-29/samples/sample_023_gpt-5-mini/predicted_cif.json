@@ -1,0 +1,188 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Laura",
+    "middle_names": null,
+    "last_name": "Hernandez",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Divorced",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "78212",
+    "house_name_or_number": "412",
+    "street_name": "E Houston",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "San Antonio",
+    "county": null,
+    "country": "US",
+    "move_in_date": "June 2020",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Mateo",
+      "date_of_birth": "2012",
+      "dependent_until": null
+    },
+    {
+      "name": "Isabella",
+      "date_of_birth": "2016",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": "65",
+    "occupation": "Registered nurse",
+    "employer": "St. Luke's Community Hospital",
+    "employment_started": "A few years ago",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Works mostly evenings. Limits overtime because of childcare. Contributes a small pre-tax amount to the workplace 401(k); employer match may be up to 3%."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Take-home pay",
+      "amount": "$3,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child benefit",
+      "amount": "$250",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Monthly income can vary slightly with occasional extra shifts.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "$275",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,150",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "$220",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Renter's insurance",
+        "amount": "$12",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$6,800",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client says there are no other retirement accounts. Contributions are small and pre-tax. Client is unsure of fund choices and would like the 401(k) reviewed. Employer match may be up to 3%.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": null,
+      "value": "$1,200"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "Does not have a will yet.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build an emergency fund of $5,000 within 3 years, reduce debt pressure, and start saving for the children’s education with a flexible option. Also wants help checking the 401(k) match and allocation, reviewing budgeting/cashflow, and exploring low-cost life or income protection."
+}

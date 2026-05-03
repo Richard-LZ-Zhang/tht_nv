@@ -1,0 +1,184 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "A.",
+    "last_name": "Harris",
+    "known_as": "Dave",
+    "pronouns": "he/him",
+    "date_of_birth": "1966-09-14",
+    "place_of_birth": "Bristol",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+44 7789 123456",
+    "email_address": "david.harris@example.co.uk"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Margaret",
+    "middle_names": "",
+    "last_name": "Harris",
+    "known_as": "Maggie",
+    "pronouns": "she/her",
+    "date_of_birth": "1958-03-22",
+    "place_of_birth": "Leicester",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+44 7712 654321",
+    "email_address": "margaret.harris@example.co.uk"
+  },
+  "current_address": {
+    "ownership_status": "Renter",
+    "postcode": "LE3 5QP",
+    "house_name_or_number": "12",
+    "street_name": "Elmwood Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leicester",
+    "county": "Leicestershire",
+    "country": "United Kingdom",
+    "move_in_date": "2021-08-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "AB123456C",
+    "employment_status": "Employed",
+    "desired_retirement_age": "66",
+    "occupation": "Senior Software Engineer",
+    "employer": "Brighton Apps Ltd",
+    "employment_started": "2018-06-11",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "CD987654E",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Former Local Authority Officer",
+    "employer": "Leicestershire County Council (former)",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Receiving state pension and small workplace pension"
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary (net)",
+      "amount": "£2,900",
+      "frequency": "monthly",
+      "net_or_gross": "Net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "State Pension",
+      "amount": "£750",
+      "frequency": "monthly",
+      "net_or_gross": "Net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Workplace pension (small)",
+      "amount": "£220",
+      "frequency": "monthly",
+      "net_or_gross": "Net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Personal loan",
+        "amount": "£150",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "£900",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£140",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution",
+      "provider": "Brighton Apps Pension Scheme",
+      "value": "£28,000",
+      "policy_number": "BA-DC-1123"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace defined benefit (small)",
+      "provider": "Leicestershire Pension Fund",
+      "value": "£14,500",
+      "policy_number": "LCC-DB-0789"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "NatWest",
+      "value": "£3,200"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Mild arthritis, mobile with occasional assistance",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will updated 2019",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Maintain household budget, ensure stable monthly cashflow in retirement, repay small loan and build emergency savings of at least £5,000 over the next 3–5 years."
+}

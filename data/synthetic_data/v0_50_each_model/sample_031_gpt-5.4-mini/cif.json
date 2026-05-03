@@ -1,0 +1,193 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": null,
+    "last_name": "Harris",
+    "known_as": "Dave",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Laura",
+    "middle_names": null,
+    "last_name": "Harris",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": "214",
+    "street_name": "S High St",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Columbus",
+    "county": null,
+    "country": "United States",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Ethan",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": null,
+    "occupation": "Facilities Coordinator",
+    "employer": "State of Ohio Department of Transportation",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": null,
+    "occupation": "Paralegal",
+    "employer": "Miller & Shore Legal Services",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client_1",
+      "name": "Net salary",
+      "amount": "$3,650",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client_2",
+      "name": "Net salary",
+      "amount": "$4,200",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "No other regular income noted.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$385",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$1,650",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and internet",
+        "amount": "$310",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client_1",
+      "plan_type": "401(k)",
+      "provider": null,
+      "value": "$18,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client_2",
+      "plan_type": "401(k)",
+      "provider": null,
+      "value": "$24,300",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Contributions are kept at the minimum needed to secure the employer match.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": null,
+      "value": "$2,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Emergency fund",
+      "provider": null,
+      "value": "$1,100"
+    }
+  ],
+  "savings_and_investments_notes": "They are keen to build a larger buffer while keeping day-to-day bills manageable.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will naming Laura as primary beneficiary.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build a larger emergency buffer while keeping day-to-day bills manageable."
+}

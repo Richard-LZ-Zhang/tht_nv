@@ -1,0 +1,241 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Emily",
+    "middle_names": "Rose",
+    "last_name": "Carter",
+    "known_as": "Emily",
+    "pronouns": "she/her",
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "James",
+    "last_name": "Carter",
+    "known_as": "David",
+    "pronouns": "he/him",
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owner occupied",
+    "postcode": "02118",
+    "house_name_or_number": "84",
+    "street_name": "Bromley Street",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Boston",
+    "county": null,
+    "country": "US",
+    "move_in_date": "2018-06-01",
+    "previous_addresses": "Previously rented in Cambridge."
+  },
+  "dependants": [
+    {
+      "name": "Sophie",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Noah",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": "",
+    "employment_status": null,
+    "desired_retirement_age": "67",
+    "occupation": "Director of Development",
+    "employer": "Harbor Hope Foundation",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Earnings include $148,000 salary plus an average $12,000 bonus."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": "",
+    "employment_status": null,
+    "desired_retirement_age": "65",
+    "occupation": "Partner in Healthcare Litigation",
+    "employer": "Winthrop & Lane LLP",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Earnings include $265,000 salary with about $45,000 annual profit-share bonus income."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$148,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "$12,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$265,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Profit-share bonus",
+      "amount": "$45,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": null,
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property costs",
+        "amount": null,
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": null,
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "IRA",
+      "provider": null,
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": null,
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace pension",
+      "provider": null,
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "IRA",
+      "provider": null,
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Roth IRA",
+      "provider": null,
+      "value": null,
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Both clients are contributing enough to secure full employer matches.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 plan for college costs",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "HSA",
+      "provider": null,
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Liquidity is being maintained for tuition, home upkeep, and David’s irregular bonus timing.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Up to date.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Up to date."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Up to date.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Up to date."
+  },
+  "objectives": "Retire comfortably by age 65 to 67, maintain strong liquidity for tuition and home upkeep, manage David’s irregular bonus timing, and pursue tax-efficient long-term growth."
+}

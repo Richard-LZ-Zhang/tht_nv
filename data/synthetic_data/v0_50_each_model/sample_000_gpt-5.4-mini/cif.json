@@ -1,0 +1,196 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Hannah",
+    "middle_names": "",
+    "last_name": "Bennett",
+    "known_as": "Hannah",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "2022-09-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "",
+    "occupation": "Senior Marketing Manager",
+    "employer": "Lumen Creative Agency Ltd",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "£68,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "£6,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Student loan",
+        "amount": "£220",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£1,650",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£155",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and broadband",
+        "amount": "£180",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Aviva",
+      "value": "£42,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Previous employer pension",
+      "provider": "Legal & General",
+      "value": "£18,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Contributions are via salary sacrifice at 6% personally and 4% from employer.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": "£24,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "",
+      "value": "£31,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings",
+      "provider": "",
+      "value": "£12,000"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Invest more efficiently for long-term goals, buy a home within the next three years, review pension contributions, build a more diversified ISA portfolio, and keep an eye on market volatility."
+}

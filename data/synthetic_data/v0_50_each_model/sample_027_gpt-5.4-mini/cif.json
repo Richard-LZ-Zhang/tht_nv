@@ -1,0 +1,200 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Avery",
+    "middle_names": "Jordan",
+    "last_name": "Whitaker",
+    "known_as": "Avery",
+    "pronouns": "she/her",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owns with mortgage",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Francisco",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "62",
+    "occupation": "Creative Director and Brand Consultant",
+    "employer": "Whitaker Brand Studio LLC",
+    "employment_started": "2017",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Income includes consulting and retainer fees, dividends, and short-term rental income. Earnings can fluctuate year to year."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Consulting and retainer fees",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Short-term rental income",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Income is diversified across consulting, investments, and property holdings.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Investment property mortgage",
+        "amount": "",
+        "frequency": "",
+        "priority": "essential",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Primary residence mortgage",
+        "amount": "",
+        "frequency": "",
+        "priority": "essential",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": []
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SEP IRA",
+      "provider": "Schwab",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Material retirement savings accumulated through self-employment and prior corporate employment.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Municipal bond ladder",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash reserves",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Private equity interest",
+      "provider": "",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "Client holds multiple properties and maintains a diversified investment portfolio with a focus on income and capital preservation.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No known significant health issues.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place; should be reviewed alongside expanding property and investment holdings.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Brother Daniel Whitaker"
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Plan for retirement at 62, streamline assets, and improve tax efficiency for future income and estate planning. She is also looking to simplify her affairs over the next few years."
+}

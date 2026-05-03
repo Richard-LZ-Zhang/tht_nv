@@ -1,0 +1,228 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Aisha",
+    "middle_names": "Maria",
+    "last_name": "Ramirez",
+    "known_as": "Aisha",
+    "pronouns": null,
+    "date_of_birth": "May 14, 1993",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "aisha.ramirez@gmail.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renter",
+    "postcode": "78704",
+    "house_name_or_number": "1402",
+    "street_name": "Crockett Street",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Austin",
+    "county": null,
+    "country": "USA",
+    "move_in_date": "August 2021",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Maya Ramirez",
+      "date_of_birth": "2016",
+      "dependent_until": null
+    },
+    {
+      "name": "Ethan Ramirez",
+      "date_of_birth": "2019",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "65",
+    "occupation": "Program Coordinator",
+    "employer": "Hope Community Foundation",
+    "employment_started": "2019",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Directly employed, not union. Employer offers basic life insurance and short-term disability through payroll; amounts unknown. No HSA mentioned."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$52,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Per year"
+    },
+    {
+      "owner": "client1",
+      "name": "Child tax credit",
+      "amount": "$3,200",
+      "frequency": "Annual",
+      "net_or_gross": null,
+      "timeframe": "Per year"
+    },
+    {
+      "owner": "client1",
+      "name": "Occasional stipends",
+      "amount": "$100 to $400",
+      "frequency": "Occasional",
+      "net_or_gross": null,
+      "timeframe": "A few times a year"
+    }
+  ],
+  "incomes_notes": "Gross salary is $52,000 per year. Child tax credit is an annual estimate of about $3,200. Occasional event stipends are sporadic, a few hundred dollars a few times a year.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Student loan",
+        "amount": "$210",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,650",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and internet",
+        "amount": "$220",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "After-school childcare and babysitting",
+        "amount": "$300",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "$500",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Transport",
+        "amount": "$100",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Phone",
+        "amount": "$60",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Streaming and subscriptions",
+        "amount": "$20 to $30",
+        "frequency": "Monthly",
+        "priority": "Non-essential",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$12,400",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client contributes 5% of salary. Employer matches up to 3% of salary. Investment is believed to be a target date fund around 2055. Client wants to increase contributions to capture the full match.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings / emergency fund",
+      "provider": "Bank / local credit union",
+      "value": "$6,800"
+    }
+  ],
+  "savings_and_investments_notes": "Cash savings are held in one accessible savings account for emergencies. No other investments, Roths, IRAs, HSA, stock programs, or additional savings/investments mentioned. Client prefers high-yield savings for emergency cash.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Healthy; routine care only.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care needs mentioned.",
+    "will_exists": "No",
+    "information_about_will": "No will in place yet; open to discussing a simple will and guardianship arrangements.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No power of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build an emergency fund to 3 months of expenses within 12 months; maximise 401(k) contributions to capture the full employer match; save about $12,000 for a reliable used car within 2 years; review beneficiaries and create a basic will/guardianship plan; prepare for rent increases and other cost-of-living pressures."
+}

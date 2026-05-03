@@ -1,0 +1,194 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Laura",
+    "middle_names": "",
+    "last_name": "Hendrix",
+    "known_as": "Laura",
+    "pronouns": "she/her",
+    "date_of_birth": "1976",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "Female",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "Maplewood Drive",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Akron",
+    "county": "",
+    "country": "",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Ethan Hendrix",
+      "date_of_birth": "2012",
+      "dependent_until": ""
+    },
+    {
+      "name": "Maya Hendrix",
+      "date_of_birth": "2015",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Manufacturing Engineer",
+    "employer": "Midwest Components Inc.",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary - Midwest Components Inc.",
+      "amount": "$82,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Overtime / bonuses (estimate)",
+      "amount": "$4,200",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Primary income from engineering role.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car loan",
+        "amount": "$350",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": "2 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage repayment",
+        "amount": "$1,600",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Property taxes and insurance (estimated)",
+        "amount": "$320",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Childcare / after-school care",
+        "amount": "$400",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "",
+      "value": "$45,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Contributes 6% with employer match.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": "",
+      "value": "$8,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Individual brokerage",
+      "provider": "",
+      "value": "$6,200"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions; regular check-ups.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build emergency savings to cover 6 months' essential expenses, increase 401(k) contributions gradually, and save for children's college education through a 529 plan. Concerned about market volatility but intends to remain disciplined with steady contributions."
+}

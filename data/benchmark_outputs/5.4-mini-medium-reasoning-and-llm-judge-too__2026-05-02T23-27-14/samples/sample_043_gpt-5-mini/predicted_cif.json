@@ -1,0 +1,187 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "James",
+    "middle_names": "A.",
+    "last_name": "Walsh",
+    "known_as": "James",
+    "pronouns": null,
+    "date_of_birth": "12 April 1958",
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Widowed",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": "12",
+    "street_name": "Pier View Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Bournemouth",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "2005",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK resident and domiciled",
+    "national_insurance_number": null,
+    "employment_status": "Retired, with occasional consulting and property management",
+    "desired_retirement_age": null,
+    "occupation": "Former hotel business owner; now occasional consultant and property manager",
+    "employer": "Own property portfolio / formerly hotel business",
+    "employment_started": "2019",
+    "highest_rate_of_tax_paid": "Higher rate in some years",
+    "notes": "Sold the majority of the hotel business in 2019. Continues occasional management consulting and oversees property portfolio."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Rental income",
+      "amount": "£38,400",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Final salary pension",
+      "amount": "£48,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£9,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Investment income (dividends and interest)",
+      "amount": "£25,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Gross annual figures confirmed by client. Rental income is before costs; net varies after repairs and expenses.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property maintenance and insurance",
+        "amount": "£12,000",
+        "frequency": "Annual",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit / final salary pension",
+      "provider": "Old hotel pension scheme trustees",
+      "value": "£650,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SIPP in drawdown",
+      "provider": null,
+      "value": "£420,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "DB pension is indexed and pays £48,500 per year. Client also takes ad-hoc withdrawals from SIPP, roughly £15,000 to £20,000 annually.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Listed equities",
+      "provider": null,
+      "value": "£1,200,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISAs",
+      "provider": null,
+      "value": "£85,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Property portfolio",
+      "provider": null,
+      "value": "£2,800,000"
+    }
+  ],
+  "savings_and_investments_notes": "Listed equities are mainly diversified funds with some individual shares. Property portfolio comprises two residential properties and one commercial property.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy and active. No regular medications. Mentioned occasional high blood pressure but nothing permanent.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care plans or arrangements.",
+    "will_exists": "Yes",
+    "information_about_will": "Will exists and is still valid. Main beneficiary is Claire; minor gifts to friends were mentioned, with the bulk of the estate intended for Claire.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Claire Walsh, daughter, is attorney for health and property under lasting power of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve capital, secure enough income for lifestyle, leave assets for family (especially Claire), reduce tax where possible, simplify and consolidate holdings, reduce concentration in property/equities over time, consider downsizing in 3 to 5 years, and review partial annuity, drawdown and estate-planning options with a simple approach."
+}

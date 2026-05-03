@@ -1,0 +1,203 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Dave",
+    "pronouns": "",
+    "date_of_birth": "1958-04-17",
+    "place_of_birth": "Birmingham, UK",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "07 912 345678",
+    "email_address": "david.hughes@example.co.uk"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "OX1 4BH",
+    "house_name_or_number": "18",
+    "street_name": "Northmoor Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Oxford",
+    "county": "Oxfordshire",
+    "country": "UK",
+    "move_in_date": "2001-09-14",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 12 34 56 C",
+    "employment_status": "Retired",
+    "desired_retirement_age": "66",
+    "occupation": "Former local government finance manager",
+    "employer": "Oxford City Council (retired)",
+    "employment_started": "1984-06-01",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Retired from public sector after a long career; now receives pension income."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "£11,900",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Local government pension",
+      "amount": "£18,600",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Part-time consultancy",
+      "amount": "£7,200",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Income is comfortable and well diversified for retirement.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Credit card balance repayment",
+        "amount": "£180",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£215",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and broadband",
+        "amount": "£240",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": "Oxfordshire County Pension Fund",
+      "value": "£410,000",
+      "policy_number": "LGPF-284719"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Personal pension",
+      "provider": "Aviva",
+      "value": "£96,500",
+      "policy_number": "AVI-663281"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "State pension",
+      "provider": "HM Government",
+      "value": "£nil",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Receives a secure local government pension and holds one additional personal pension.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£62,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "£148,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": "NS&I",
+      "value": "£25,000"
+    }
+  ],
+  "savings_and_investments_notes": "Maintains a moderate cash buffer with long-term ISA investments.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally fit and active; mild arthritis in the right knee.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will last reviewed in 2023; executors are a niece and a solicitor.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Financial and health LPAs in place; attorney is his sister, Janet Hughes."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Review retirement income sustainability and how best to draw from pensions and ISAs tax-efficiently. Preserve capital for future care costs and potential inheritance planning."
+}

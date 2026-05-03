@@ -1,0 +1,228 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Ethan",
+    "middle_names": "",
+    "last_name": "Walker",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Sofia",
+    "middle_names": "",
+    "last_name": "Walker",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Own with mortgage",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Denver",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Lucas",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Mia",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "62",
+    "occupation": "Director of Operations",
+    "employer": "Front Range Logistics Group",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Works in Colorado/Denver. Receives RSUs from employer; grants vest quarterly and he usually sells most on vest."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "63",
+    "occupation": "Regional Store Manager",
+    "employer": "Mesa Market & Home",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Works in Colorado/Denver. Compensation mainly salary; mentioned only small store performance amounts and 401(k) match."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$14,500",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "$28,000",
+      "frequency": "Yearly",
+      "net_or_gross": "Gross",
+      "timeframe": "Average annual"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$7,800",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income - duplex",
+      "amount": "$3,600",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Ethan also receives RSUs from Front Range Logistics Group. Sofia said any store performance payments are small and not relied upon.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Home mortgage",
+        "amount": "$4,250",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Duplex mortgage",
+        "amount": "$2,150",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "General household spending including groceries, utilities and childcare",
+        "amount": "$6,000-$8,000",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Current; higher in some months due to daycare/camps"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Front Range Logistics Group",
+      "value": "$680,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "",
+      "value": "$130,000-$140,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Mesa Market & Home",
+      "value": "$220,000-$230,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "No defined benefit or other old pensions; both said previous employer retirement assets had been rolled into current accounts. Beneficiary nominations may need checking, especially Sofia's 401(k).",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings / emergency fund",
+      "provider": "",
+      "value": "$50,000-$55,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Duplex equity",
+      "provider": "",
+      "value": "$300,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "RSUs / employer stock",
+      "provider": "Front Range Logistics Group",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "Joint brokerage is a taxable investment account invested mainly in broad market funds, with some bonds, cash and individual stocks. Cash savings are mostly joint and held in high-yield savings. Duplex is jointly owned and currently fully rented; rental cash flow is usually positive but modest. Home equity also exists but no value was provided.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions or major issues; described as busy-parent tired only.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place with powers of attorney. Needs review after duplex purchase. Guardians named in wills include Ethan's sister and Sofia's brother, but they want to review the arrangements.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Attorney handled the documents; exact wording/appointees to be checked."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions or major issues; described as tired but healthy.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place with powers of attorney. Estate plan should be reviewed after duplex purchase; guardianship arrangements may need updating.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Attorney handled the documents; exact wording/appointees to be checked."
+  },
+  "objectives": "Primary priority is protection for the family: make sure mortgage payments can be handled, avoid a forced sale, and keep the children's school/routines stable if either client dies or cannot work. Secondary priorities are tax efficiency and estate planning, especially around the duplex, RSUs, wills, powers of attorney, and beneficiary nominations. They also want longer-term retirement planning, potentially retiring earlier than standard (around age 62 for Ethan and 63 for Sofia), and would like to help with college costs partly rather than fully. They are open to keeping the duplex long term if sensible, but may sell if it becomes too much of a headache."
+}

@@ -1,0 +1,236 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Henderson",
+    "known_as": "David",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Lauren",
+    "middle_names": "",
+    "last_name": "Henderson",
+    "known_as": "Lauren",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "Ohio",
+    "town_city": "Cleveland Heights",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "2012",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Emily Henderson",
+      "date_of_birth": "",
+      "dependent_until": "Currently financially dependent; college funding ongoing"
+    },
+    {
+      "name": "Jack Henderson",
+      "date_of_birth": "",
+      "dependent_until": "Currently financially dependent"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes, United States",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "62-65",
+    "occupation": "Director of Manufacturing Engineering",
+    "employer": "Great Lakes Precision Systems",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "US-based employment. Receives a variable annual bonus."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes, United States",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "62-65",
+    "occupation": "Interior designer",
+    "employer": "Own boutique interior design studio",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Mostly sole operator with occasional contractors. Income is very variable."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Variable"
+    },
+    {
+      "owner": "client2",
+      "name": "Self-employed business income",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "Variable"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "$18,000-$24,000",
+      "frequency": "Annual",
+      "net_or_gross": "Net",
+      "timeframe": "Variable"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividend and interest income",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Household income includes David's salary and bonus, Lauren's self-employed business income, rental income from one property, and dividend/interest income from brokerage and municipal bond holdings. No pensions currently in payment.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Vacation home mortgage/loan",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes, maintenance and upkeep on primary and vacation homes",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Vacation home maintenance",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$1,200,000-$1,250,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Rollover IRA",
+      "provider": "Charles Schwab",
+      "value": "$470,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SEP IRA",
+      "provider": "Fidelity",
+      "value": "$310,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "No pensions in payment. No defined benefit pensions or annuities reported. Retirement plans are individually owned; most other accounts are joint.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage portfolio",
+      "provider": "",
+      "value": "$2,500,000-$2,700,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Municipal bond ladder",
+      "provider": "",
+      "value": "$600,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash reserves",
+      "provider": "",
+      "value": "$200,000-$250,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 plans",
+      "provider": "",
+      "value": "$260,000+"
+    }
+  ],
+  "savings_and_investments_notes": "Both children have 529 plans. Assets outside retirement plans are mostly joint. Joint real estate holdings also include a lakefront vacation home valued at approximately $750,000-$800,000, plus three investment properties: one rental property around $350,000 and two other holdings around $400,000 and $220,000. No immediate plans to sell properties. One property generates rental income. Properties are not currently held in trust.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues, serious illnesses, or significant surgeries disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care concerns.",
+    "will_exists": "Yes",
+    "information_about_will": "Updated wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse, with backup individuals named in the documents."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues, serious illnesses, or significant surgeries disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care concerns.",
+    "will_exists": "Yes",
+    "information_about_will": "Updated wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse, with backup individuals named in the documents."
+  },
+  "objectives": "Retire comfortably around ages 62-65 while preserving current lifestyle and ideally keeping the properties. Balance growth and safer assets as retirement approaches, with increased sensitivity to market volatility. Support Emily and Jack with college funding without compromising retirement. Improve tax efficiency for future withdrawals and ongoing investing. Strengthen estate planning and overall organization, including beneficiaries and account reviews. Gain clarity on when they can slow down, what they need, and what they can spend in retirement."
+}

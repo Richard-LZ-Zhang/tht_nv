@@ -1,0 +1,181 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Harris",
+    "known_as": "Dave",
+    "pronouns": "he/him",
+    "date_of_birth": "1967-04-12",
+    "place_of_birth": "Manchester, UK",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07715 834219",
+    "email_address": "david.harris@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Margaret",
+    "middle_names": "Anne",
+    "last_name": "Harris",
+    "known_as": "Maggie",
+    "pronouns": "she/her",
+    "date_of_birth": "1958-09-30",
+    "place_of_birth": "Leeds, UK",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07768 442905",
+    "email_address": "maggie.harris@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "OX2 7JL",
+    "house_name_or_number": "18",
+    "street_name": "Willoughby Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Oxford",
+    "county": "Oxfordshire",
+    "country": "United Kingdom",
+    "move_in_date": "2005-06-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ123456C",
+    "employment_status": "Retired (formerly Software Engineer)",
+    "desired_retirement_age": "60",
+    "occupation": "Software Engineer (retired)",
+    "employer": "Acorn Systems Ltd (former)",
+    "employment_started": "1995-09-01",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Retired from full-time work in 2023; does occasional freelance consultancy"
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ654321A",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired (former school administrator)",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Workplace pension (defined contribution)",
+      "amount": "£14,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "State Pension",
+      "amount": "£9,600",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Interest / dividends (savings)",
+      "amount": "£1,200",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Client1 receives DC pension; client2 receives full new state pension. Occasional small consultancy income not regular enough to include.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council Tax",
+        "amount": "£1,800",
+        "frequency": "annually",
+        "priority": "Essential",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities & broadband",
+        "amount": "£2,100",
+        "frequency": "annually",
+        "priority": "Essential",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution pension",
+      "provider": "Acorn Workplace Pensions",
+      "value": "£120,000",
+      "policy_number": "ACW-84219"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Personal pension (small)",
+      "provider": "GreenOak Pensions",
+      "value": "£18,000",
+      "policy_number": "GO-1934"
+    }
+  ],
+  "pensions_notes": "Client1 has bulk of pension wealth from tech career; client2 has modest personal pension and state pension.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings (instant access)",
+      "provider": "HighStreet Bank",
+      "value": "£24,500"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks & shares ISA",
+      "provider": "Compact Investments",
+      "value": "£16,200"
+    }
+  ],
+  "savings_and_investments_notes": "Reserve funds for emergencies and occasional travel.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally fit, mild hypertension controlled with medication",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place, solicitor: Langley & Co",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Arthritis in knees; mobile with care as needed",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "Possible in future",
+    "long_term_care_explanation": "May need increased support in coming years; family willing to assist",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place, solicitor: Langley & Co",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Preserve capital, generate reliable retirement income to cover living costs and healthcare, and leave a modest legacy to their two adult children."
+}

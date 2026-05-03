@@ -1,0 +1,202 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Emily",
+    "middle_names": "Rose",
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": "Alan",
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned with a mortgage",
+    "postcode": null,
+    "house_name_or_number": "18",
+    "street_name": "Arborview Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Boston",
+    "county": null,
+    "country": null,
+    "move_in_date": "Early last year",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Sofia",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Noah",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "67",
+    "occupation": "Development Director",
+    "employer": "Nonprofit",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receives a small year-end bonus and employer pension match."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "67",
+    "occupation": "Partner in Commercial Litigation",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Gross salary about $210,000; average annual bonus about $35,000 gross; occasional partner distributions; employer pension match."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$145,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$210,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Bonus",
+      "amount": "$35,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Emily mentioned a small year-end nonprofit bonus. David also mentioned occasional partner distributions, but no fixed amount was given.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": []
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Employer pension plan",
+      "provider": null,
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Employer/partnership retirement plan",
+      "provider": null,
+      "value": null,
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Both clients contribute enough to receive the employer match.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage account",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Emergency cash reserve",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 plan for Sofia",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 plan for Noah",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": null,
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Joint brokerage account is mainly diversified funds with some individual stocks. Cash reserve is held in savings and money market. 529 plans are already in place and being funded.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current family long-term care situation mentioned.",
+    "will_exists": "Yes, but likely out of date",
+    "information_about_will": "Existing wills were made a while back and need review/update.",
+    "power_of_attorney": "Unsure",
+    "details_of_individual_with_power_of_attorney": "Need to check current arrangements."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current family long-term care situation mentioned.",
+    "will_exists": "Yes, but likely out of date",
+    "information_about_will": "Existing wills were made a while back and need review/update.",
+    "power_of_attorney": "Unsure",
+    "details_of_individual_with_power_of_attorney": "Need to check current arrangements."
+  },
+  "objectives": "Retirement readiness around age 67, tax efficiency, college funding for Sofia and Noah, and updating protection and estate planning after the home purchase. They also want better cash-flow clarity, review of life cover, and to avoid holding too much idle cash while keeping appropriate liquidity."
+}

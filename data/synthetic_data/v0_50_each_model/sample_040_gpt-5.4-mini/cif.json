@@ -1,0 +1,201 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Melissa",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "N Campbell Ave",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Chicago",
+    "county": null,
+    "country": null,
+    "move_in_date": "2019",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Ethan",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Sophie",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": null,
+    "occupation": "Marketing manager",
+    "employer": "BrightLine Media Group",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Net monthly income of $5,400."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Self-employed",
+    "desired_retirement_age": null,
+    "occupation": "Freelance graphic designer",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Average monthly gross income of about $1,200."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$5,400",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Freelance income",
+      "amount": "$1,200",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "Household cash flow can vary from month to month due to self-employment income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "client1",
+        "name": "Credit card minimums",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$42,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "IRA",
+      "provider": "Vanguard",
+      "value": "$18,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Both accounts have seen inconsistent contributions in recent years.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield account",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Standard savings account",
+      "provider": null,
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Modest savings only; no investments outside retirement plans.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": null,
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Primary power of attorney appointed to spouse."
+  },
+  "objectives": "They want advice to tighten their budget, build a stronger emergency fund, review debt consolidation options, and check that retirement and protection planning are on track as retirement approaches."
+}

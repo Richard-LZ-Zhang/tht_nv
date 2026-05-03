@@ -1,0 +1,201 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Carter",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1967-04-18",
+    "place_of_birth": "Chicago, IL",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(312) 555-0148",
+    "email_address": "daniel.carter@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Melissa",
+    "middle_names": "",
+    "last_name": "Carter",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1958-09-03",
+    "place_of_birth": "Milwaukee, WI",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(312) 555-0196",
+    "email_address": "melissa.carter@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "60618",
+    "house_name_or_number": "2437",
+    "street_name": "N Campbell Ave",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "Cook County",
+    "country": "US",
+    "move_in_date": "2019-08-15",
+    "previous_addresses": "Rented apartment in Wicker Park, Chicago before current address."
+  },
+  "dependants": [
+    {
+      "name": "Ethan Carter",
+      "date_of_birth": "2008-06-11",
+      "dependent_until": "2026-08-31"
+    },
+    {
+      "name": "Sophie Carter",
+      "date_of_birth": "2011-02-24",
+      "dependent_until": "2029-06-30"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "66",
+    "occupation": "Marketing manager",
+    "employer": "BrightLine Media Group",
+    "employment_started": "2016-03-01",
+    "highest_rate_of_tax_paid": "Federal 22% bracket",
+    "notes": "Works full-time in digital campaign management."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "68",
+    "occupation": "Freelance graphic designer",
+    "employer": "Self-employed",
+    "employment_started": "2012-05-01",
+    "highest_rate_of_tax_paid": "Federal 12% bracket",
+    "notes": "Takes occasional branding and print design projects."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$5,400",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Freelance design income",
+      "amount": "$1,200",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "Household income varies slightly month to month due to freelance work.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$385",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Credit card minimum payments",
+        "amount": "$140",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$2,150",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and internet",
+        "amount": "$290",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$42,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "IRA",
+      "provider": "Vanguard",
+      "value": "$18,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both accounts are modest and contributions have been inconsistent in recent years.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account",
+      "provider": "Chase",
+      "value": "$6,800"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": "Bank of America",
+      "value": "$2,300"
+    }
+  ],
+  "savings_and_investments_notes": "Limited emergency savings; no direct investments held outside retirement accounts.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy, occasional lower-back stiffness.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will prepared in 2021.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good overall health, seasonal allergies.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Updated will from 2020.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as primary agent."
+  },
+  "objectives": "They want help tightening the monthly budget, building a larger emergency fund, and making sure retirement savings are on track as they approach retirement. They also want to review protection for the children and understand whether they should consolidate any debts."
+}

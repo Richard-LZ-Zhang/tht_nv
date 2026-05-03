@@ -1,0 +1,190 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Sophie",
+    "middle_names": null,
+    "last_name": "Marshall",
+    "known_as": "Sophie",
+    "pronouns": null,
+    "date_of_birth": "1986-04-12",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "James",
+    "last_name": "Rowe",
+    "known_as": "Dan",
+    "pronouns": null,
+    "date_of_birth": "1983-11-29",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": null,
+    "house_name_or_number": "14",
+    "street_name": "Clifton Park Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Bristol",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": "66",
+    "occupation": "Store Manager (Retail)",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Full-time store manager."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": "60",
+    "occupation": "Police Constable",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Participates in defined-benefit police pension."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£28,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Salary (Police)",
+      "amount": "£36,800",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Savings interest",
+      "amount": "£120",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "£850",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£130",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities & broadband",
+        "amount": "£160",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension (auto-enrolment)",
+      "provider": null,
+      "value": "£9,200",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Police pension scheme (defined benefit)",
+      "provider": null,
+      "value": "£42,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": null,
+      "value": "£6,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General savings account",
+      "provider": null,
+      "value": "£3,200"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place.",
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Minor knee injury in 2019; fully recovered.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place.",
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build an emergency fund covering three to six months' essential expenses; make mortgage overpayments when possible; consolidate pension planning ahead of retirement; consider increasing contributions to the Cash ISA. Slight anxiety about market volatility but intent to improve financial resilience through modest regular overpayments and boosted savings."
+}

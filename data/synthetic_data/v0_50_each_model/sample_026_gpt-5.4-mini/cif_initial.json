@@ -1,0 +1,209 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Michael",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1954-03-18",
+    "place_of_birth": "Leeds, UK",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07721 456789",
+    "email_address": "michael.hughes@example.co.uk"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Fiona",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1958-11-02",
+    "place_of_birth": "Manchester, UK",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07798 123456",
+    "email_address": "fiona.hughes@example.co.uk"
+  },
+  "current_address": {
+    "ownership_status": "Private tenant",
+    "postcode": "LS8 2HF",
+    "house_name_or_number": "24",
+    "street_name": "Ridgeway Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "West Yorkshire",
+    "country": "UK",
+    "move_in_date": "2016-09-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Olivia Hughes",
+      "date_of_birth": "2010-06-14",
+      "dependent_until": "2028-06-30"
+    },
+    {
+      "name": "Daniel Hughes",
+      "date_of_birth": "2008-09-22",
+      "dependent_until": "2026-06-30"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 12 34 56 C",
+    "employment_status": "Retired",
+    "desired_retirement_age": "65",
+    "occupation": "Former local authority housing officer",
+    "employer": "Leeds City Council",
+    "employment_started": "1981-05-01",
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Retired in 2019."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 65 43 21 D",
+    "employment_status": "Self-employed part-time",
+    "desired_retirement_age": "66",
+    "occupation": "Freelance marketing consultant",
+    "employer": "Hughes Creative Marketing",
+    "employment_started": "2020-03-01",
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Works mainly for small local businesses."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "£953",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Local government pension",
+      "amount": "£612",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Self-employed marketing income",
+      "amount": "£1,050",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Income is tight and varies month to month for client 2.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Credit card repayment",
+        "amount": "£60",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "£825",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£176",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Gas and electricity",
+        "amount": "£195",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": "West Yorkshire Pension Fund",
+      "value": "£148,000",
+      "policy_number": "WYPF-284761"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Personal pension",
+      "provider": "Aviva",
+      "value": "£21,500",
+      "policy_number": "AV-559183"
+    }
+  ],
+  "pensions_notes": "Client 1 pension is already in payment. Client 2 pension is small and not expected to add much retirement income.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Easy access savings",
+      "provider": "Barclays",
+      "value": "£3,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£2,150"
+    }
+  ],
+  "savings_and_investments_notes": "Little spare cash at the end of the month; savings are kept for emergencies only.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Managing mild arthritis in the knees.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple mirror wills were written in 2021.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse appointed as attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will reviewed after grandchildren were born.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse appointed as attorney."
+  },
+  "objectives": "Keep the household on track with a tight monthly budget, protect the children financially until they are independent, and review pension and benefit options to make sure retirement income remains stable. They would also like help building a small emergency fund and checking that wills and powers of attorney are up to date."
+}

@@ -1,0 +1,217 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Dan",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Sophie",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgage",
+    "postcode": "",
+    "house_name_or_number": "14",
+    "street_name": "Maple Close",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Coventry",
+    "county": "",
+    "country": "",
+    "move_in_date": "Summer 2019",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Emily (age 7)",
+      "date_of_birth": "",
+      "dependent_until": "Around age 21 / until independent or finished education"
+    },
+    {
+      "name": "Oliver \"Ollie\" (age 4)",
+      "date_of_birth": "",
+      "dependent_until": "Around age 21 / until independent or finished education"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "",
+    "occupation": "Production Engineer",
+    "employer": "Jaguar Land Rover",
+    "employment_started": "Years",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "",
+    "occupation": "Quality Assurance Technician",
+    "employer": "Rolls-Royce",
+    "employment_started": "Years",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment income",
+      "amount": "£3,250",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Employment income",
+      "amount": "£2,450",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Child benefit",
+      "amount": "£150",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Both clients work full-time. Income is paid partly to separate accounts and partly to a joint account for main bills.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£285",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Another couple of years (approx.)"
+      },
+      {
+        "owner": "joint",
+        "name": "Credit card minimum payments",
+        "amount": "£95",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "£1,180",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£205",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Buildings and contents insurance",
+        "amount": "£32",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution",
+      "provider": "Aviva",
+      "value": "£34,800",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace defined contribution",
+      "provider": "Legal and General",
+      "value": "£28,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both pensions are workplace schemes with standard contributions only. No extra top-ups or transfers mentioned. Dan mentioned a possible older pension from a previous job but was unsure and did not think there was an active separate plan. Possible workplace death-in-service/life cover exists for both, but details are unknown.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": "£9,600"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Easy-access savings account",
+      "provider": "",
+      "value": "£6,400"
+    }
+  ],
+  "savings_and_investments_notes": "Clients confirmed both savings pots are joint and mainly serve as an emergency fund, with some use for holidays, school costs and general family spending. No shares, crypto, premium bonds, stocks and shares ISA, or separate children's savings pots mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally fit and well; no major ongoing issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic mirror wills in place; basic setup naming each other and then the children. Done after both children were born and considered current enough. Guardianship was discussed.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally fit and well; no major ongoing issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic mirror wills in place; basic setup naming each other and then the children. Done after both children were born and considered current enough. Guardianship was discussed.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Main priorities are protection and pensions. Clients want life/protection cover to clear the repayment mortgage (around £140,000 outstanding) if either dies, and extra support so the surviving spouse and children have breathing room and financial security. They want support for Emily and Oliver until they are grown/independent, possibly through education to around age 21. They also want a pension review because both are concerned their current pension arrangements may not be on track. They are open to longer-term planning as long as enough cash remains accessible for emergencies and monthly affordability remains manageable."
+}

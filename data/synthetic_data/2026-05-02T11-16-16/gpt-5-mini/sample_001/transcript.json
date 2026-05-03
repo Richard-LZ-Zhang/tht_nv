@@ -1,0 +1,1414 @@
+{
+  "transcript_turns": [
+    {
+      "speaker": "advisor",
+      "text": "Hi hi, can you hear me okay? It's Sam here from Broadwater financial, um, Sam Ellis. Hello?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, hi Sam. That's Sophie Reynolds. Hi.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And Dan Morris here. Morning.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great, great. Um, before we start, quick — Sophie are you Sophie A. Reynolds? Is that the, the A. in the file?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, yes that's me. Sophie A. Reynolds, born 1993.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "1993, brilliant. And Dan, you're Daniel Morris, born 1986?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep, 1986. Heh, getting on a bit — ha. Dan, he/him.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Cool. Right. Um, thank you both. So this is, just a fact-find call, we'll go through pensions, investments, goals, a few numbers. It will be a bit of a chat, so stop me if I'm wrong, okay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah fine, that's fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Fine with me.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, quick small talk — Sophie, I saw in your notes you travel a lot for work. How's that going at the moment?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Uh, busy. A lot of flights, yeah. So I'm in and out of London, lots of meetings. It's okay, it's fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "She was away last week, came back with a, uh, weird souvenir. We have a cactus now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "It's not weird, it's cute. It will die in Dan's care though.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Hey, I look after the cat, mostly. Vaping is my skill.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Nice. Okay back to finances — location, you're in Chelsea? Still at the same house since 2018?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, Chelsea, London. Moved in 2018, still there. Mortgaged primary residence.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yup. And we also own two buy-to-let properties as well, both rented out.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Got you. Two BTLs and the primary which is mortgaged. Okay. Do you want me to call you Sophie and Dan?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes Sophie is fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Dan is good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Right, earnings — Sophie, your gross salary is around one twenty thousand a year, is that right?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, it's roughly £120,000 gross, give or take. Bonus varies.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay and Dan, you're on fifty five K gross?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "£55,000 gross per year, yes. That's right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And you get rental income together from the buy-to-lets, the notes say about eighteen thousand a year — is that gross or net?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Gross, gross about £18,000 a year from the two BTLs, yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "After costs it's less but yep, gross is eighteen.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay cool. Um, monthly outgoings — mortgage on main house is two thousand seven hundred and fifty a month?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, £2,750 monthly for the primary mortgage.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And buy-to-let mortgage payments, one is about twelve hundred and the other nine fifty, monthly?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah that's right — the two BTL mortgages, £1,200 and £950 a month. Together they're a bit of a pain.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And council tax and utilities about four hundred and fifty a month?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Correct, estimate about £450 per month for council tax and utilities.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. So big outgoings there. You mentioned earlier thinking about selling one of the buy-to-lets as a hedge against volatility — is that something you're actively considering now?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah we've been talking about it. Sophie mainly — I mean I think we should maybe sell one, but we haven't decided.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, sort of on the table. The market looks a bit choppy, rents are okay, but we've got a lot of property exposure.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And the goal there is to reduce concentrated property exposure and free up capital, right? Any particular use for sale proceeds in mind?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Tax-efficient investments, probably shift into the Fidelity portfolio or ISAs, maybe pay down the mortgage a bit. We want to preserve capital, so low-ish risk growth.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, preserve capital with tax-efficient growth. Sophie wants to consolidate some pensions too, we think.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay that's helpful. Let's go pensions now — Sophie you have an Aviva workplace DC pot around four hundred and twenty thousand pounds?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, Aviva workplace pension about £420,000.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And you also have a SIPP at Hargreaves Lansdown — HL SIPP — around three twenty K?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Correct, my HL SIPP is about £320,000. Hargreaves — sometimes people say Haggis? — Hargreeves. It, yes, Hargreaves Lansdown.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yeah I'll note Hargreaves, no worries. Dan, your workplace pension with Standard Life is about eighty five thousand?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Standard Life, yep £85,000 ish.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And there's a consolidated former DB transfer value of about two hundred and fifty K — that's joint, or is that Dan's former scheme?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "That's mine, it's a consolidated DB transfer value we were given when I left a previous employer, it's about £250,000.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay so Dan has the DB transfer pot c. £250,000 which you're considering where to hold — good. Do you want to consolidate these and into what vehicle — have you thought about moving workplace to SIPP or GPP?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We want it more tax efficient and simpler. Sophie wants fewer pots, Dan is worried about losing DB-type benefits but we don't have the actual pension promise anymore, it's a transfer value.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah I'm cautious. I don't want to do something daft that loses guaranteed stuff, but it's a transfer and we were thinking SIPP maybe, or keep Standard Life.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. We'll explore pros and cons later. Quick checks — emergency cash, Dan you have a cash ISA of approximately forty five thousand as an emergency fund?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes, around £45,000 in a cash ISA. It's the rainy day fund.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Sophie you have an HL Stocks & Shares ISA of about £125,000?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, my HL S&S ISA is about £125K.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And jointly you have a Fidelity investment portfolio of c. £1.2 million — is that right?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes that's a joint portfolio at Fidelity, about £1.2m invested in equities, a mix of UK and global and some bonds.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And the two buy-to-let properties as an equity property portfolio value is around £1.1m collectively.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, so joint property value about £1.1 million — got you. You also get net rental income of £18,000 gross. Right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Healthwise — Sophie you're in good health and non-smoker?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes good health, non-smoker.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Dan, good health and occasional vaper?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep, occasional vaper, otherwise fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Do you both have wills in place?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, both have wills. We need to update them to reflect the current assets, though.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah we made them a while ago, before some of these investments, so they need a review.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay we'll make a note to review estate planning and wills. Do you have powers of attorney set up?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Not yet. We said we'd do it but haven't got round to it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Alright we can include that in the next steps. Desired retirement age — both aiming for 65?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes both 65.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "65 for sure.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. You said objective is capital preservation with tax-efficient growth, reduce property concentration, consolidate pensions, and update estate planning — anything else I should note?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No that's it. Also Sophie wants to make sure she can still travel in work without worrying about liquidity, like accessible funds.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And I want a buffer in cash — I don't want everything tied up if the property needs repair or something.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Makes sense. Liquidity and buffer — noted. Do you have any trusts or complex structures already set up for tax planning?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No trusts. Nothing fancy.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "All right. A few more details on the Fidelity portfolio — is it held jointly as a joint account or two individual accounts?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "It's a joint investment account at Fidelity, we both access it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And the HL SIPP and ISA — Sophie, those are in your name only?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes those are mine only. HL SIPP and HL S&S ISA.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Dan the cash ISA is yours only?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes mine only, but we both treat the Fidelity and property as joint assets.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Cool. You mentioned mortgage on the primary, any plans to overpay or remortgage soon?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We might overpay if we sell a BTL. At the moment no immediate remortgage plans, rates are okay for now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We'd consider using sale proceeds to reduce debt or invest depending on market conditions.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Let's talk about tax — Sophie do you pay higher rate tax at work sometimes with bonuses, anything to flag?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes occasionally higher rate in years with big bonuses. Mostly higher-rate marginal bracket.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Dan, similar at your salary band? Higher rate some years?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Usually basic rate but could bump into higher if overtime or extra stuff, but mostly basic.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, fine. Any other income streams, dividends, trust income, overseas income? I ask because of tax work.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, nothing else. Just the rental, salaries, investments dividends but not a separate business.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "When you say dividends from investments, roughly how much a year do you get? Ballpark?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Hmm, probably in the tens of thousands, maybe twenty to thirty K, but it's reinvested a lot.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We don't always take dividends out, most are in the portfolio.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay I'll note some dividend income reinvested. Now liabilities — aside from the mortgages, any other loans, credit cards, student loans?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No student debt, nothing else of note. Just the mortgages and BTL loans.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Insurance — life cover, critical illness, income protection, buildings insurance — any in place?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Buildings and contents on the properties and main house, yes. Life cover — we have some but it's not large, could do with reviewing.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Income protection not really, we talked about it but haven't taken anything out.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay we'll flag insurance review. Roughly how much life cover do you both have? Any numbers?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I think we each have about 100K through work? I'm not totally sure — we need to check.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mine's similar, I think. But yeah it might be out of date.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "No worries we'll pick that up. Okay, anything else you want from the plan — like tax allowances used this year, ISA allowance, pensions allowance? Did you max out ISAs this year?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We didn't max out fully. Sophie uses ISA allowances sometimes, Dan put some in cash ISA but not full.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We do put a chunk in each year but not necessarily full allowance. Probably could be more tax efficient.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. On consolidation — you want pensions consolidated into tax-efficient wrappers. Sophie are you concerned about losing any employer matching by moving Aviva?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "The Aviva is my workplace scheme, I don't want to lose employer contributions if I left it, but I'm thinking long-term we might move some into my SIPP for flexibility.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yeah, good point. Usually you can't access employer contributions after you leave unless rules differ. We'll look at options. Dan, the DB transfer — any valuation documents you have?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We have the paperwork somewhere. They gave a transfer value letter at the time — it's on the cloud, I can pull it out for the meeting.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect bring that to the next meeting. About the buy-to-let sale consideration — if you sold one, any preference which one? The bigger or the smaller mortgage one?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We haven't decided. One is a three-bed, one is a two-bed. The three-bed brings more rent but also more maintenance.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I think the one with the £1,200 mortgage maybe, but honestly we haven't done the numbers properly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay we'll run scenarios — sell the £1,200 one vs the £950 one, capital gains, tax on sale, reinvestment options. Good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, we want to see after-tax proceeds and options. And if market volatility is high maybe keep both but reweight investments.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Understood. Now expenses again — just to confirm monthly totals: mortgage £2,750, council/utilities £450, BTL mortgages £1,200 and £950, that's right?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes that's the monthly outgoings.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Those are the big ones, we have subscriptions etc but small compared to those.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. Do you have a household budget goal for retirement income needs? Like annual income required?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We haven't set a strict number. Sophie says preserve standard of living, maybe around current living but less commuting.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Maybe something like, I dunno, £80k a year? But that is a wild guess.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay we'll build out a model for required retirement income using current spending. Do you expect to have mortgage paid off by retirement?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We expect to have main mortgage paid or much reduced by 65, yes. Unsure about BTL mortgages, might still have some left.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We might keep one mortgage for tax reasons, not sure.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Any childcare or dependants? Notes say none, is that correct?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No dependants, no children, no one dependent on us financially.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Regarding investments, you said Fidelity is UK & global equities and bonds. What's your tolerance? Sophie's more growth, Dan more cautious? How do you split views?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I prefer growth but not crazy exposure. Sophie likes equities but wants to protect capital now, given market volatility.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I prefer a bit more conservative, more bonds/cash. But overall we're comfortable with a mixed portfolio.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Would you describe yourselves as medium-risk overall?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes medium-risk appeals. Sophie medium, Dan medium-low maybe.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Medium to medium-low, yeah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay we'll capture that risk profile. Any ethical or ESG preferences? Exclusions?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We'd prefer some ESG tilt but not strictly exclusionary. Sophie likes sustainable funds to an extent.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I'm less fussed, as long as returns are sensible.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good to know. About the HL SIPP naming — I heard you say Hargreeves earlier — ASR sometimes garbles it, I'll make sure it's Hargreaves Lansdown spelled right in the notes but sometimes the transcript shows Hagreeves. Ok?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That's fine. It's Hargreaves Lansdown, but I know it gets mangled.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. On access to funds, Sophie you may want some liquid investments to cover travel and household things — how many months of expenses should your emergency fund cover?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I want at least six months, maybe nine. We have Dan's £45K cash ISA which covers several months already.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes 45K covers probably six months of our household outgoings I think.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay good. Let's talk about estate values roughly — combined investments, pensions, property. Do you want me to note approximate total net worth?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Um, rough totals I think is fine. We have Fidelity £1.2m, property equity £1.1m, Sophie pensions ~£740k combined, Dan pensions ~£335k including the DB transfer maybe, plus ISAs and cash.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay let me repeat: Fidelity £1.2m, property £1.1m, Sophie Aviva £420k plus HL SIPP £320k gives c. £740k, Dan Standard Life £85k and DB transfer £250k makes c. £335k, Sophie ISA £125k, Dan cash ISA £45k. Is that correct?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes, that's right. That sums it up pretty well.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah that's the picture.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Anything we've missed on investments or pension pots? Any old employer pensions elsewhere?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Nope, that's it. I had a small scheme before but it's been consolidated into the DB transfer value.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. I'm going to — hang on — note down provider names properly. Aviva, Hargreaves Lansdown, Standard Life, Fidelity, correct?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes those are the ones.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. On consolidation again, the HL SIPP — is that something currently invested in funds or cash?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mostly equity funds, a mix, not much cash there.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Got it. Okay, quick tangent — Sophie you mentioned a cactus earlier, how is the cat with the cactus?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Cat is indifferent. The cat attempted to eat the soil and now coughs at 3am. It's fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We find the cat asleep on the investment statements sometimes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Love it. Right back to pensions — Sophie retirement age 65, do you plan to draw State Pension as well? Any expectation of state benefits?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "State pension is expected but not planning to rely on it. We'll factor it in later.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Do you know approximate state pension ages? Not necessary now but we'll include assumptions for age 65.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah let's assume normal state pension rules, Sophie will be 65 at some point I guess but we can model different ages.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. On liquidity again, if you sold one BTL you'd prefer proceeds to go into Fidelity or pay mortgage — which is priority?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Prefer to reinvest into lower-volatility part of the Fidelity or ISAs and maybe pay down some mortgage. We want a mix.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes a mix, not just pay mortgage with everything.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And you prefer tax efficiency so using ISA allowances before general accounts, correct?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes we'll use ISA allowances where possible.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. On investments, any leveraged positions or options, crypto exposures, anything non-standard?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No crypto, no leverage, just straightforward funds and shares in Fidelity and ISAs.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No weird stuff. Maybe a small holding in some start-up but tiny.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Do you want to protect against future care costs or long-term care planning, any thoughts?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Not a priority right now, no. We're both healthy and not planning for long-term care.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. On wills and estate planning, you said both exist but need updating — any specific wishes for inheritance? Like trustees or charitable giving?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No charities planned, we want assets to go to family or each other, standard stuff.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes standard, but we need to update for the property and investment values.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "We'll draft some recommendations. Okay, another quick check — are any of the properties held in limited companies or personal names?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "All personal names, not companies. We own them personally.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Any mortgages in a limited company or landlords using SPV? Just checking tax implications.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No SPVs, personal ownership.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Do you pay mortgage interest relief in the usual way? Any buy-to-let tax complexity this year?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We run it with our accountant. The tax side is more complex, but we get taxed on the rental income net of the mortgage interest allowance stuff.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Cool. Would you be happy for me to liaise with your accountant if needed?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes please, that would be helpful.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Can you share their contact details next time? No rush now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah we'll send that through.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. On consolidation of pensions — would you like me to run a cost comparison of keeping Aviva vs transferring to SIPP, and Standard Life vs SIPP, and a DB transfer analysis?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes please. We want pros and cons, charges, loss of guarantees for DB transfer, that sort of thing.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Especially the DB transfer — I don't want to make a silly move.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Absolutely. We'll do a full analysis and recommend. How soon do you want that? Next two weeks okay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Two weeks is good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah that works.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. For modelling I'll need exact values and any statements — can you send recent valuations for Aviva, HL SIPP, Standard Life, Fidelity and the DB transfer letter and property valuations?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes we can pull those and upload to your portal or email them.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I'll get the DB transfer letter and mortgage statements for the BTLs.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. For the Fidelity portfolio, are there any locked-in funds or minimum terms or is it easy to rebalance?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "It's flexible, we can rebalance, it's not locked in. Some funds have notice but we can move most things.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. When you say liquidity, Dan's cash ISA is £45k which we'll treat as emergency. Any other cash pots?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No not really. We have small business accounts but nothing huge.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Now risk: if markets drop 20% tomorrow would that cause you to sell or hold?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Hold. Sophie would hold if it's long-term. But we'd be uncomfortable seeing big losses, so we'd maybe rebalance rather than panic sell.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I'd probably hold too, but maybe top up with cash to buy the dip if we had liquidity.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good, that suggests a long-term view. On tax-efficiency, do you want to prioritise ISAs first before pension consolidation or the reverse?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We'd prioritise ISAs for accessible tax-free growth, but pensions for long-term tax relief too — mixed approach.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay mixed approach noted. Do you expect major lifestyle changes before retirement? Big purchases, moving house, children?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Not planning children. Maybe a second home later but not sure. Could downsize eventually.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Maybe travel more, Sophie will travel less for work, hopefully.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Are you comfortable with annuities as a potential option at retirement or prefer drawdown?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Prefer drawdown with some guaranteed income perhaps, but open to advice.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Drawdown seems fine, annuity feels too rigid for us.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. On trustee or executor choices in the will — any preferences already named?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We named family members but need to confirm details. We'll update that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Right, a couple of practical Qs — contact details: what's best email for sending portal links?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Sophie.reynolds at gmail dot com works for me.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Dan.morris at outlook dot com is mine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. I'll send a follow-up email with actions. On next meeting, do you prefer in-person or virtual?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Virtual is fine, Sophie travels a lot so virtual works.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Virtual for us as well.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay virtual follow-up in two weeks. I'll prepare pension consolidation scenarios, BTL sale scenarios, ISA planning and estate recommendations. Anything else you'd like me to prepare?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Maybe a simple cashflow projection to see retirement income at 65.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yes I'll include a cashflow projection showing different scenarios — sell one BTL versus keep both, different drawdown options.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That would be fab. Also could you show effect of consolidating Sophie pensions into one SIPP — we'd like to see charges difference.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Sure thing. I'll compare keeping Aviva plus HL SIPP as is versus consolidation options and tax implications.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And the DB transfer analysis for my £250k please.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Absolutely. One more administrative — are there any documents you're not willing to share? e.g. private tax returns?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We're happy to share standard pension and investment statements, but not personal passwords.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Of course not. I'll ask for statement PDFs only. Okay. Quick recap: names Sophie A. Reynolds (1993), Dan Morris (1986), Chelsea, two BTLs, main mortgage and two BTL mortgages, incomes £120k and £55k, rental £18k, Fidelity £1.2m, property £1.1m, Sophie pensions Aviva £420k + HL SIPP £320k, Dan Standard Life £85k + DB transfer £250k, Sophie ISA £125k, Dan cash ISA £45k. Did I miss anything obvious?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No that's everything. Good recap.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Looks right to me.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay brilliant. A few more messy questions — do you have any loans from family, or are any assets jointly owned but with different splits, like 60/40?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No loans from family. The joint stuff is 50/50 as far as the title goes, we split equally.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes equal ownership on the joint assets.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Thanks. Any foreign properties or income overseas?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, all UK-based.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. On the buy-to-lets, are they both currently tenanted and generating that £18k jointly, like are both occupied?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes both tenanted, rent's steady, occasional voids but overall about £18K gross",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And any major upcoming works on the BTLs that could need big cash outlay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "One roof needs some work next year maybe, maybe five to ten thousand, depending, so that could be a cost.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah could be, we'll know more after contractor quotes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay good to know, we'll include a buffer for that in scenarios. About mortgage interest rates — are they fixed or variable?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Main is fixed for a while, BTLs are tracker rates so they vary a bit.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "All right. On pension beneficiaries — have you nominated beneficiaries on your pension schemes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes I think so, but might need to update names.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mine too, check is needed.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "I'll remind you to check nominations — important for estate planning. Any other financial advisers you've worked with previously?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No not really, we've self-managed mostly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We used an adviser once for a one-off but not ongoing.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. On sustainability of income in retirement, will you continue to receive any rental income post-retirement if you keep the BTLs?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Potentially yes, if we keep them they could provide rental income in retirement.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Would you consider passing BTLs to kids later or selling to release capital?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We don't have kids, so likely sell or leave to siblings maybe, not sure.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes probably sell eventually or leave to family if that's what we choose.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Anything about pensions and pensions draws — do you want to take tax-free cash at 25% at retirement?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes likely take the 25% tax-free lump sum, Sophie wants access to some cash.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same. We'll probably take some tax-free cash and then drawdown the rest.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. For Daniels DB transfer, we'll show effect of taking transfer versus taking pension at state pension age etc. Clear.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Thanks, appreciate that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, final few things — client identifiers, nationality British, yes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes British.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "British as well.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Town city Chelsea, Greater London, United Kingdom, moved in 2018 — all noted.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, I will send an email summarising today's notes and a list of documents to upload. Any questions from you before I close?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Um, what's the earliest we could actually implement a sale if we chose to sell a BTL?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Depends on market and estate agents, but practically three to six months to market, sell, complete — we can model immediate sale assuming quick market at estimated valuation.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "And CGT on sale — you'll include estimates?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yes I'll include capital gains tax estimates and net proceeds after paying off mortgage and fees.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Sound. Thanks.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "No problem. Anything else you want me to note about the wills or power of attorney?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Just remind us to update beneficiary nominations on pensions when we meet.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Will do. I'll also add powers of attorney paperwork to our checklist.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Great. Also could you recommend a solicitor for wills if we need one?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yes I'll include a couple of recommended solicitors we've worked with in Chelsea and central London.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Perfect.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, last housekeeping — any accessibility or preferred document formats?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "PDFs are fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "PDF ideally, yeah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Right I'll stop there. I'll send the email and we'll book the follow up for two weeks — shall I aim for Thursday afternoon?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Thursday afternoon works for me, Sophie.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Works for Dan too.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. Thanks so much for your time today. Any final thoughts?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No that's all, thanks Sam.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Thanks Sam, appreciate it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "You're very welcome. Speak soon, bye.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Bye.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Bye.",
+      "timestamp": null
+    }
+  ],
+  "speakers": [
+    "advisor",
+    "client1",
+    "client2"
+  ]
+}

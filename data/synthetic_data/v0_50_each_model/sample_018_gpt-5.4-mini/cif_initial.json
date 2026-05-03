@@ -1,0 +1,188 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Natalie",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Nat",
+    "pronouns": "",
+    "date_of_birth": "1984-07-19",
+    "place_of_birth": "Leeds",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Separated",
+    "home_phone": "",
+    "mobile_phone": "07 9841 2265",
+    "email_address": "natalie.hughes@example.co.uk"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "LS12 3QH",
+    "house_name_or_number": "24",
+    "street_name": "Moor Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "West Yorkshire",
+    "country": "UK",
+    "move_in_date": "2021-05-14",
+    "previous_addresses": "Moved from a smaller flat in Bramley after separation; lived in Leeds all her adult life."
+  },
+  "dependants": [
+    {
+      "name": "Elliot Hughes",
+      "date_of_birth": "2015-03-02",
+      "dependent_until": "2033-08-31"
+    },
+    {
+      "name": "Mia Hughes",
+      "date_of_birth": "2018-11-27",
+      "dependent_until": "2036-08-31"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 18 64 52 D",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Police Sergeant",
+    "employer": "West Yorkshire Police",
+    "employment_started": "2011-09-05",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Shift-based role with overtime and occasional weekend premiums."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£3,250",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Police overtime",
+      "amount": "£250",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "Single income household; child benefit received separately and not included here.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£210",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "remaining 18 months"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£895",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£168",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Gas and electricity",
+        "amount": "£145",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "average"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution",
+      "provider": "West Yorkshire Pension Fund",
+      "value": "£28,400",
+      "policy_number": "WYPF-482901"
+    }
+  ],
+  "pensions_notes": "Regular employee contributions deducted from payroll; no private pension at present.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Barclays",
+      "value": "£7,800"
+    }
+  ],
+  "savings_and_investments_notes": "Small emergency fund held in cash savings for household resilience.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally fit and active; no ongoing medical issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Review protection for the children and check whether existing workplace pension contributions are sufficient. She would also like to build a larger emergency fund and plan for university costs in future."
+}

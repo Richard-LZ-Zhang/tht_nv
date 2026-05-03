@@ -1,0 +1,176 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Michael",
+    "middle_names": null,
+    "last_name": "Harris",
+    "known_as": "Mike",
+    "pronouns": null,
+    "date_of_birth": "1964",
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Laura",
+    "middle_names": null,
+    "last_name": "Harris",
+    "known_as": "Laura",
+    "pronouns": null,
+    "date_of_birth": "1966",
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Columbus",
+    "county": "Ohio",
+    "country": "United States",
+    "move_in_date": "June 2019",
+    "previous_addresses": "Indiana before moving to Columbus"
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": "Late 60s",
+    "occupation": "Shift supervisor",
+    "employer": "Riverfront Market",
+    "employment_started": "Late 2018",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Works part-time shifts. Hours vary and extra shifts are occasional."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Around 67",
+    "occupation": "Program coordinator",
+    "employer": "A non-profit",
+    "employment_started": "About 4 years ago",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Role is mostly hybrid. Possible small pay increase, but nothing major expected."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment income from Riverfront Market",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Employment income from non-profit role",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "No regular side income. Household income is mainly from the two jobs, with occasional extra shifts for client1 and rare small bonus potential for client2.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$310",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "monthly"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$1,450",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "monthly"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and internet",
+        "amount": "$285",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "monthly"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$18,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "403(b)",
+      "provider": "TIAA",
+      "value": "$26,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Both contribute when affordable. No other pension pots known.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account",
+      "provider": null,
+      "value": "$4,200"
+    }
+  ],
+  "savings_and_investments_notes": "This is the main emergency fund. No brokerage or other non-pension investments reported.",
+  "health_client_1": {
+    "current_state_of_health": "Generally okay with managed mild high blood pressure",
+    "state_of_health_explanation": "Mild high blood pressure, controlled with medication and lifestyle efforts",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care needs reported",
+    "will_exists": "No",
+    "information_about_will": "No will in place",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No power of attorney in place"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Generally fine",
+    "state_of_health_explanation": "Seasonal allergies only",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care needs reported",
+    "will_exists": "No",
+    "information_about_will": "No will in place",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No power of attorney in place"
+  },
+  "objectives": "Build a stronger emergency fund, ease monthly cash-flow pressure, and create a simple retirement income plan over the next five to ten years."
+}

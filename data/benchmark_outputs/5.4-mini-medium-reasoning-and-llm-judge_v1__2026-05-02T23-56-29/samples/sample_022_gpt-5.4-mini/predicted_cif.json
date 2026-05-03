@@ -1,0 +1,200 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Robert",
+    "middle_names": "J",
+    "last_name": "Miller",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Linda",
+    "middle_names": null,
+    "last_name": "Miller",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Chicago",
+    "county": null,
+    "country": "United States",
+    "move_in_date": "June 2012",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former bank branch manager",
+    "employer": "JPMorgan Chase",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired from JPMorgan Chase."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former administrative assistant",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired."
+  },
+  "incomes": [
+    {
+      "owner": "joint",
+      "name": "Social Security",
+      "amount": "$3,450",
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bank pension",
+      "amount": "$650",
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Credit card payment",
+        "amount": null,
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Healthcare premiums",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Car insurance",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "JPMorgan Chase",
+      "value": "$145,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Old employer plan",
+      "value": "$38,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": null,
+      "value": "$9,800"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Mild hypertension",
+    "state_of_health_explanation": "Managed with tablets and regular checks.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Basic will.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Basic power of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Arthritis",
+    "state_of_health_explanation": "Manageable, though some days are stiff.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Standard/basic will.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Standard power of attorney."
+  },
+  "objectives": "Maintain a stable retirement budget, cover essential living and medical costs, protect the emergency savings, and preserve capital rather than take investment risk."
+}

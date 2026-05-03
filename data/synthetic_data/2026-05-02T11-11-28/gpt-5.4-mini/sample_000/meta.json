@@ -1,0 +1,14 @@
+{
+  "sample_id": "sample_000",
+  "seed": "scenario-v1:0",
+  "scenario": {
+    "country": "UK",
+    "household": "couple_no_dependants",
+    "client_1_age_bracket": "35-44",
+    "wealth_tier": "modest (tight monthly budget; little savings)",
+    "client_1_occupation_sector": "non-profit / charity",
+    "client_2_age_bracket": "45-54",
+    "client_2_occupation_sector": "technology / software"
+  },
+  "style_example_source": "synthetic_transcript2"
+}

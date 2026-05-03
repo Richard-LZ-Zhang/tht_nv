@@ -1,0 +1,240 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Ethan",
+    "middle_names": "",
+    "last_name": "Marquez",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1992-08-17",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Alyssa",
+    "middle_names": "",
+    "last_name": "Chen",
+    "known_as": "Aly",
+    "pronouns": "",
+    "date_of_birth": "1994-03-02",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned",
+    "postcode": "94107",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Francisco",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Liam Marquez",
+      "date_of_birth": "2018-11-04",
+      "dependent_until": ""
+    },
+    {
+      "name": "Maya Marquez",
+      "date_of_birth": "2021-05-22",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes - United States",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "60",
+    "occupation": "Head of Logistics and Distribution",
+    "employer": "NorthStar Freight Solutions",
+    "employment_started": "A few years ago",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Base salary approximately $220,000 per year; bonus and long-term incentives approximately $85,000 per year. Has NorthStar deferred compensation plan with vesting/distribution restrictions."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes - United States",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "65 (flexible)",
+    "occupation": "Regional Operations Manager",
+    "employer": "Coastline Hospitality Group",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Base salary approximately $82,000 per year; profit share approximately $18,000 per year."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment salary",
+      "amount": "$220,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus and long-term incentives",
+      "amount": "$85,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Employment salary",
+      "amount": "$82,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Profit share",
+      "amount": "$18,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from two investment properties",
+      "amount": "$72,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends and interest",
+      "amount": "$24,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Clients file jointly and are US residents for tax purposes.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage outflows, property taxes and insurance across primary residence and two investment properties",
+        "amount": "$7,800",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$420,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Deferred Compensation Plan",
+      "provider": "NorthStar Freight Solutions",
+      "value": "$265,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$138,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "IRA",
+      "provider": "Schwab",
+      "value": "$95,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "No defined benefit pensions reported. Ethan's deferred compensation plan has vesting and distribution windows and is less flexible than a 401(k).",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage account",
+      "provider": "Schwab",
+      "value": "$1,150,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Across accounts",
+      "value": "$120,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Private equity stake",
+      "provider": "",
+      "value": "$350,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment property",
+      "provider": "Rental property 1",
+      "value": "$780,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment property",
+      "provider": "Rental property 2",
+      "value": "$640,000"
+    }
+  ],
+  "savings_and_investments_notes": "Schwab brokerage is mostly US equities and ETFs, approximately 80% equities, 10% bonds, 10% cash-like holdings, with some international ETFs. Private equity position is illiquid with no near-term liquidity event expected. Investment properties are managed by a property manager and are mostly occupied.",
+  "health_client_1": {
+    "current_state_of_health": "Healthy",
+    "state_of_health_explanation": "No major health concerns reported.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; guardianship provisions for children already included.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Mutual powers of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Healthy",
+    "state_of_health_explanation": "No major health concerns reported.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; guardianship provisions for children already included.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Mutual powers of attorney in place."
+  },
+  "objectives": "Preserve and grow the portfolio while using tax-efficient strategies; buy one additional multi-family investment property within 24 months (ideally around 18 months) likely using financing or a mix of cash and mortgage, with an indicative purchase price of $1.0m-$1.2m and 25%-30% down payment; fund children's education and establish 529 plans; plan for Ethan to retire at age 60; reduce risk and improve liquidity ahead of the property purchase due to concern about market volatility; explore tax-aware funding options for the acquisition including selling selected Schwab lots, holding more liquid assets, bridge-loan scenarios, and possible hedging; review succession and estate planning to pass assets smoothly to the children, including possible trusts and property ownership structures; review life and disability insurance coverage."
+}

@@ -1,0 +1,238 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "James",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Sophie",
+    "middle_names": "Claire",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owner occupied",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Amelia",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Oliver",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "",
+    "occupation": "Director of Fundraising and Partnerships",
+    "employer": "Children First Trust",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher-rate taxpayer",
+    "notes": "Gross annual income of £82,000."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "",
+    "occupation": "Brand Strategy Consultant",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher-rate taxpayer",
+    "notes": "Variable consultancy income of around £54,000 gross annually."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£82,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Consultancy income",
+      "amount": "£54,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Child benefit",
+      "amount": "",
+      "frequency": "monthly",
+      "net_or_gross": "",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Both clients are higher-rate taxpayers. Sophie’s consultancy income is variable.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "£2,450",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Broadband",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Private school fees",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution workplace pension",
+      "provider": "Legal & General",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Personal pension (SIPP)",
+      "provider": "AJ Bell",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Previous employer pension",
+      "provider": "Aviva",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both clients are contributing regularly. Sophie makes occasional top-ups.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client2",
+      "investment_type": "General investment account",
+      "provider": "",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "They hold cash and stocks and shares ISAs, plus Sophie’s general investment account.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Powers of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Powers of attorney in place."
+  },
+  "objectives": "Review retirement readiness, make pension and ISA use as efficient as possible, and ensure there is sufficient protection and accessible capital to support the children’s school fees and future university plans."
+}

@@ -1,0 +1,225 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Ava",
+    "middle_names": "R.",
+    "last_name": "Harrington",
+    "known_as": "Ava",
+    "pronouns": "she/her",
+    "date_of_birth": "1986",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": null,
+    "postcode": "94110",
+    "house_name_or_number": "218",
+    "street_name": "Valencia Street",
+    "address_line_3": "Apt 3B",
+    "address_line_4": null,
+    "town_city": "San Francisco",
+    "county": null,
+    "country": "United States",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "65",
+    "occupation": "Creative Director",
+    "employer": "Lumen Creative Agency",
+    "employment_started": "About 4 years ago",
+    "highest_rate_of_tax_paid": null,
+    "notes": "W-2 income from Lumen; freelance consulting income reported on 1099s; occasional K-1 income from a small partnership."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary from Lumen Creative Agency",
+      "amount": "$220,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Freelance consulting income",
+      "amount": "$3,500",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "$18,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income",
+      "amount": "$5,500",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Freelance income varies month to month. Rental income is from two investment properties in Marin County and Portland, Oregon.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Primary residence mortgage",
+        "amount": "$3,600",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Marin investment property mortgage",
+        "amount": "$2,450",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property taxes",
+        "amount": "$28,000",
+        "frequency": "Annually",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Home insurance and HOA",
+        "amount": "$650",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$480,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Fidelity",
+      "value": "$160,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Schwab",
+      "value": "$95,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client contributes regularly and tries to maximize the 401(k) up to employer limits; possible after-tax contribution option may exist in the plan.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "TD Ameritrade",
+      "value": "$1,250,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Municipal bond portfolio",
+      "provider": "Local muni boutique",
+      "value": "$325,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Family discretionary trust",
+      "provider": "Private trustee",
+      "value": "$850,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings / emergency cash",
+      "provider": "Ally",
+      "value": "$120,000"
+    }
+  ],
+  "savings_and_investments_notes": "Brokerage holds mainly ETFs, index funds, some active names and concentrated single-name positions. Trust is a revocable family trust with discretionary distributions. Munis are in a separate portfolio and include California-exempt, multi-state, and Oregon-exempt holdings.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Regular checkups; no health concerns mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current need and not planning to buy separate long-term care cover.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills are in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Marcus Reid, Esq."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve capital, reduce tax drag, and plan to retire comfortably at age 65. Wants estate planning support, tax-efficient portfolio restructuring, and a small foundation focused on arts education, likely within the next year. Also wants to reduce volatility, improve diversification, explore tax-loss harvesting, gradual Roth conversions, and keep investment management relatively delegated and conservative at first."
+}

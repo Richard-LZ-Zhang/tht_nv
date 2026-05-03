@@ -1,0 +1,202 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Andrew",
+    "middle_names": "J",
+    "last_name": "Harrison",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1959-11-12",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Margaret",
+    "middle_names": null,
+    "last_name": "Harrison",
+    "known_as": "Maggie",
+    "pronouns": null,
+    "date_of_birth": "1958-04-03",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": "18",
+    "street_name": "Cheadle Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Didsbury",
+    "county": null,
+    "country": null,
+    "move_in_date": "July 2001",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Retired",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": null
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Retired",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Final salary pension",
+      "amount": "£28,500",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Drawdown pension income",
+      "amount": "£15,000",
+      "frequency": "Annually",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "State pension",
+      "amount": "£18,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends and interest",
+      "amount": "£9,600",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Joint drawdown withdrawals from the DC pots were discussed as about £18,000-£20,000 a year between them; Margaret said her own drawdown income is roughly £15,000 a year.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£1,900",
+        "frequency": "Annually",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance and maintenance",
+        "amount": "£3,200",
+        "frequency": "Annually",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Final salary pension",
+      "provider": null,
+      "value": "£450,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SIPP drawdown",
+      "provider": null,
+      "value": "£190,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SIPP",
+      "provider": "Fidelity",
+      "value": "£120,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Andrew said he took tax-free cash when he started drawdown years ago; the final salary scheme is a defined benefit pension with possible spouse's benefits.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": "Vanguard",
+      "value": "£230,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Santander",
+      "value": "£45,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Trading account / brokerage",
+      "provider": "Hargreaves Lansdown",
+      "value": "£160,000"
+    }
+  ],
+  "savings_and_investments_notes": "Most investments are joint; the SIPPs are held individually.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Recovered well from a knee replacement in 2020; attends GP check-ups.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will dated 2018.",
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Has hypertension and reduced mobility; wants to plan for possible later-life care.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "Potential future care need",
+    "long_term_care_explanation": "Concern about future care costs because of reduced mobility.",
+    "will_exists": "Yes",
+    "information_about_will": "Will dated 2017.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Andrew Harrison holds LPA for health and finance."
+  },
+  "objectives": "Capital preservation, predictable drawdown, minimising tax, managing sequencing risk and market volatility, possible lump-sum gifts to adult children, planning for long-term care, and leaving a legacy to the children."
+}

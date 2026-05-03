@@ -1,0 +1,207 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Laura",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgage",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "",
+    "country": "",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Eleanor",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Oliver",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "",
+    "occupation": "Operations Manager",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": "",
+    "occupation": "Primary School Teacher",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£5,400",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£2,150",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Child Benefit",
+      "amount": "£188",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Daniel also receives a small annual bonus.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car loan",
+        "amount": "£265",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage payment",
+        "amount": "£1,420",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£210",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "",
+      "value": "£84,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace pension",
+      "provider": "",
+      "value": "£62,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both clients contribute through payroll and employer matching is in place.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": "£28,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "",
+      "value": "£41,200"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Regular savings account",
+      "provider": "",
+      "value": "£9,800"
+    }
+  ],
+  "savings_and_investments_notes": "They are building savings for home improvements and their children's future education.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic wills reviewed in 2022",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic wills reviewed in 2022",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "They want to review retirement planning, strengthen family protection, and make better use of surplus cash in a tax-efficient way while keeping the mortgage comfortably affordable."
+}

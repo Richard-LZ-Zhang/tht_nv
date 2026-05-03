@@ -1,0 +1,175 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "R.",
+    "last_name": "Martinez",
+    "known_as": "Dan",
+    "pronouns": "he/him",
+    "date_of_birth": "1994-07-10",
+    "place_of_birth": "San Diego, CA",
+    "nationality": "United States",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "+1 619-555-4812",
+    "email_address": "dan.martinez@email.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "92101",
+    "house_name_or_number": "1202",
+    "street_name": "Island Ave",
+    "address_line_3": "Apt 4B",
+    "address_line_4": "",
+    "town_city": "San Diego",
+    "county": "San Diego County",
+    "country": "United States",
+    "move_in_date": "2023-09-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Mechanical Engineer",
+    "employer": "Pacific Precision Manufacturing LLC",
+    "employment_started": "2018-06-18",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Works on CNC process improvement and product design."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$85,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Overtime / Bonuses (est.)",
+      "amount": "$3,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Student Loan",
+        "amount": "$250",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,700",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities & Internet",
+        "amount": "$160",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$28,500",
+      "policy_number": "VN-0091283"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash Savings (High Yield Savings)",
+      "provider": "Ally Bank",
+      "value": "$6,200"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Individual Brokerage",
+      "provider": "Robinhood",
+      "value": "$4,350"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions; regular check-ups.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build an emergency fund of 3–6 months' expenses, increase 401(k) contributions to employer match level, and save for a down payment on a home within 5 years."
+}

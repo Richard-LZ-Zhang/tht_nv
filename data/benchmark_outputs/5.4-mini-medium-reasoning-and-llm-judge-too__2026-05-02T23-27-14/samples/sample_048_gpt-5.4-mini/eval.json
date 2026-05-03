@@ -1,0 +1,1180 @@
+{
+  "field_scores": [
+    {
+      "path": "client_1.first_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Sarah",
+      "gt_value": "Sarah"
+    },
+    {
+      "path": "client_1.middle_names",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_1.last_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Miller",
+      "gt_value": "Miller"
+    },
+    {
+      "path": "client_1.known_as",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Sarah",
+      "gt_value": "Sarah"
+    },
+    {
+      "path": "client_1.pronouns",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_1.date_of_birth",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "24 November 1975",
+      "gt_value": ""
+    },
+    {
+      "path": "client_1.place_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Leeds",
+      "gt_value": "Leeds"
+    },
+    {
+      "path": "client_1.nationality",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_1.gender",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Female"
+    },
+    {
+      "path": "client_1.legal_sex",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Female"
+    },
+    {
+      "path": "client_1.marital_status",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Separated",
+      "gt_value": "Separated"
+    },
+    {
+      "path": "client_1.home_phone",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_1.mobile_phone",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_1.email_address",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.first_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.middle_names",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.last_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.known_as",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.pronouns",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.date_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.place_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.nationality",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.gender",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.legal_sex",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.marital_status",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.home_phone",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.mobile_phone",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.email_address",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.ownership_status",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Private rent",
+      "gt_value": "Private rent"
+    },
+    {
+      "path": "current_address.postcode",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.house_name_or_number",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.street_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.address_line_3",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.address_line_4",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.town_city",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Leeds",
+      "gt_value": "Leeds"
+    },
+    {
+      "path": "current_address.county",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.country",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.move_in_date",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.previous_addresses",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "dependants[0].name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Emily",
+      "gt_value": "Emily"
+    },
+    {
+      "path": "dependants[0].date_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "dependants[0].dependent_until",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "for a few years yet",
+      "gt_value": ""
+    },
+    {
+      "path": "dependants[1].name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Jacob",
+      "gt_value": "Jacob"
+    },
+    {
+      "path": "dependants[1].date_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "dependants[1].dependent_until",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "for a few years yet",
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.country_domiciled",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.resident_for_tax",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.national_insurance_number",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.employment_status",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Full-time employed",
+      "gt_value": "Employed full-time"
+    },
+    {
+      "path": "employment_client_1.desired_retirement_age",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "60",
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.occupation",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "HGV driver",
+      "gt_value": "HGV driver"
+    },
+    {
+      "path": "employment_client_1.employer",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Northern Freight Logistics Ltd",
+      "gt_value": "Northern Freight Logistics Ltd"
+    },
+    {
+      "path": "employment_client_1.employment_started",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "2018",
+      "gt_value": "2018"
+    },
+    {
+      "path": "employment_client_1.highest_rate_of_tax_paid",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.notes",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "Occasional overtime; base take-home pay around £2,150 net per month.",
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.country_domiciled",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.resident_for_tax",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.national_insurance_number",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.employment_status",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.desired_retirement_age",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.occupation",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.employer",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.employment_started",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.highest_rate_of_tax_paid",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.notes",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "incomes[0].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "incomes[0].name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "child maintenance",
+      "gt_value": "Child maintenance"
+    },
+    {
+      "path": "incomes[0].amount",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "£320",
+      "gt_value": "£320"
+    },
+    {
+      "path": "incomes[0].frequency",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "monthly",
+      "gt_value": "monthly"
+    },
+    {
+      "path": "incomes[0].net_or_gross",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "net"
+    },
+    {
+      "path": "incomes[0].timeframe",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "current",
+      "gt_value": "current"
+    },
+    {
+      "path": "incomes[missed_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "incomes[missed_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Take-home pay"
+    },
+    {
+      "path": "incomes[missed_0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "£2,150"
+    },
+    {
+      "path": "incomes[missed_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "monthly"
+    },
+    {
+      "path": "incomes[missed_0].net_or_gross",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "net"
+    },
+    {
+      "path": "incomes[missed_0].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "current"
+    },
+    {
+      "path": "incomes[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "employment income",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£2,150",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "monthly",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].net_or_gross",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "net",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "current",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "overtime",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£100-£200",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "occasional",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "variable",
+      "gt_value": null
+    },
+    {
+      "path": "incomes_notes",
+      "metric": "embedding",
+      "score": 0.440288457322933,
+      "output_value": "Child benefit was mentioned but asked to be left out. Overtime is occasional and not guaranteed.",
+      "gt_value": "Income is only just covering essentials; Sarah relies on careful budgeting and the occasional overtime shift when available."
+    },
+    {
+      "path": "expenses.loan_repayments[0].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "expenses.loan_repayments[0].name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "car finance",
+      "gt_value": "Car finance"
+    },
+    {
+      "path": "expenses.loan_repayments[0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£298",
+      "gt_value": ""
+    },
+    {
+      "path": "expenses.loan_repayments[0].frequency",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "monthly",
+      "gt_value": "monthly"
+    },
+    {
+      "path": "expenses.loan_repayments[0].timeframe",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "current",
+      "gt_value": "current"
+    },
+    {
+      "path": "expenses.loan_repayments[missed_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "expenses.loan_repayments[missed_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Store card balance"
+    },
+    {
+      "path": "expenses.loan_repayments[missed_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "monthly"
+    },
+    {
+      "path": "expenses.loan_repayments[missed_0].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "current"
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "store card minimum payment",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£45",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "monthly",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "current",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[0].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "expenses.housing_expenses[0].name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "rent",
+      "gt_value": "Rent"
+    },
+    {
+      "path": "expenses.housing_expenses[0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£795",
+      "gt_value": ""
+    },
+    {
+      "path": "expenses.housing_expenses[0].frequency",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "monthly",
+      "gt_value": "monthly"
+    },
+    {
+      "path": "expenses.housing_expenses[0].timeframe",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "current",
+      "gt_value": "current"
+    },
+    {
+      "path": "expenses.housing_expenses[1].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "expenses.housing_expenses[1].name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "council tax",
+      "gt_value": "Council tax"
+    },
+    {
+      "path": "expenses.housing_expenses[1].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£162",
+      "gt_value": ""
+    },
+    {
+      "path": "expenses.housing_expenses[1].frequency",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "monthly",
+      "gt_value": "monthly"
+    },
+    {
+      "path": "expenses.housing_expenses[1].timeframe",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "current",
+      "gt_value": "current"
+    },
+    {
+      "path": "expenses.housing_expenses[2].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "expenses.housing_expenses[2].name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "gas and electricity",
+      "gt_value": "Gas and electricity"
+    },
+    {
+      "path": "expenses.housing_expenses[2].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£150-£160",
+      "gt_value": ""
+    },
+    {
+      "path": "expenses.housing_expenses[2].frequency",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "monthly",
+      "gt_value": "monthly"
+    },
+    {
+      "path": "expenses.housing_expenses[2].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "variable",
+      "gt_value": "current"
+    },
+    {
+      "path": "expenses.housing_expenses[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[extra_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "broadband",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[extra_0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£35",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[extra_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "monthly",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[extra_0].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "current",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[extra_1].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "joint",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[extra_1].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "phones",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[extra_1].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£60",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[extra_1].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "monthly",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[extra_1].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "current",
+      "gt_value": null
+    },
+    {
+      "path": "pensions[missed_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "pensions[missed_0].plan_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Workplace pension"
+    },
+    {
+      "path": "pensions[missed_0].value",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "£6,400"
+    },
+    {
+      "path": "pensions[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "pensions[extra_0].plan_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "workplace pension",
+      "gt_value": null
+    },
+    {
+      "path": "pensions[extra_0].provider",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Legal & General",
+      "gt_value": null
+    },
+    {
+      "path": "pensions[extra_0].value",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£6,400",
+      "gt_value": null
+    },
+    {
+      "path": "pensions_notes",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "Client believes there may be an old pension pot from a previous job, but details are unknown.",
+      "gt_value": ""
+    },
+    {
+      "path": "savings_and_investments[0].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "savings_and_investments[0].investment_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "cash savings pot",
+      "gt_value": "Cash savings"
+    },
+    {
+      "path": "savings_and_investments[0].provider",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "savings_and_investments[0].value",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "£850",
+      "gt_value": "£850"
+    },
+    {
+      "path": "savings_and_investments_notes",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "Instant-access emergency savings only; no ISA, investments, or premium bonds mentioned.",
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.current_state_of_health",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Good",
+      "gt_value": "Good"
+    },
+    {
+      "path": "health_client_1.state_of_health_explanation",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "No conditions or medication mentioned; non-smoker; no recent hospital stays.",
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.smoker",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "No",
+      "gt_value": "No"
+    },
+    {
+      "path": "health_client_1.cigarettes_per_day",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.smoker_since",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.long_term_care_needed",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.long_term_care_explanation",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.will_exists",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "No",
+      "gt_value": "No"
+    },
+    {
+      "path": "health_client_1.information_about_will",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "No will in place.",
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.power_of_attorney",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "No",
+      "gt_value": "No"
+    },
+    {
+      "path": "health_client_1.details_of_individual_with_power_of_attorney",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.current_state_of_health",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.state_of_health_explanation",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.smoker",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.cigarettes_per_day",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.smoker_since",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.long_term_care_needed",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.long_term_care_explanation",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.will_exists",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.information_about_will",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.power_of_attorney",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.details_of_individual_with_power_of_attorney",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "objectives",
+      "metric": "embedding",
+      "score": 0.7958121745325342,
+      "output_value": "Protect the children, set up guardianship/will arrangements, reduce monthly pressure, and build an emergency buffer or savings cushion.",
+      "gt_value": "Start protecting the children financially, reduce monthly outgoings where possible, and build a more secure buffer for unexpected costs."
+    }
+  ],
+  "overall": 0.6172932965357041,
+  "exact_match_avg": 0.6174496644295302,
+  "embedding_avg": 0.6157400421236978,
+  "section_averages": {
+    "client_1": 0.7857142857142857,
+    "client_2": 1.0,
+    "current_address": 1.0,
+    "dependants": 0.6666666666666666,
+    "employment_client_1": 0.7,
+    "employment_client_2": 1.0,
+    "incomes": 0.21739130434782608,
+    "incomes_notes": 0.440288457322933,
+    "expenses": 0.38461538461538464,
+    "pensions": 0.0,
+    "pensions_notes": 0.0,
+    "savings_and_investments": 0.75,
+    "savings_and_investments_notes": 0.0,
+    "health_client_1": 0.8181818181818182,
+    "health_client_2": 1.0,
+    "objectives": 0.7958121745325342
+  },
+  "llm_judge_issues": [
+    {
+      "section": "incomes_notes",
+      "explanation": "The notes omit that Sarah's income is only just covering essentials and that she relies on careful budgeting, which is explicitly supported in the transcript when she says it is \"bit hand to mouth\" and \"basically\" everything goes on bills. The output mentions child benefit and overtime, but not this key affordability context from the GT."
+    }
+  ],
+  "llm_judge_reported_mistakes": 1
+}

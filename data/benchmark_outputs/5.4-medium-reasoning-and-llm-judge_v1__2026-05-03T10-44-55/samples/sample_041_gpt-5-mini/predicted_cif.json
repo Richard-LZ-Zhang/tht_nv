@@ -1,0 +1,224 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Charles",
+    "middle_names": "A.",
+    "last_name": "Dunbar",
+    "known_as": "Charlie",
+    "pronouns": "",
+    "date_of_birth": "April 1965",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Maria",
+    "middle_names": "",
+    "last_name": "Dunbar",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "November 1963",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Rent",
+    "postcode": "44114",
+    "house_name_or_number": "142",
+    "street_name": "Maplewood Avenue",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Cleveland",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "July 2018",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": "",
+    "occupation": "Store supervisor",
+    "employer": "Cornerstone Grocery",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Income is variable due to shifts and occasional overtime; usual net monthly income about $1,800 and can fall to around $1,500 in lower-hour months. No set retirement age."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "Hope Horizon",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Net monthly income is described as steady at about $2,100. No set retirement age. Client believes employer may offer a match on retirement contributions but details are not confirmed."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment income - Cornerstone Grocery",
+      "amount": "$1,800",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Employment income - Hope Horizon",
+      "amount": "$2,100",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Social Security",
+      "amount": "$450",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Charlie’s income is variable and may drop to around $1,500 net in some months. Maria’s income is steady. No regular bonuses or side gigs were disclosed; Charlie may occasionally receive overtime.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$320",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Credit card minimum payments",
+        "amount": "$120",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$1,050",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities (electric, water, gas)",
+        "amount": "$220",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Groceries",
+        "amount": "$350",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Phone bills and subscriptions",
+        "amount": "$100",
+        "frequency": "Monthly",
+        "priority": "Discretionary",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Entertainment/eating out",
+        "amount": "$100",
+        "frequency": "Monthly",
+        "priority": "Discretionary",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Car insurance",
+        "amount": "$100",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Cornerstone Retirement Plan",
+      "value": "$8,200",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "403(b)",
+      "provider": "Hope Horizon Retirement",
+      "value": "$12,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both clients are making small contributions. They believe employer matching may be available but do not know the exact match details. No pension loans, no other pensions from previous jobs, and no intention to access funds early.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Emergency savings account",
+      "provider": "Local Credit Union",
+      "value": "$1,600"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency savings are fully available and not earmarked for another purpose. Clients would like to build this to around $4,000-$5,000 (about three months of rent and bills). No other savings or investments disclosed.",
+  "health_client_1": {
+    "current_state_of_health": "Managed high blood pressure",
+    "state_of_health_explanation": "Takes medication for high blood pressure; condition is managed and checked periodically by a doctor. No other major health issues disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "No major health issues disclosed",
+    "state_of_health_explanation": "Client reported no big health issues otherwise.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Primary goals are to stabilise the monthly budget, stop living hand to mouth, pay down high-interest credit card debt first, then build emergency savings to roughly three months of expenses ($4,000-$5,000), and later review/increase retirement contributions to capture any employer match. They are concerned about a possible rent increase later this year and want help assessing affordability, potential card consolidation, renter’s insurance, and affordable will/POA setup."
+}

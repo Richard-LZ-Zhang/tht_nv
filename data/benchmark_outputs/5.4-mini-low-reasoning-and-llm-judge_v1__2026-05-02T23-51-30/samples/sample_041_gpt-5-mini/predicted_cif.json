@@ -1,0 +1,224 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Charlie",
+    "middle_names": "A.",
+    "last_name": "Dunbar",
+    "known_as": "Charlie",
+    "pronouns": null,
+    "date_of_birth": "April 1965",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Maria",
+    "middle_names": null,
+    "last_name": "Dunbar",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "November 1963",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "44114",
+    "house_name_or_number": "142",
+    "street_name": "Maplewood Avenue",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Cleveland",
+    "county": null,
+    "country": null,
+    "move_in_date": "July 2018",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": null,
+    "occupation": "Store supervisor",
+    "employer": "Cornerstone Grocery",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Variable income; usually around £1,800 net per month, sometimes as low as £1,500. Small pension contribution from pay."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": "Hope Horizon",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Around £2,100 net per month. Small pension contribution from pay."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment income",
+      "amount": "£1,800",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Employment income",
+      "amount": "£2,100",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Social Security",
+      "amount": "£450",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Client 1 income is variable and can drop to around £1,500 in quieter months; occasional overtime. Client 2 income is steady.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "£320",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Credit card minimum payments",
+        "amount": "£120",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "£1,050",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities (electric, water, gas)",
+        "amount": "£220",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Groceries",
+        "amount": "£350",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Phone bills / subscriptions",
+        "amount": "£100",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Car insurance",
+        "amount": "£100",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Entertainment / eating out",
+        "amount": "£100",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401k",
+      "provider": "Cornerstone Retirement Plan",
+      "value": "£8,200",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "403b",
+      "provider": "Hope Horizon Retirement",
+      "value": "£12,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "No pension loans. No other pensions or rollover accounts known.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Emergency savings account",
+      "provider": "Local Credit Union",
+      "value": "£1,600"
+    }
+  ],
+  "savings_and_investments_notes": "All emergency savings are available. No other savings/investments mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Generally okay; managed high blood pressure",
+    "state_of_health_explanation": "Takes medication for high blood pressure and is monitored by a doctor periodically.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will currently in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "No major health issues reported",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will currently in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Stabilise the monthly budget; pay down credit card debt; build emergency savings to around three months of expenses (£4,000-£5,000 target, roughly £5,000); review employer pension contributions/matching; reduce spending if needed to manage any future rent increase; consider affordable wills/POA and renter's insurance."
+}

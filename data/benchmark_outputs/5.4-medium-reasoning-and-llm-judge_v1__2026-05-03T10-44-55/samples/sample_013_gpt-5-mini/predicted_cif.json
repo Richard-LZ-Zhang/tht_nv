@@ -1,0 +1,209 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Robert",
+    "middle_names": "A.",
+    "last_name": "Henderson",
+    "known_as": "Bob",
+    "pronouns": "",
+    "date_of_birth": "1965-08-14",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": "robert.h@hendersonlaw.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owner occupier",
+    "postcode": "",
+    "house_name_or_number": "1450",
+    "street_name": "North Lake Shore Drive",
+    "address_line_3": "Unit 21B",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "Illinois",
+    "country": "USA",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US resident for tax",
+    "national_insurance_number": "",
+    "employment_status": "Senior partner",
+    "desired_retirement_age": "65",
+    "occupation": "Corporate lawyer, M&A specialist",
+    "employer": "Whitfield & Crane LLP",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Senior partner in corporate law. Plans to phase down billable hours over the next five years, moving toward more advisory work and full retirement around age 65."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Partnership distribution",
+      "amount": "$420,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income",
+      "amount": "$72,000",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "$36,500",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Partnership income is expected to taper as billable hours reduce. Rental properties are performing well with low tenant turnover and no major capex currently. Client mainly uses dividends and occasional Merrill withdrawals for cashflow.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Margin loan",
+        "amount": "$45,000",
+        "frequency": "Outstanding",
+        "priority": "",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Condo association fees",
+        "amount": "$1,200",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Property taxes",
+        "amount": "$18,400",
+        "frequency": "Annual",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$1,250,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "Whitfield & Crane LLP",
+      "value": "$720,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "$620,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Whitfield & Crane DB value is an approximate present value. Formal lump sum versus annuity options have not yet been requested, though client believes both may be available. Client is still contributing modestly to the Fidelity 401(k).",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Merrill Lynch",
+      "value": "$3,200,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Private equity",
+      "provider": "Assorted GPs / private funds",
+      "value": "$950,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash and CDs",
+      "provider": "",
+      "value": "$240,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Second home equity",
+      "provider": "",
+      "value": "$1,100,000"
+    }
+  ],
+  "savings_and_investments_notes": "Merrill account is a taxable brokerage holding roughly 70% equities and 30% bonds, plus some individual stocks. Client wants to rebalance over time toward more income-oriented assets. Private equity holdings have possible exits in the next 12 to 24 months but are subject to lock-ups, GP consent, and transfer restrictions. Client prefers opportunistic, tax-aware realizations rather than forced sales.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Overall good health; takes a statin for cholesterol and reports no major medical conditions otherwise.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "No long-term care insurance in place.",
+    "will_exists": "Yes",
+    "information_about_will": "Will updated in 2022. Includes charitable bequests and some bequests to cousins. Client also has a revocable trust and a donor advised fund.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Michael R. Lane is attorney in fact."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Phase down work over the next five years and move to full retirement around age 65. Preserve capital while generating sustainable retirement income of about $200,000 to $300,000 per year from liquid assets, in addition to rental and dividend income. Crystallize some private equity holdings opportunistically and tax-efficiently, then rebalance toward income-producing assets such as bonds and dividend-oriented investments. Review DB pension options, model cashflow under phased retirement, maintain regular charitable giving and potentially increase it, and keep a cash/liquidity buffer of roughly $200,000 to $300,000. Risk tolerance is moderately conservative with a focus on capital preservation, income, and predictability."
+}

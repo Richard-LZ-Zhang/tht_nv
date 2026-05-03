@@ -1,0 +1,202 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Martin",
+    "middle_names": "James",
+    "last_name": "Ellis",
+    "known_as": "Martin",
+    "pronouns": "",
+    "date_of_birth": "1957-04-18",
+    "place_of_birth": "Liverpool, UK",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Widowed",
+    "home_phone": "",
+    "mobile_phone": "07721 456983",
+    "email_address": "martin.ellis@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "SW3 5RP",
+    "house_name_or_number": "14",
+    "street_name": "Carlyle Gardens",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "United Kingdom",
+    "move_in_date": "2018-09-14",
+    "previous_addresses": "Former main residence in Cheshire; kept as a buy-to-let since 2020."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 18 44 72 C",
+    "employment_status": "Retired",
+    "desired_retirement_age": "66",
+    "occupation": "Former hotel and retail business owner",
+    "employer": "Ellis Hospitality Group Ltd (retired director)",
+    "employment_started": "1984-06-01",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Sold majority interest in a regional boutique hotel chain in 2021; now oversees a small family office."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£1,030",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental Income",
+      "amount": "£2,400",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend Income",
+      "amount": "£18,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Income is supplemented by investment returns from the family office portfolio.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Buy-to-let mortgage",
+        "amount": "£1,250",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£286",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Service charge",
+        "amount": "£420",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "Hargreaves Lansdown",
+      "value": "£820,000",
+      "policy_number": "HL-44710291"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": "Former employer scheme",
+      "value": "£610,000",
+      "policy_number": "DB-UK-11984"
+    }
+  ],
+  "pensions_notes": "Benefits crystallised partly; income taken flexibly from the SIPP and DB pension in payment.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£185,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Investment portfolio",
+      "provider": "Fidelity",
+      "value": "£1,450,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": "NS&I",
+      "value": "£50,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Commercial property holding",
+      "provider": "Private limited company",
+      "value": "£2,300,000"
+    }
+  ],
+  "savings_and_investments_notes": "Holds multiple properties including the main London residence, a Cheshire rental, and a small commercial unit above a retail parade.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally well with controlled blood pressure; walks daily and remains active.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will updated in 2023; executors are his solicitor and adult niece.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Property and financial affairs LPA in place, appointed to his niece, Sarah Ellis."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Review retirement cashflow and tax efficiency across pensions, investments and rental property. Preserve capital, maintain income for travel and philanthropic giving, and ensure estate planning remains organised."
+}

@@ -1,0 +1,226 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": "James",
+    "last_name": "Harrington",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Claire",
+    "middle_names": "Elizabeth",
+    "last_name": "Harrington",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Huddersfield",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "2016",
+    "previous_addresses": "Previously lived in the Leeds area before moving to Huddersfield in 2016."
+  },
+  "dependants": [
+    {
+      "name": null,
+      "date_of_birth": null,
+      "dependent_until": "Independent adult child"
+    },
+    {
+      "name": null,
+      "date_of_birth": null,
+      "dependent_until": "Independent adult child"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK resident",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Flexible; possibly around 60-62",
+    "occupation": "Operations Director",
+    "employer": "Bramwell Precision Engineering Ltd",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate, with bonus potentially into additional rate",
+    "notes": "Salary £132,000 gross plus average bonus around £24,000 gross."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK resident",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Flexible; wants to stop or cut back before state pension age",
+    "occupation": "Head of Housing Strategy",
+    "employer": "West Yorkshire Combined Authority",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Salary £88,500 gross."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£132,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "£24,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Average/typical"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£88,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from two properties",
+      "amount": "£2,150",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Rental income is from two buy-to-let properties and is managed jointly. Daniel also has employment income plus bonus; Claire has salaried employment.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage",
+        "amount": "£1,250",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£640",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "About 12 months remaining"
+      }
+    ],
+    "housing_expenses": []
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "Fidelity",
+      "value": "£845,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Legal & General",
+      "value": "£312,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Deferred pension",
+      "provider": null,
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": "West Yorkshire Pension Fund",
+      "value": "£525,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Daniel is still contributing to the Legal & General workplace pension through salary sacrifice. Claire's West Yorkshire Pension Fund is deferred and not yet in payment. Both have nominated beneficiaries but they may need reviewing.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "ISAs",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General investments",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Premium Bonds",
+      "provider": null,
+      "value": "£20,000"
+    }
+  ],
+  "savings_and_investments_notes": "Joint cash is held in a mix of easy-access and fixed-rate accounts. They also hold joint investment holdings. Premium Bonds are in Claire's sole name.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Normal aches and pains only; no major issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills made in 2021, leaving assets to each other first and then to the children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each other are named as attorneys."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Normal aches and pains only; no major issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills made in 2021, leaving assets to each other first and then to the children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each other are named as attorneys."
+  },
+  "objectives": "Retirement drawdown and income planning, improving tax efficiency, reducing inheritance tax exposure, and reviewing how to use pensions, cash and property in a joined-up household plan. They also want to understand whether to gift assets, preserve flexibility, and avoid leaving a mess for the children."
+}

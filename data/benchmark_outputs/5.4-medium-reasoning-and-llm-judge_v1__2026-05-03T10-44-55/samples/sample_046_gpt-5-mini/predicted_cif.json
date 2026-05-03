@@ -1,0 +1,197 @@
+{
+  "client_1": {
+    "title": "Dr.",
+    "first_name": "Laura",
+    "middle_names": "M.",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1988-05-12",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Daniel",
+    "middle_names": "R.",
+    "last_name": "Moreno",
+    "known_as": "Dan",
+    "pronouns": "",
+    "date_of_birth": "1976-11-03",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "Walnut Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Boston",
+    "county": "",
+    "country": "USA",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes - US",
+    "national_insurance_number": "",
+    "employment_status": "Full time employed",
+    "desired_retirement_age": "65",
+    "occupation": "Associate Professor",
+    "employer": "Wellington-Bates University",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Has university defined benefit pension and a Vanguard 403(b). Contributes 6% of salary; employer match believed to be up to 5%. Investments are mostly a target date fund plus some index funds."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes - US",
+    "national_insurance_number": "",
+    "employment_status": "Full time employed",
+    "desired_retirement_age": "65",
+    "occupation": "Fleet Supervisor",
+    "employer": "NorthStar Logistics",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Has Fidelity 401(k). Contributes 4%; employer match believed to be up to 3%. Investments are self-selected, mainly Fidelity index funds."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment income",
+      "amount": "$6,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Employment income",
+      "amount": "$4,100",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Adjunct teaching and overtime",
+      "amount": "$6,000",
+      "frequency": "Yearly",
+      "net_or_gross": "",
+      "timeframe": "Occasional"
+    }
+  ],
+  "incomes_notes": "Household leftover after bills is approximately $1,200-$1,400 per month. They try to save a few hundred dollars monthly but not consistently. Utilities and groceries are approximately $900-$1,100 per month combined.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car loan",
+        "amount": "$420",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "3 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage payment",
+        "amount": "$2,100",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "22 years remaining"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance and property tax",
+        "amount": "$450",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "403(b)",
+      "provider": "Vanguard",
+      "value": "$68,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$42,300",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined Benefit Pension",
+      "provider": "Wellington-Bates University",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Laura has both a university defined benefit pension and a Vanguard 403(b). DB pension may have spouse survivor options and needs review. Laura's 403(b) is invested mostly in a target date fund with some index funds. Dan's 401(k) is invested in self-selected Fidelity index funds. Laura may also have a very small old employer retirement plan to locate. Clients want to consolidate smaller retirement accounts and review tax-efficient rollover options.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account (emergency fund)",
+      "provider": "Ally Bank",
+      "value": "$15,800"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "$9,400"
+    }
+  ],
+  "savings_and_investments_notes": "Ally account is a joint emergency fund and they want to maintain 3-6 months of expenses there; three months estimated at roughly $10,000-$12,000. They are comfortable keeping the emergency fund at Ally. Planned future kitchen renovation is roughly $30,000-$40,000 but they do not want to use the emergency fund for it.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "In good health; non-smoker.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care plans discussed; not needed yet.",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; documents stored with lawyer and copies kept at home.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable power of attorney in place, naming spouse."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "In good health; non-smoker.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care plans discussed; not needed yet.",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; documents stored with lawyer and copies kept at home.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable power of attorney in place, naming spouse."
+  },
+  "objectives": "Priority objectives are to build retirement savings to supplement Laura's university pension, review retirement timing in light of market volatility, review beneficiaries, consolidate smaller retirement accounts/old plans, maintain a 3-6 month emergency fund, and assess whether to accelerate mortgage repayment versus invest more. Secondary goals include kitchen renovation in a couple of years, travel savings, reviewing life insurance adequacy, and considering low-carbon investment options."
+}

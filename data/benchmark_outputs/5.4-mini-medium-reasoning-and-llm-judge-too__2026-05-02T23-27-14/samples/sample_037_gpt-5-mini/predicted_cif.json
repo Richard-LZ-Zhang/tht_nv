@@ -1,0 +1,188 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Eleanor",
+    "middle_names": "M.",
+    "last_name": "Garcia",
+    "known_as": "Eleanor",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": "503 555 0172",
+    "email_address": "eleanor.garcia@gmail.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owner with mortgage",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Portland",
+    "county": null,
+    "country": null,
+    "move_in_date": "2016",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Oregon resident; single filer",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": "Mid-60s (not fixed)",
+    "occupation": "Development Director",
+    "employer": "Northwest Community Health Foundation",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Current employer plan is a Vanguard 403(b). Also has speaking and consulting income and usually makes quarterly estimated tax payments."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$108,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Speaking and consulting income",
+      "amount": "$6,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "$2,400",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Consulting/speaking income is variable. Client usually makes quarterly estimated tax payments for consulting income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Mortgage payment",
+        "amount": "$2,150",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property taxes and homeowners insurance",
+        "amount": "$6,200",
+        "frequency": "Annual",
+        "priority": null,
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "403(b)",
+      "provider": "Vanguard",
+      "value": "$245,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$84,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "No defined benefit pension. Previous employer 401(k) has not yet been rolled over and may be consolidated later.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "Charles Schwab",
+      "value": "$68,200"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage",
+      "provider": "Vanguard",
+      "value": "$135,400"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings / high-yield savings",
+      "provider": "Ally",
+      "value": "$28,000"
+    }
+  ],
+  "savings_and_investments_notes": "Client wants to keep the Roth IRA as Roth and leave the emergency fund untouched. Taxable brokerage is used mainly for long-term holdings, index funds, and some dividend stocks.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good health.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will executed in 2019.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Sister Maria Lopez"
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve and grow retirement assets; reduce taxable drag; consolidate accounts sensibly using a phased rollover approach; maintain the Roth IRA as Roth; keep the emergency fund intact; explore sustainable/ESG investing and philanthropy planning, including donor-advised fund strategies; manage market volatility and sequence risk; model retirement income needs around 70% to 80% of current income and include Social Security estimates."
+}

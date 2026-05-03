@@ -1,0 +1,232 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Michael",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "UK",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Fiona",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "UK",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Private tenant / rented",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Leeds",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "2016",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Olivia",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Daniel",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": "Leeds City Council",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receives state pension and local government pension (LGPS) in payment."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Self-employed / freelance / part-time",
+    "desired_retirement_age": null,
+    "occupation": "Freelance marketing consultant",
+    "employer": "Clients (self-employed)",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Income is variable and patchy; sole trader/invoicing clients."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": null,
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Local government pension (LGPS)",
+      "amount": null,
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Freelance marketing income",
+      "amount": null,
+      "frequency": "Variable / project-based",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "No other income or benefits mentioned.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Credit card repayment",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Car costs",
+        "amount": null,
+        "frequency": null,
+        "priority": "Medium",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Insurance",
+        "amount": null,
+        "frequency": null,
+        "priority": "Medium",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "State pension",
+      "provider": "UK State Pension",
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit / local government pension",
+      "provider": "Leeds City Council / LGPS",
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Personal pension",
+      "provider": "Aviva",
+      "value": null,
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Michael's pensions are already in payment. Fiona's Aviva pension is small and not a major part of retirement income.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Emergency savings / cash savings",
+      "provider": "Barclays",
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Savings are described as modest / small. No other investments, shares, premium bonds or crypto mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Good overall",
+    "state_of_health_explanation": "Mild arthritis in the knees; mainly bothersome on stairs or if overdoing it.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is attorney for the other."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No real health issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is attorney for the other."
+  },
+  "objectives": "Maintain household stability and keep on top of monthly bills; build a small emergency buffer; review pension and benefit options; keep cash flow steady and reduce stress."
+}

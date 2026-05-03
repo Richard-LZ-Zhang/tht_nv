@@ -1,0 +1,1239 @@
+{
+  "transcript_turns": [
+    {
+      "speaker": "advisor",
+      "text": "Hi both, can you hear me okay? It’s Sarah from the planning team. I’m sorry, my line was a bit crackly there.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, yeah, we can hear you. Hi Sarah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Hi. Yeah, loud and clear.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Lovely. And am I speaking to Emily Henderson and David Henderson?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, Emily Rose Henderson.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And David Alan Henderson, yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Brilliant, thank you. I’ve got you both down as married as well, is that right?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, married. Since 2011. No—well, no, married, yeah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Before we dive into the serious stuff, how are you both doing? Weather’s been a bit all over the place, hasn’t it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "It has. Yesterday was freezing and then today it’s like spring again. Boston weather, you know.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "And the kids are delighted because they can go back out, which is, um, nice for us and also not nice for us.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Ha, yeah, that makes sense. Kids keep you busy then?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Sofia and Noah, yes. They’re at that stage where one’s hungry every ten minutes and the other one’s got a school project due tomorrow.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Every week there’s another project. It’s, uh, constant.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, right. Well let’s keep this as painless as possible. Today I just want to understand the picture, what’s important to you, and then I’ll come back with a plan. Does that sound okay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, that’s perfect.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "So just to anchor us, you’re at 18 Arborview Road in Boston, yes? Owned with a mortgage?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep, that’s us. Eighteen Arborview Road.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Still paying the mortgage, unfortunately.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Unfortunately, yes. Is that a big monthly payment or manageable?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Um, manageable but not small, if that makes sense. We do feel it in the cash flow each month.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Especially with childcare and, like, all the other life stuff.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, noted. I’m not going to get lost in the mortgage details today, we’ll come to that later if needed. Can I just confirm the children’s names again?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Sofia and Noah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep, Sofia and Noah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And they’re both dependent on you financially, I’m assuming?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, absolutely.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, still very much so.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And in terms of work, Emily, I’ve got you as full-time employed, Development Director?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That’s right. Development Director. At the nonprofit.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And David, you’re a Partner in Commercial Litigation, full-time as well?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah. Commercial litigation partner. Full-time, or, well, full-time plus, really.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "I can imagine. And you’re both aiming to retire at sixty-seven, is that right?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, that’s the idea. Sixty-seven, or around there.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, sixty-seven sounds about right. Could be a little after for me, depending on work, but that’s the target.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, good. I’m just going to make a few notes as we go. Emily, what’s your salary at the moment?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Gross, it’s one forty-five, so one hundred and forty-five thousand a year.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Got it. And David?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Two ten base. Two hundred and ten thousand gross.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And I’ve got an average annual bonus for you too, David, around thirty-five?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, about thirty-five K average. Sometimes it’s a bit more, sometimes less. And there are partner distributions, um, when they happen. Not fixed.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, so bonus and occasional partner distributions. And Emily, do you get any bonus as well?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "A year-end nonprofit bonus, sort of. It’s not huge, but it happens. More like a little year-end thing, you know.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, good. And are you both getting employer pension matches on your workplace plans?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, we both put in enough to get the match. We try to max the match, basically.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep, we don’t leave free money on the table.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "That’s sensible. Any other income I should know about? Rental, dividends, anything like that?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Nothing rental. Just, um, sometimes distributions from the partnership stuff, and Emily’s year-end bonus. That’s mainly it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Now, I don’t want to jump too quickly, but tell me what you want out of this. If we fast-forward two or three years, what would make you think, yep, that meeting was worthwhile?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Honestly, retirement readiness. That’s the big one. We want to know if we’re on track.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And tax efficiency, because we’re probably not doing everything as efficiently as we could. I mean, we do some things right, but there’s probably more to do.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Also the kids’ college funding. I think that’s in place, but we just want to make sure it’s really in place, not just emotionally in place.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, emotionally funded, physically funded, both important. And protection and estate planning after the home purchase, yes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Exactly. Since we bought the house we keep saying we need to update wills, insurance, all that stuff.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "And we never quite get around to it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yeah, very common. And how are you both feeling about the market at the moment? You mentioned you’ve got investments, so I’m interested if there’s any worry there.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "A little, yeah. Not panicked, but when you have a decent amount invested you do notice the swings more. It’s, like, okay, don’t check it every day, but we do check it every day.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Exactly. It’s the scale of it. The brokerage account can move around and it’s fine, but still, you see a chunky number and you think, hmm.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yeah, fair enough. I’ll come back to investment structure in a minute. First, just on the house, do you have any other loans or repayments besides the mortgage?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, not really. No car loan, no student loan, nothing like that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, just the mortgage.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And how’s your health generally?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Good. Both good, really.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, good health. Touch wood.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Any smoking, either of you?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, never for me.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. I’m going to ask about savings now, but if I go out of order a bit, just nudge me back. You mentioned investments. What do you hold at the moment?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Um, so we have a joint brokerage account. That’s probably the biggest non-retirement account.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We also keep an emergency cash reserve. That’s sort of the boring bucket.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Boring is good. And the college stuff?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We’ve got two 529 plans, one for each child. Already set up.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, college funding’s in place. At least for now. Sofia’s and Noah’s plans are both there.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. And Emily, you mentioned a Roth IRA?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, I’ve got a Roth IRA. It’s just mine, not joint.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And do you know the providers or balances off the top of your head? Even rough numbers help.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Ugh, rough numbers. The brokerage is, I think, around maybe mid six figures, but I don’t want to guess wrong.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, I’d rather you review statements. The emergency reserve is decent. Not tiny, not enormous.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "That’s fine. I’m not trying to pin you to exact cents right now. I just want to know the shape of it. Is the cash reserve enough for, say, a few months of expenses?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, definitely. Probably more than a few months.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We keep it relatively high because of the kids and the mortgage and, honestly, because cash feels comforting.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Understood. And the college plans — are they funded for both children, or are you still topping them up regularly?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We still contribute, but the main heavy lifting is already in place.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah. The plans are there and growing. We’re not starting from zero, which is nice.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Now, on retirement, do either of you have workplace pensions beyond the match, or is it just the usual employee plans?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mostly the usual plans. I mean, I have the partnership retirement stuff, but nothing exotic.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "And mine is just the employer plan plus my Roth IRA. We’re not, you know, in some magical pension paradise.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. I think I’ve got the broad picture. I just want to double-check your names because I heard a slight crackle there. Emily Rose Henderson, and David Alan Henderson, correct?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, that’s right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And just to be clear, your current address is 18 Arborview Road in Boston. Do you want to stay there long term?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Probably yes. We like it. It’s been a bit of work, but we like it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, we bought it because we wanted to stop moving every few years. So hopefully yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, that helps. Can I ask roughly when you moved in?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Um, last year. Wait—no, not last year, I’m mixing it up with the other thing. We moved in after the purchase closed, so, yeah, last year. Early last year.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. And since the home purchase, that’s when you started thinking about updating the estate stuff?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Exactly. We keep saying we should do wills and powers of attorney. We haven’t done the full update yet.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Do you currently have wills in place?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I think so? I mean, we each made wills a while back, but they may be out of date.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, same. We have something, but whether it’s current, I don’t know.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, we’ll note that as something to review. And powers of attorney?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Not sure. I think we might have one for finances? Or maybe not. We need to check.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I honestly don’t remember. That’s why we’re here.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Fair enough. Don’t worry about that now, we’ll come back to it. On protection, do you have life cover through work or privately?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Through work, yes. But I don’t think enough is the right answer, if that makes sense.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "And we have some basic cover, but since the house purchase we’ve been thinking maybe we need more, especially with the kids.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. I’m going to keep that in mind. Have either of you had any major health issues, or is it just good health all round?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Good health all round.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, no big issues.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Now let’s talk a bit about the retirement picture. You said age sixty-seven is the target. Is that because you want to stop completely, or because you want flexibility to taper down?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "A bit of both. I could see myself doing less before then, maybe more advisory work or fewer cases. But the target is sixty-seven.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I’d like to be able to choose, not be forced. If work is good, fine, but I don’t want to be reliant on it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yes, makes sense. And Emily, is the development director role something you expect to continue at the same pace for a while?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "For now, yes. I like it. But I could see a step-down eventually. Not yet though.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. David, same question for you — do you foresee the partner income staying similar, or is it more variable?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Variable. The base is stable-ish, but the bonus and distributions can swing. Some years it’s great, some years it’s just normal.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. And when you say average bonus of thirty-five, that’s gross, yes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes, gross. About thirty-five thousand gross on average.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And Emily’s one forty-five is gross as well, obviously.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Do you do any salary sacrifice or 401k extra contributions beyond the match?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I do my workplace contributions. I don’t think it’s called salary sacrifice in the same way here, but yes, I contribute.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same for me. We both put enough in to get the full match, and then some, but not maxed. Or, well, not always maxed.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Sorry, how much do you both usually put in? I’m not hearing that clearly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Um, sorry, I don’t have the exact percent in my head.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, me neither. Enough to get the match. It’s around the usual employer limit, I think. We can send statements.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "No problem. We’ll verify from paperwork. I’m more interested in whether you’re leaving matching money on the table, and it sounds like no. That’s good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, definitely not.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Nope.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Can I ask about the joint brokerage account. Is that mostly diversified funds, individual stocks, a bit of both?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mostly diversified funds. A bit of individual stock stuff, but not a huge amount. I mean, we are not trying to day trade or anything.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah. We keep meaning to simplify it more. It’s kind of grown over time.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Understood. And does the cash reserve sit in a savings account or money market type account?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Savings, mostly. Some cash, some money market. A mix.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. That’s fine. I just need to understand liquidity. Now, I don’t want to overfocus on accounts and miss the bigger picture — what worries you most right now? If you’re honest.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Honestly? Cash flow around the house. It’s not a crisis, but month-to-month there are a lot of moving parts.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And taxes. We end up with a decent income, then the bonus hits, distributions hit, and then you think, wait, how much is actually ours after tax?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yes, yes, totally. And the college plans — are you confident they’re on track for both Sofia and Noah?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I think so. The accounts have been running for a while. We’ve been adding to them.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "The older one, Sofia, is ahead because that plan started earlier. Noah’s is good too, just slightly smaller maybe.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Do you want college fully covered from those accounts, or are you comfortable with some contribution from current income later?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Preferably mostly covered. We can help from income if needed, but we’d like the plans to do the heavy lifting.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Makes sense. I’m going to ask the same thing a slightly different way because it matters for planning: are there any large future spending goals besides college and retirement? Travel, second property, supporting parents?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Not really. Travel, yes, but nothing like a second house. My parents are okay for now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Same. Mainly travel and, honestly, maybe just not being so stressed about the numbers.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "That’s a good goal, actually. And when you say travel, is that a big budget item or more occasional?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Occasional. We’re not five-star every month, but we do like a good trip once in a while.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, a couple of nice trips a year maybe. Not wild.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Let’s go back to protection for a minute. If something happened to one of you, would the other be able to keep the house and manage the kids’ costs comfortably?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That’s exactly what worries us a bit. We think yes, but we haven’t really stress-tested it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I mean, with life cover and the investment accounts, maybe. But I’d like to see it properly laid out.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Absolutely. That’s what I’ll do. Just on beneficiaries, are your retirement accounts and the Roth IRA set up with each other as beneficiaries?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Probably yes, but I’m not sure on every account. The main ones, yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same here. It’s probably each other, then the kids. But I don’t want to swear to it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. We’ll verify. And with the brokerage account, do you hold it jointly as tenants in common, or joint tenants?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Joint account. I don’t know the exact legal phrase, honestly. Just joint brokerage.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "No worries. That’ll come out in the paperwork. Tell me a bit more about Emily’s Roth IRA — is that one specifically earmarked for later retirement, or more flexible?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "More later retirement. I like the tax-free growth idea. It feels, um, clean.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yes. And do you contribute annually?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Usually, yes. Not always the max, but regular contributions.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And David, do you have anything similar personally, or is yours mainly employer retirement plans?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mostly employer plans and partnership stuff. No separate Roth for me.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Got it. Now, I know you said retirement at sixty-seven, but have you done any rough numbers on income need in retirement?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We’ve talked about it but not enough. Maybe, I don’t know, we need around what we spend now minus the child stuff?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, our spending would change. Mortgage stays unless it’s paid off, kids costs change, taxes change. It’s messy.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Messy is the right word. We’ll model it. And I’m sorry, one of you said the mortgage was still ongoing — do you expect to keep it into retirement, or clear it beforehand?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Ideally clear it or mostly clear it. But it depends on cash flow and markets, you know.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We’d love to be mortgage-free by then, but I’m not counting chickens.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. So the main priorities are retirement readiness, tax efficiency, college funding, and updating protection and estate planning. Anything else you want added?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Maybe just making sure we’re not being too conservative with cash. Or too aggressive. Somewhere in the middle.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, the balance. We don’t want money sitting idle, but we also don’t want it taking unnecessary hits.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. And have you had any inheritance expected, trust assets, or anything like that?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, nothing I’d want to count on.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same here. We’re planning based on what we’ve earned.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good attitude. Can I just check on the kids again — Sofia and Noah — do either have special needs or anything I should know for planning?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, nothing like that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Nope, healthy kids, just expensive ones.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Ha, yes. And are they at private school or public school?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Public school.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Do you have a sense of when the 529 withdrawals might start?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Not for a while yet. Sofia’s older, so she’s first, but still a bit of time.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, we’re in the accumulation phase for now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "All right. I’m going to circle back to cash flow. If we look at your monthly commitments, besides mortgage, what else is significant? Daycare, school activities, anything big?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Groceries are weirdly high. Then school stuff, activities, summer camps, all of that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And taxes, obviously. The withholding never feels exactly right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. So a lot of the planning will be about smoothing and making the tax picture cleaner. I’ll probably need statements for the brokerage, the Roth IRA, both workplace plans, and the 529s. Is that okay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, of course.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Any pensions already in payment? I know you’re both still working, but sometimes there’s an old pot or deferred thing.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No payments yet. Not in payment.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, not yet.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And are there any old employers or old retirement accounts I should be aware of?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I have one old account from before, but it’s merged into the bigger picture now, I think.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I’ve got an old rollover somewhere. Actually, no, I’m mixing it up — that was moved a while back. So probably not.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, so not material then. Fine. You mentioned market volatility earlier — are you currently checking accounts weekly, daily, monthly?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Too often. Definitely too often.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Daily if I’m being honest. Well, not always, but often.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yeah. That’s usually a sign we should make the structure feel more robust. Nothing wrong with looking, but we want you to feel less twitchy about it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Exactly. I don’t want to open the app and regret it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Let me just make sure I’ve got the household income right. Emily, one hundred and forty-five gross. David, two hundred and ten gross plus average bonus of thirty-five gross, plus occasional partner distributions and the year-end nonprofit bonus. Is that fair?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep, that’s fair.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And both full-time employed, both aiming for sixty-seven, both good health. Great. Now, I’m going to ask one slightly annoying question twice because it’s the kind of thing that matters later: if something happened to one of you tomorrow, is there enough cover and cash to keep the family going?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Um, probably, but not without us checking. We want it formalized.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, I wouldn’t say confidently enough today. Not yet.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Fair. That’s helpful. And are there any business ownership shares or anything tied to the partnership that would need special treatment?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No shares as such. Just partnership economics. It’s complicated, but not something we need to unpack right now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, we won’t go down that rabbit hole today. I just wanted to make sure there wasn’t a hidden elephant in the room. Uh, do either of you have long-term care concerns in the family?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Not really. No family situation like that currently.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No. Thankfully not.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Now, can I confirm Emily’s date of birth? If you’d rather not say it out loud, you can send it later, but it helps to identify accounts.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I can send it later. I don’t want to do the whole birth date thing on the phone if that’s okay.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Of course, no problem. Same for David, if you prefer. I’ll pick it up from the paperwork. What I do want now is just the basic account map. So joint brokerage, emergency reserve, two 529s, Emily’s Roth IRA, workplace pensions, and the mortgage. Anything else?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "That’s basically it. Maybe a few small bank savings accounts, but nothing major.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, a couple of odds and ends. Not worth getting lost in.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And the 529s are definitely for Sofia and Noah, not some generic family bucket?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, specifically for them.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep, one each.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. Are those plans with the same provider or different ones?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Different, I think. Wait, no, maybe one provider. David would know better than I do.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I think they’re the same platform. I’d have to check. Maybe Fidelity? Or, no, hang on, one might be another custodian. I’m not sure.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "No stress, we’ll see it in the statements. And on the Roth IRA, Emily, is that all in funds, or do you hold cash inside it sometimes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mostly funds. A little cash maybe, but not much.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. David, do you have any deferred comp or bonus deferrals?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No deferred comp. Just the normal bonus structure.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. And partner distributions — do they come annually or irregularly?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Irregularly. Sometimes year-end, sometimes not. It depends on the firm and the year.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. If you had to name the biggest financial stressor today, what would it be?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Probably not having a clear enough map. We have the pieces, but they’re not really joined up.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, the picture is there but not organized. And I know that sounds annoying and vague, but it’s true.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Not annoying at all. That’s exactly what I’m here for. Let me just recap and you tell me if I’ve missed anything. Married couple, Emily Rose Henderson and David Alan Henderson, living at 18 Arborview Road in Boston, mortgage on the home, two dependent children Sofia and Noah, both in good health, both employed full-time, Emily as Development Director on one forty-five, David as Partner in Commercial Litigation on two ten plus about thirty-five bonus and other variable income. You both contribute enough for the employer match. You have a joint brokerage account, emergency cash reserve, two 529s, and Emily has a Roth IRA. Main objectives are retirement readiness at sixty-seven, tax efficiency, college funding, and updating protection and estate planning after the home purchase. Did I get that right?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, that’s right. Pretty much all of it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep, that’s the picture.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. And sorry, one more check — are you happy for me to look at protection options, including life cover and wills, even if you already have some cover through work?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, please. We need a proper review.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Absolutely.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. Then the next step is I’ll pull together the statement list and run some retirement and cash flow modelling. If anything comes to mind later, even little things, send them over. No need to remember everything today.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That’s a relief, because I’ve forgotten half of it already.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same. And if you need the exact employer match percentages, I’ll dig them out.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yes please, that would help. And anything on the estate side — wills, powers of attorney — just check what you’ve currently got. Don’t worry if it’s messy.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "It is messy, so that’s good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Very messy.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "All right. Thanks both, really helpful chat. I’ll be back to you once I’ve got the numbers together. And enjoy the rest of the day, and the Boston weather lottery.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Thanks Sarah. Speak soon.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, thanks. Bye.",
+      "timestamp": null
+    }
+  ],
+  "speakers": [
+    "advisor",
+    "client1",
+    "client2"
+  ]
+}

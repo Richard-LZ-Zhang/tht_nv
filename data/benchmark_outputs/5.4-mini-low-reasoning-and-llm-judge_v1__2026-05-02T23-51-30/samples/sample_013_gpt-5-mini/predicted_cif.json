@@ -1,0 +1,209 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Robert",
+    "middle_names": "A.",
+    "last_name": "Henderson",
+    "known_as": "Bob",
+    "pronouns": null,
+    "date_of_birth": "1965-08-14",
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "robert.h@hendersonlaw.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owns home; also has a second home",
+    "postcode": null,
+    "house_name_or_number": "1450",
+    "street_name": "North Lake Shore Drive",
+    "address_line_3": "Unit 21B",
+    "address_line_4": null,
+    "town_city": "Chicago",
+    "county": null,
+    "country": "US",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Senior partner",
+    "desired_retirement_age": "65",
+    "occupation": "Corporate law / M&A specialist",
+    "employer": "Whitfield & Crane LLP",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Planning to phase down billable hours over the next five years and move toward advisory work."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Partnership distribution",
+      "amount": "£420,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income",
+      "amount": "£72,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividends",
+      "amount": "£36,500",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Income expected to taper as billable hours reduce; wants retirement income from liquid assets to target roughly £200,000 to £300,000 a year, plus rental and dividend income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Margin loan",
+        "amount": "£45,000",
+        "frequency": "Outstanding balance",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Condo association fees",
+        "amount": "£1,200",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Property taxes",
+        "amount": "£18,400",
+        "frequency": "Annually",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "£1,250,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "Whitfield & Crane LLP",
+      "value": "£720,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "£620,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client is not yet at RMD age; wants DB valuation and pension options confirmed.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Merrill Lynch",
+      "value": "£3,200,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Private equity positions",
+      "provider": "Assorted GPs",
+      "value": "£950,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash and CDs",
+      "provider": null,
+      "value": "£240,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Second home equity",
+      "provider": null,
+      "value": "£1,100,000"
+    }
+  ],
+  "savings_and_investments_notes": "Merrill account holds mostly equities and some fixed income; approximate allocation 70% equities / 30% bonds. Client also has a margin facility at Merrill for about £45,000. Private equity expected to have potential exits over the next 12 to 24 months.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Overall good health; takes a statin for cholesterol.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care insurance mentioned.",
+    "will_exists": "Yes",
+    "information_about_will": "Will updated in 2022; includes charitable bequests and bequests to cousins.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Michael R. Lane is attorney in fact."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Phase down work over the next five years, crystallise some private equity in a tax-efficient way, rebalance investments toward income-producing assets, preserve capital, maintain charitable giving, and plan for phased retirement with sustainable income."
+}

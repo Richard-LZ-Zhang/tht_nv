@@ -1,0 +1,204 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Tanya",
+    "middle_names": "Renee",
+    "last_name": "Brooks",
+    "known_as": "Tanya",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Divorced",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "W Commerce St",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "San Antonio",
+    "county": null,
+    "country": "USA",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Maya",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Eli",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": null,
+    "occupation": "Police officer",
+    "employer": "City of San Antonio",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Rotating shifts; overtime is variable. Works full time for city police."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$4,250",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Overtime",
+      "amount": "$450",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Variable"
+    },
+    {
+      "owner": "client1",
+      "name": "Child support",
+      "amount": "$300",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "$390",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "22 months left"
+      },
+      {
+        "owner": "client1",
+        "name": "Credit card minimum payment",
+        "amount": "$85",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,650",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "$240",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "$700",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k) / Deferred Compensation Plan",
+      "provider": "City of San Antonio Deferred Compensation Plan",
+      "value": "$8,400",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client is currently contributing; exact contribution amount unknown. Beneficiaries may still need updating, likely ex-spouse.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings account",
+      "provider": null,
+      "value": "$1,200"
+    }
+  ],
+  "savings_and_investments_notes": "Regular emergency savings; instant access important. No other investments outside retirement reported.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy but tired due to work and parenting demands.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will in place yet. Wants a basic but solid will with guardianship arrangements for the children.",
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build an emergency cash buffer first, reduce debt second, keep retirement saving going and increase contributions later, update beneficiary nominations, and put a will/guardianship plan in place for the children."
+}

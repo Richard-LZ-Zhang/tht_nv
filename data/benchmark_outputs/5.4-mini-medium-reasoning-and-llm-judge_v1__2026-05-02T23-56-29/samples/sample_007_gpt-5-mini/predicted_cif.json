@@ -1,0 +1,175 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": "R.",
+    "last_name": "Martinez",
+    "known_as": "Dan",
+    "pronouns": "he/him",
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "US",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": "1202",
+    "street_name": "Island Avenue",
+    "address_line_3": "Apt 4B",
+    "address_line_4": null,
+    "town_city": "San Diego",
+    "county": null,
+    "country": "US",
+    "move_in_date": "September 2023",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US resident/citizen",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": null,
+    "occupation": "Mechanical engineer",
+    "employer": "Pacific Precision Manufacturing",
+    "employment_started": "June 2018",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Current 401(k) contribution is 4%. Receives occasional overtime/bonus, around $3,000 last year, variable. Paid biweekly."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$85,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Overtime/bonus",
+      "amount": "$3,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Variable / last year"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Student loan",
+        "amount": "$250",
+        "frequency": "Monthly",
+        "priority": "Necessary",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,700",
+        "frequency": "Monthly",
+        "priority": "Necessary",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and internet",
+        "amount": "$160",
+        "frequency": "Monthly",
+        "priority": "Necessary",
+        "timeframe": "Average monthly"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$28,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client contributes 4% currently; wants to increase to capture employer match. Believes plan is traditional pre-tax and target-date fund based (2055).",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings",
+      "provider": "Ally",
+      "value": "$6,200"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Brokerage account",
+      "provider": "Robinhood",
+      "value": "$4,350"
+    }
+  ],
+  "savings_and_investments_notes": "Also mentioned interest in a Roth IRA and possible future consolidation/rollover to an IRA. Brokerage holds mostly ETFs with a few stocks.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No smoking; attends doctor checkups.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "Does not have a will yet; would like a template/follow-up.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No power of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build a 3-6 month emergency fund; increase 401(k) contributions to capture full employer match; save for a home down payment in about 5 years; compare 20% vs 10% down scenarios and first-time buyer options; consider Roth IRA vs traditional IRA; review disability insurance top-up options; prepare will/POA follow-up."
+}

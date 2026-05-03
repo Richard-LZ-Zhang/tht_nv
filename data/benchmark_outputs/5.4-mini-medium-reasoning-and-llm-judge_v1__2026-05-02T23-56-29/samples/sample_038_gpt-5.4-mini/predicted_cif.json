@@ -1,0 +1,217 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": "Dan",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Sophie",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Mortgage",
+    "postcode": null,
+    "house_name_or_number": "14",
+    "street_name": "Maple Close",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Coventry",
+    "county": null,
+    "country": null,
+    "move_in_date": "2019",
+    "previous_addresses": "Not really, no. This one’s been the main one since then."
+  },
+  "dependants": [
+    {
+      "name": "Emily Hughes",
+      "date_of_birth": null,
+      "dependent_until": "Until independence / around age 21 or when education is complete"
+    },
+    {
+      "name": "Oliver Hughes",
+      "date_of_birth": null,
+      "dependent_until": "Until independence / around age 21 or when education is complete"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Normal retirement age, earlier if possible",
+    "occupation": "Production engineer",
+    "employer": "Jaguar Land Rover",
+    "employment_started": "Years ago",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Workplace pension through Aviva; standard contributions; death-in-service may exist but details not known."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Normal retirement age, earlier if possible",
+    "occupation": "Quality assurance technician",
+    "employer": "Rolls-Royce",
+    "employment_started": "Years ago",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Workplace pension through Legal and General; standard contributions; death-in-service may exist but details not known."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Take-home pay",
+      "amount": "£3,250",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Take-home pay",
+      "amount": "£2,450",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Child benefit",
+      "amount": "£150",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Combined monthly income discussed as roughly £5,800 plus child benefit. No other income sources reported.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£285",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Credit card minimum payments",
+        "amount": "£95",
+        "frequency": "monthly",
+        "priority": "minimums",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage payment",
+        "amount": "£1,180",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£205",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Buildings and contents insurance",
+        "amount": "£32",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution",
+      "provider": "Aviva",
+      "value": "£34,800",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace defined contribution",
+      "provider": "Legal and General",
+      "value": "£28,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "No other pensions confirmed. Dan mentioned a possible older pension that may have been merged or left dormant, but nothing definite was identified.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": null,
+      "value": "£9,600"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Easy-access savings account",
+      "provider": null,
+      "value": "£6,400"
+    }
+  ],
+  "savings_and_investments_notes": "No shares, crypto, premium bonds, or other investments reported. Savings are mainly an emergency fund, with some earmarked for holidays and school-related costs.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues or ongoing conditions reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Basic mirror wills in place, with each spouse named and the children considered.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues or ongoing conditions reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Basic mirror wills in place, with each spouse named and the children considered.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Primarily protection-focused: clear the mortgage if either client dies, provide financial support for Emily and Oliver until they are independent, and give the surviving spouse breathing room. Also wants a sensible review of pensions and overall affordability, with security first and any extra help for the children if possible."
+}

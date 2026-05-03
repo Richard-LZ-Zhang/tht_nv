@@ -1,0 +1,294 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Richard",
+    "middle_names": null,
+    "last_name": "Pembroke",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Dr",
+    "first_name": "Helen",
+    "middle_names": null,
+    "last_name": "Pembroke",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": "Eaton Terrace",
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "London",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "2016",
+    "previous_addresses": "Previously lived in Bristol and Bath."
+  },
+  "dependants": [
+    {
+      "name": "Child 1",
+      "date_of_birth": null,
+      "dependent_until": "Adult"
+    },
+    {
+      "name": "Child 2",
+      "date_of_birth": null,
+      "dependent_until": "Adult"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Retired; occasional director roles / director-fee income; former hospitality business owner",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Sold family hospitality business in 2022. Receives state pension, investment income and director-fee income."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Retired from academia; occasional seminar/advisory consultancy",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Retired from academia in 2021. Receives state pension and occasional fee income."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Director-fee income",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Investment income",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Seminar/advisory fee income",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": "occasional"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from Bristol property",
+      "amount": null,
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Holiday let income from Cornwall property",
+      "amount": null,
+      "frequency": "seasonal",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends and bond interest",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Amounts not provided. Ongoing income includes state pensions, director-fee income, investment income, occasional consultancy/seminar fees, rental income and holiday-let income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage on Bristol rental flat",
+        "amount": "£1,100",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Equity release interest",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": "rolled up / ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Main home property costs / maintenance / insurance",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Rental property costs / maintenance / insurance",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Holiday let property costs / maintenance / insurance",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Personal pension / drawdown",
+      "provider": "Aviva",
+      "value": "£340,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension in payment",
+      "provider": "Teachers' Pension Scheme",
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP",
+      "provider": null,
+      "value": "£600,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Richard's Aviva pension is in drawdown and includes some tax-free lump sum taken. Helen's Teachers' Pension Scheme is already in payment with lump sum taken at retirement. Joint SIPP is effectively pooled/joint arrangement.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": null,
+      "value": "£120,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": null,
+      "value": "£410,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable portfolio (shares, funds, gilts)",
+      "provider": null,
+      "value": "£1,250,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash accounts",
+      "provider": null,
+      "value": "£200,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Premium Bonds",
+      "provider": null,
+      "value": "£45,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Holiday let property equity (Cornwall)",
+      "provider": null,
+      "value": "£450,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Rental flat equity (Bristol)",
+      "provider": null,
+      "value": "£300,000"
+    }
+  ],
+  "savings_and_investments_notes": "Values are approximate estimates provided in the call. Portfolio is outside wrappers. Holiday let and rental flat are held jointly. Main residence is owned outright and not mortgaged.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues mentioned; only usual age-related creaks.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror will, up to date.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Financial and health LPAs in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues mentioned; nothing significant.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror will, recently updated.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Financial and health LPAs in place."
+  },
+  "objectives": "Retirement income planning, pension drawdown review, inheritance tax planning, passing assets efficiently to the children, keeping flexibility for travel and future care costs, and balancing income needs with growth and tax efficiency."
+}

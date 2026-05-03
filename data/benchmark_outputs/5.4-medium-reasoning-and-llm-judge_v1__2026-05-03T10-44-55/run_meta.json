@@ -1,0 +1,40 @@
+{
+  "run_id": "5.4-medium-reasoning-and-llm-judge_v1__2026-05-03T10-44-55",
+  "timestamp": "5.4-medium-reasoning-and-llm-judge_v1__2026-05-03T10-44-55",
+  "parser_name": "vanilla",
+  "parser_kwargs": {
+    "model": "gpt-5.4",
+    "reasoning_effort": "medium",
+    "use_cache": true,
+    "judge_model": "gpt-5.4-mini",
+    "judge_reasoning_effort": "medium"
+  },
+  "embedding_model": "text-embedding-3-large",
+  "llm_judge_model": "gpt-5.4-mini",
+  "input_dataset_dir": "data/synthetic_data/v0_50_each_model",
+  "output_dir": "data/benchmark_outputs/5.4-medium-reasoning-and-llm-judge_v1__2026-05-03T10-44-55",
+  "num_samples": 100,
+  "overall": 0.5857412719493102,
+  "exact_match_avg": 0.5850592156351998,
+  "embedding_avg": 0.599648537767258,
+  "llm_judge_mistakes_total": 232,
+  "llm_judge_mistakes_avg": 2.32,
+  "section_averages": {
+    "client_1": 0.8385714285714286,
+    "client_2": 0.92,
+    "current_address": 0.8013912662609315,
+    "employment_client_1": 0.6279949870086408,
+    "employment_client_2": 0.8034936291962796,
+    "incomes": 0.2428680387784101,
+    "incomes_notes": 0.3469650312829188,
+    "expenses": 0.30276630179429903,
+    "pensions": 0.5908360814473312,
+    "pensions_notes": 0.2766296589450022,
+    "savings_and_investments": 0.6309674249125488,
+    "savings_and_investments_notes": 0.3495044304840378,
+    "health_client_1": 0.723631983007194,
+    "health_client_2": 0.8222699797042254,
+    "objectives": 0.7965172650518472,
+    "dependants": 0.638888888888889
+  }
+}

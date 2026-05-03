@@ -1,0 +1,203 @@
+{
+  "client_1": {
+    "title": "Dr.",
+    "first_name": "Eleanor",
+    "middle_names": "M.",
+    "last_name": "Reed",
+    "known_as": "Ellen",
+    "pronouns": "",
+    "date_of_birth": "14 September 1958",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Alan",
+    "middle_names": "T.",
+    "last_name": "Reed",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "3 April 1959",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright / mortgage-free",
+    "postcode": "",
+    "house_name_or_number": "42",
+    "street_name": "Willow Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Boston",
+    "county": "",
+    "country": "",
+    "move_in_date": "1998",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired Professor",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired Civil Engineer",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "University pension",
+      "amount": "$28,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Occupational pension",
+      "amount": "$9,800",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Social Security",
+      "amount": "$30,600",
+      "frequency": "Annual",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Traditional IRA withdrawals",
+      "amount": "$10,000",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Variable / ongoing"
+    }
+  ],
+  "incomes_notes": "Household income discussed as roughly $68,100 per year overall. Pension and IRA withdrawals are taxable; clients described overall tax liability as modest. IRA withdrawals are variable and may be adjusted if needed.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax, insurance and utilities",
+        "amount": "$8,300",
+        "frequency": "Annual",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Healthcare / medical costs",
+        "amount": "$2,000–$3,000",
+        "frequency": "Annual",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Travel budget",
+        "amount": "$3,000–$5,000",
+        "frequency": "Annual",
+        "priority": "Discretionary",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": "University pension",
+      "value": "$28,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Occupational pension",
+      "provider": "",
+      "value": "$9,800",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Ellen's university pension is a defined-benefit scheme with a survivor benefit for spouse; exact survivor percentage to be confirmed from paperwork. Alan's occupational pension also appears to have a survivor element, exact details to be verified.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Traditional IRA",
+      "provider": "",
+      "value": "$78,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Vanguard",
+      "value": "$24,500"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "High-yield cash savings",
+      "provider": "",
+      "value": "$12,300"
+    }
+  ],
+  "savings_and_investments_notes": "Vanguard taxable account is joint and invested roughly 60% equities / 40% bonds, described as somewhat growth-oriented. High-yield savings is the emergency cash reserve. Clients want lower volatility, no crypto, and to avoid high-risk derivatives. They are open to reducing equities and taking some dividends as cash.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Managing hypertension with medication; blood pressure stable.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No immediate long-term care need identified",
+    "long_term_care_explanation": "Long-term care has not been explicitly planned for yet.",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; spouse is beneficiary.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Mutual power of attorney with spouse (Alan)."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Type 2 diabetes and mobility issues / knee trouble.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No immediate long-term care need identified",
+    "long_term_care_explanation": "Possible future home adaptations may be needed, but nothing immediate.",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; prepared with solicitor.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Mutual power of attorney with spouse (Ellen)."
+  },
+  "objectives": "Capital preservation and low-volatility, low-risk income are the main priorities. Clients want to reduce exposure to market swings while maintaining reliable income, with some inflation protection if possible. They expect to continue variable IRA withdrawals of around $10,000 annually, keep a cash reserve, and stay in their home long term. Estate planning objective is for assets to pass simply and equally to adult children Claire and Mark, with beneficiary designations and wills reviewed and updated as needed. They also want tax-efficient planning, provision for healthcare / possible future home adaptations, and a modest ongoing travel budget."
+}

@@ -1,0 +1,219 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "J.",
+    "last_name": "Harrington",
+    "known_as": "Dave",
+    "pronouns": "he/him",
+    "date_of_birth": "1968-03-12",
+    "place_of_birth": "San Jose, CA",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+1-415-555-0198",
+    "email_address": "david.harrington@example.com"
+  },
+  "client_2": {
+    "title": "Ms",
+    "first_name": "Laura",
+    "middle_names": "M.",
+    "last_name": "Reynolds",
+    "known_as": "Laura",
+    "pronouns": "she/her",
+    "date_of_birth": "1976-10-04",
+    "place_of_birth": "Portland, OR",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+1-415-555-0123",
+    "email_address": "laura.reynolds@example.org"
+  },
+  "current_address": {
+    "ownership_status": "Mortgage",
+    "postcode": "94110",
+    "house_name_or_number": "142",
+    "street_name": "Valencia Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Francisco",
+    "county": "San Francisco County",
+    "country": "US",
+    "move_in_date": "2012-08-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "SSN 123-45-6789",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Engineering Manager, Software",
+    "employer": "Atlas Cloud Solutions Inc.",
+    "employment_started": "2006-07-15",
+    "highest_rate_of_tax_paid": "37%",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "SSN 987-65-4321",
+    "employment_status": "Employed part-time",
+    "desired_retirement_age": "67",
+    "occupation": "Program Director",
+    "employer": "Westside Community Foundation",
+    "employment_started": "2014-04-02",
+    "highest_rate_of_tax_paid": "22%",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$220,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus (typical)",
+      "amount": "$30,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$65,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Dividend / Investment income",
+      "amount": "$8,500",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "$2,500",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "$450",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes",
+        "amount": "$9,200",
+        "frequency": "annually",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance",
+        "amount": "$1,200",
+        "frequency": "annually",
+        "priority": "Medium",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Atlas Retirement Plan (recordkeeper)",
+      "value": "$450,000",
+      "policy_number": "ACSI-401-1987"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Greenfield Investments",
+      "value": "$52,000",
+      "policy_number": "GF-RIRA-0452"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "403(b)",
+      "provider": "Community Foundation Retirement Trust",
+      "value": "$120,000",
+      "policy_number": "CF-403B-3391"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage account",
+      "provider": "Harbor Capital Partners",
+      "value": "$200,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "First Horizon Bank",
+      "value": "$60,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stock options / RSUs (vested)",
+      "provider": "Atlas Cloud Solutions Inc.",
+      "value": "$175,000"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions; annual physicals.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will dated 2020 naming spouse as executor",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable POA appointed: Laura M. Reynolds"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Managed seasonal asthma; otherwise healthy.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will dated 2019, reviewed 2023",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable POA appointed: David J. Harrington"
+  },
+  "objectives": "Preserve capital and reduce tax liability in retirement. Plan to retire between 65–67 with phased transition; interested in optimizing 401(k)/Roth conversion strategy and estate planning for charitable giving."
+}

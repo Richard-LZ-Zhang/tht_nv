@@ -1,0 +1,222 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Aisha",
+    "middle_names": null,
+    "last_name": "Khan",
+    "known_as": "Aisha",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": "Seattle",
+    "nationality": "US",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": "206-555-0132",
+    "email_address": "aisha.khan@gmail.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Own",
+    "postcode": "98109",
+    "house_name_or_number": "420",
+    "street_name": "Westlake Avenue North",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Seattle",
+    "county": null,
+    "country": "USA",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Zara",
+      "date_of_birth": "2016",
+      "dependent_until": null
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": "2019",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Program Director, Education Initiatives",
+    "employer": "Pacific Youth Foundation",
+    "employment_started": "2019",
+    "highest_rate_of_tax_paid": "24% federal",
+    "notes": "Non-profit employer; occasional project stipends mentioned."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$118,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income",
+      "amount": "$3,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividends and distributions",
+      "amount": "$18,500",
+      "frequency": "Annually",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Primary mortgage",
+        "amount": "$3,450",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Investment property mortgage",
+        "amount": "$1,850",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property taxes",
+        "amount": "$9,200",
+        "frequency": "Annually",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "HOA and maintenance",
+        "amount": "$1,100",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$420,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Rollover IRA",
+      "provider": "Fidelity",
+      "value": "$185,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution retirement plan",
+      "provider": "Pacific Youth Foundation",
+      "value": "$92,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Contributes consistently; employer match mentioned as small but helpful.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Charles Schwab",
+      "value": "$675,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Private family trust holding vacation property and investments",
+      "provider": null,
+      "value": "$1,200,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings / high-yield cash",
+      "provider": "Ally Bank",
+      "value": "$85,000"
+    }
+  ],
+  "savings_and_investments_notes": "Portfolio described as diversified and growth-tilted; roughly 60% equities, 30% bonds/muni, 10% cash. Client occasionally uses dividends for expenses and prefers internal funding over new debt if possible.",
+  "health_client_1": {
+    "current_state_of_health": "Healthy",
+    "state_of_health_explanation": "No significant medical conditions reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Has a will; trustees named for Zara and Maya.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Brother Omar Khan is power of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve and grow capital while maintaining a balanced-growth risk profile; fund college for Zara and Maya, targeting about $150,000 per child; keep and expand rental holdings, including potentially buying another small multi-family property in the next few years; complete a modest renovation of the trust-held vacation property within about a year; balance charitable giving in a tax-efficient way; maintain liquidity for future needs; review beneficiary designations, estate documents, and consider 529 options versus keeping funds flexible in taxable accounts."
+}

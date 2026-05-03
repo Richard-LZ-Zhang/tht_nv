@@ -1,0 +1,190 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Andrew",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": "Andy",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Helen",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Leeds",
+    "county": null,
+    "country": "UK",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former software engineer",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired in 2024."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former primary school teacher",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receives a defined benefit pension."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Defined benefit pension",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Savings interest",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Both clients are retired and receive pension income plus a modest amount of savings interest.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": "around 12 months remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "House maintenance",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution",
+      "provider": "Legal & General",
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit",
+      "provider": "Teachers' Pensions",
+      "value": null,
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Andy has a defined contribution pension with Legal & General. Helen has a secure Teachers' Pensions defined benefit entitlement.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": null,
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Emergency cash is held in a Cash ISA and a savings account, with no current appetite for investment risk.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills updated in 2022.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Lasting powers of attorney are in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills updated in 2022.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Lasting powers of attorney are in place."
+  },
+  "objectives": "Review whether their retirement income remains sustainable and whether their cash could be positioned more efficiently, perhaps with a little more confidence as markets remain uncertain. They would also like to consider any inheritance tax planning or estate updates that may now be appropriate."
+}

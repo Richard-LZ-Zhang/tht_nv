@@ -1,0 +1,231 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Dan",
+    "pronouns": "",
+    "date_of_birth": "1982-04-17",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Emma",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1984-11-03",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgage",
+    "postcode": "",
+    "house_name_or_number": "24",
+    "street_name": "Alder Grove",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Sophie",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Oliver",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "",
+    "occupation": "Project Manager",
+    "employer": "Northern Engineering Solutions Ltd",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": "",
+    "occupation": "Primary School Teacher",
+    "employer": "Leeds City Council",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£5,200",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "£6,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£1,850",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Tutoring income",
+      "amount": "£200",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Child Benefit",
+      "amount": "£142",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Credit card minimum payments",
+        "amount": "£180",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "£1,420",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£235",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and broadband",
+        "amount": "£310",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Aviva",
+      "value": "£86,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace pension",
+      "provider": "Teachers Pension Scheme",
+      "value": "£54,200",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": "£18,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Emergency savings account",
+      "provider": "",
+      "value": "£9,750"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "",
+      "value": "£12,300"
+    }
+  ],
+  "savings_and_investments_notes": "Savings are held for home maintenance, school expenses, and a planned family holiday.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will reviewed in 2022 and stored with solicitor.",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror will in place.",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Review retirement planning and keep pension contributions on track. Protect the family financially, reduce mortgage risk at the next remortgage, and build a more tax-efficient savings strategy for future university costs. Also set aside money for home maintenance, school expenses and a planned family holiday."
+}

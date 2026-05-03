@@ -1,0 +1,1334 @@
+{
+  "transcript_turns": [
+    {
+      "speaker": "advisor",
+      "text": "Hiya, good morning, is that Martin and Tanya Ellis?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, that's us. Morning.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Hi.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Lovely. I'm Sam, financial adviser. Uh, can you both hear me okay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep, all good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Before we get into all the boring money stuff, how's the weather your side? It's been like, uh, grey and sticky here all week.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same. Columbus is just... muggy. Been awful.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, proper damp.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, right. Okay. And you're both Martin Ellis and Tanya Ellis, yeah?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That's right, Martin.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Tanya.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Brilliant. I just need to make sure I'm on the right people, because you know how these things go, wrong screen, wrong couple, all that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mm-hm.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And you're married, is that correct?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep, married.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And you're living in Columbus, Ohio, renting at the moment, yeah?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah. Renting. Since twenty twenty one, actually.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Since 2021, okay. No need to give me the full address unless we need it, just the city and country's fine for now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "So, how do you want to use today then? I've got the note about emergency fund, credit cards, and retirement, but tell me in your own words.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, that's pretty much it. We're just, um, trying to not feel like we're treading water all the time.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Costs keep going up and up, and it kind of makes us nervous.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Mm, yeah. That makes sense. Everybody's feeling that, to be fair. Let's just go through the basics first and then we can get into the priorities. Sound okay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Sure.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "So Martin, you're full-time employed, yes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah. Senior loan operations analyst.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Senior loan operations analyst, got it. And the employer is Midwestern Community Bank?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep, that's the one.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And you're tax resident in the US, obviously, and working there full-time?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, full-time, and yeah US resident for tax.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, and what tax band are you in, roughly?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Twenty-two percent federal bracket.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, 22%. And Tanya, you're working too, full-time?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, dispatch supervisor at Heartland Freight Lines.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Heartland Freight Lines, right. And same story, tax resident in the USA, 22% federal bracket?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep. Same.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. I just want to get the income picture first, because cashflow is kind of the thing here, isn't it?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, definitely.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "What's coming in each month at the moment, net, after tax? Roughly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Combined it's about seven four hundred a month. Net.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Seven thousand four hundred, okay. And that covers rent, bills, minimums and then there's not much left?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Pretty much none. Like, we pay rent, utilities, and the credit cards, and then it's... that's it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. Okay. So there isn't a big monthly surplus. That's useful to know. Sorry, one sec, when you say the credit cards, is that just minimum payments or more than minimum?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Minimums. Just the minimums right now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, minimums. And rent plus utilities, can you give me ballpark amounts or not really?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I mean, rent is the big one, utilities vary. We can dig them out if you need exact numbers, but it's sort of all swallowed up.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "No, that's fine, don't worry about exacts if they're messy. I just need to note they're regular outgoings. So rent monthly, utilities monthly, and card minimums monthly, yeah?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And the credit card debt itself, is that still being run down or are you just paying the minimum to keep up?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mostly keeping up. We want to clear it, but right now it's the minimums because, you know, cashflow.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yeah, of course. Okay. And on savings, you mentioned an emergency pot. Where is that held?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Local credit union. Just a basic savings account.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Local credit union, got it. And what's in there at the moment?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "About thirty-two hundred.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Three thousand two hundred, okay. Just to be clear, is that joint money or mainly one of you?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Joint. We both use it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Joint emergency savings, three two hundred. Right. That's probably a bit light for the job you want it to do, isn't it?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah. It feels light.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Very light.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Before we go into how to build that, let's just cover retirement pots. You both have workplace plans, yeah? 401(k)s?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah. Mine's a 401(k).",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same here.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Martin, yours is with Midwestern Community Bank or through them at least?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Through them, yeah. Provider... uh, I don't actually know off the top of my head.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "That's okay, we can find that later. And what's the approximate value?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Last I checked it was about twenty eight four hundred.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Twenty eight thousand four hundred, right. And Tanya, yours?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mine's about fourteen seven. So, fourteen thousand seven hundred.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, got that. And same thing, through Heartland Freight Lines, 401(k), no need to tell me provider now if you don't know it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, through work. I don't know the platform name, sorry.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "No worries. And the contributions, are you both doing enough to get the employer match?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, that's basically all we can do just now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We put in enough to get the match. Any more and we'd be stretching.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. So you're matching only, because of cash pressures. That sounds about right. Um, how long have you been feeling squeezed like this?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Probably the last year, maybe longer. Since groceries and rent and everything went up.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, and gas. And insurance. It's just one thing after another.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Mm-hm. And no dependants at home, is that right? I don't want to assume.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No kids, no dependants.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Nope.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, just the two of you. Any adult children financially involved, anything like that?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, not really.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. And no health stuff I need to worry about today, nothing long-term care related?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, thankfully.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, we're okay on that front.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Okay, let me just recap what I've got so I don't go wandering off into the weeds. Martin Ellis, Tanya Ellis, married, renting in Columbus, Ohio since 2021. Both employed full-time, Martin at Midwestern Community Bank as senior loan operations analyst, Tanya at Heartland Freight Lines as dispatch supervisor. Both US tax residents, 22% federal bracket. Combined net income about $7,400 a month. Emergency savings about $3,200 in a local credit union. Two 401(k)s, one roughly $28,400 and the other $14,700, and you're only putting in enough to get the match because cashflow is tight. Is that all fair?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, that's spot on.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, brilliant. And sorry, just to double-check, the emergency savings is in a local credit union, not a bank?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Credit union, yeah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Cool. Can I ask, what does a normal month look like after the bills? Like do you end up dipping into cards, or is it just nothing left to save?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mostly nothing left. Sometimes we put an odd thing on a card and then it's like, oh, okay, we'll deal with that later.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yeah, yeah. I mean that's pretty common, but not ideal if you're trying to build the buffer. And when you say credit card debt, is it one card or a couple?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "A couple. Um, two main cards.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Two main cards, okay. Any loans as well? Car finance, personal loan, student loan, anything like that?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No personal loans. Just the cards and normal household stuff.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No car payment either right now. Which is, you know, one good thing.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, fair enough. And are you both okay renting for now, or is home ownership a goal later?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Maybe later. But not right now. It feels impossible with prices anyway.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, not today. Maybe one day if things calm down.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. So immediate priorities are emergency fund, card debt, retirement on track. Any specific retirement age in mind, or is it just more of a check-in?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Just a check-in, really. We want a modest retirement, nothing fancy.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, modest is the word.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Modest retirement, got it. And by modest I mean, sort of, enough for bills and a bit of living, not trying to jet off every month?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Exactly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. Okay. Let's talk about the feeling side of it, because sometimes the numbers are one thing and the stress is another. What feels most pressing right now?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Honestly, the emergency fund. If one thing goes wrong, we feel exposed.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, like if the car or boiler or whatever, we'd be in trouble.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Mm-hm. So the emergency buffer is the biggest anxiety. And then, second, the cards?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, cards are annoying. But the buffer is what keeps me up.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And retirement, are you worried it's behind or just wanting reassurance?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "A bit of both. We contribute, but it's not much. So we don't know if we're doing enough.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yeah, fair. The funny thing is sometimes people think they need to do loads, and actually it's more about consistency. But we'll look at that in a minute. Um, do you get any pension statements or do you mostly just eyeball the online balance?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Online balance. I check mine maybe once a month, maybe less.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same, though I probably shouldn't check mine when the market's down because it makes me grumpy.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Haha, yeah, that's a universal thing. Markets are rude. Okay, let me ask the annoying admin question: do either of you have any savings elsewhere? ISA, brokerage, extra accounts, cash savings, anything like that?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, nothing major. Just the credit union account.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, that's basically it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. No crypto, no separate stocks and shares account?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Nope.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. That makes life simpler, honestly. And the emergency fund, would you be happy with it sitting in easy access, even if the rate isn't amazing, because the point is accessibility?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah. We need it accessible. Rate is nice but not the point.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Exactly. Okay, good. And just while we're on practicalities, do you both share accounts for bills, or is it a bit mixed?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mixed, sort of. We have our pay go in and then we cover stuff.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, not super formal.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Fine. I don't need to set up your domestic finance empire today. Just needed to know if there's a household pot or not. Sounds like mostly joint thinking, even if separate accounts. Right?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, that's fair.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Let me go back to the 401(k)s for a sec because I didn't catch if you're both getting a full employer match or just up to a certain percentage. Sorry, say that again?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Enough to get the match. Not the full max or anything.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, okay. So you're not overfunding them, just using the free money. Sensible. And are you comfortable with that balance for now, or are you itching to increase when cashflow improves?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "If cashflow improved, yes. Definitely. But not while we're feeling tight.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yeah. No point squeezing blood from a stone. And Martin, your plan value was twenty eight four, sorry, twenty eight thousand four hundred, yes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, about that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And Tanya's fourteen seven. Okay. Do you know if either plan is invested aggressively or are you in the default fund, something like that?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mine's default, I think. I mean, I don't really know what's in it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same. The default option. I just left it alone.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Totally fine. That's actually very common. A bit too common, maybe, but common. And are those pre-tax 401(k)s, or do you have a Roth piece as well?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mine is pre-tax, I think. No Roth that I know of.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same for me. Just the regular one.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Good to know. If we were to look at the whole household picture, would you say you're more worried about short-term safety or long-term retirement?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Short-term safety, for sure.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Short-term. Then long-term if we can.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yeah. That helps. Sometimes people are all-in on retirement and have no buffer, which is... not great. You're the other way around, which is understandable given the pressure. Um, any pensions from old jobs, anything sitting there forgotten?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, not really.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No old pensions. Just these work ones.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And any debts outside the cards? Mortgage, obviously not if you're renting, but medical, tax, anything odd?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, nothing else.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Thank goodness.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. And you mentioned rising household costs, is it mainly groceries, rent, utilities, or all of it?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "All of it, honestly. But groceries and utilities hit us a lot.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "And rent. Rent's just gone up enough to be annoying.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Mm. Yeah. That's the problem. It all comes at once. Have you had a rent increase recently or just over time?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Over time. Since we moved to Columbus in 2021 it's been creeping up.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, okay. I think I heard Columbus earlier but just wanted to confirm. So Columbus, Ohio, renting since 2021. Great. And are you both happy in the area?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mostly, yeah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, it's fine. Just expensive.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "That's the slogan of everywhere, isn't it. Fine but expensive. Okay. I'm going to ask one slightly nosy question: if you had a spare lump sum of, say, two grand, where would it go first? Emergency fund or cards?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Emergency fund. Easy.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Emergency fund, then cards.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Interesting. So the psychological safety comes first. Good to know. And after that, would you try and attack cards before increasing pensions?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Probably yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah. We need the cards to stop hanging over us.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Do you mind if I ask whether the card balances are relatively small or more like, um, substantial? I don't need exact if it's awkward.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "They're not tiny. But they're not like huge huge. I mean, enough to annoy us.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, fair. Enough to annoy, got it. Do you have any savings goal in mind for the emergency fund, like three months, six months, that sort of thing?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Six months would be amazing, but even three months would feel better.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, three months minimum. Right now we are nowhere near that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. So target would probably be at least three months, maybe moving toward six. That's helpful. And because your monthly income is about seven four, even three months is a decent pot, so it's going to take time. That's not me being negative, just realistic.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, we get it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mm-hm.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And just to make sure I'm not missing anything, do either of you smoke, have health issues, or need long-term care planning right now?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Nope.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, thanks. And wills, powers of attorney, any of that in place?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We... no, not really. I mean, not sorted.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, not done yet.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. We can park that. Not everything has to be solved in one call, thankfully. Um, I want to go back to your spending pressure because that's probably the core of it. If I asked where most of the money goes, what would you say?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Rent, groceries, utilities, cards, and then the day-to-day stuff. It just disappears.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, it's like we look up and it's gone.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "That lovely disappearing money trick. Okay. Do you use a budget, a spreadsheet, an app, or are you both just kind of winging it?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mostly winging it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "A little spreadsheet sometimes. When we're being good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good, a little spreadsheet. Better than nothing. And do you track the actual card spending, or just the statement afterwards?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Afterwards, mostly. Which I know is not ideal.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yeah, but it's honest. Okay. Tanya, do you ever get overtime or bonuses, or is income pretty fixed?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Pretty fixed. There's occasional overtime but not something we can rely on.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And Martin, same story?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, maybe a small bonus sometimes, but we don't plan around it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Fair enough. Okay, let's do another quick recap because I want to be sure I'm not missing any of the boring bits. You are both in full-time jobs, Martin at Midwestern Community Bank, Tanya at Heartland Freight Lines. Net joint income roughly $7,400 a month. You're renting in Columbus, Ohio. Emergency savings of $3,200 at a local credit union. Two workplace 401(k)s, around $28,400 and $14,700, and contributions are only to get the employer match. No dependants, no other major savings or investments, and the short-term focus is emergency fund plus card debt reduction. Yep?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep, that's it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "That's us.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Brilliant. I know this is a fact-find and it can feel a bit like I'm reading your life back at you, but it helps me see where the gaps are. And the gap really is just cash buffer, isn't it?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah. That's the gap.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Biggest gap, yeah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. On the retirement side, are you comfortable staying with the current match level for now? I know we've said yes, but I want to be sure no one feels guilty about that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No guilt. It's just what we can do.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Exactly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. And if cashflow improved, would your instinct be to first increase emergency savings, or split between emergency and retirement?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Emergency first.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep. Emergency first, then maybe attack the cards, then pensions.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, that's quite a sensible order actually. Sometimes clients want to throw everything at retirement and then panic when the car dies. So your instinct's good. Um, do you have any planned big expenses coming up? Holidays, home move, car replacement, anything like that?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, nothing major.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, thankfully. No big trips either.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And you said rent since 2021. Were you in Columbus before that or moved in from somewhere else?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Moved in from, uh, the next state over. Not far, just a job move.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, okay. Not essential, just checking if you had any lingering housing costs elsewhere. You don't. Great. And I'm going to ask about tax just once more because I want to be crystal clear: both of you are on the 22% federal bracket, yes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep, 22%.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Brilliant. Sometimes people say twenty-two and then actually mean something else, and it's a whole thing, so thanks. Okay. Have either of you changed jobs recently?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, I've been at Midwestern for a while.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same. I've been at Heartland for a bit.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. No worries. And what sort of retirement are you picturing? Like, um, basic living costs covered, or do you want a bit of travel, hobbies, that sort of thing?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Basic living costs, a bit of breathing room. Not much beyond that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, maybe a trip now and then. Nothing fancy.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. So modest plus the odd nice thing. That's realistic. And you don't want to be working forever, presumably.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, definitely not forever.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No way.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Haha, fair. Let me just check whether you've got any insurance through work that covers income protection or medical, or is that beyond today's scope?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I think we have basic work benefits, but I don't know the details.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same. Haven't looked closely.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, that's fine. We can keep it to the core money side for now. Um, I did say I'd talk about how we might tackle the situation. Not making promises on rates or magic stuff, but usually the first move is to get the emergency fund to a level where a blown tire doesn't become a crisis, and then we look at debt snowball or avalanche, depending on the card rates. Is that something you'd both be open to?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, definitely.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah. That's what we want.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. And with retirement, we don't necessarily need to change much immediately if the match is already in place. Sometimes the best move is just not to break the momentum. So, uh, no need to panic about the 401(k)s today.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That's a relief.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mm-hm.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Can I ask something slightly random—do you keep the emergency savings in the same place you get your pay, or is it separate?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Separate. Different credit union account.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Separate, good. That's better. And do you have direct debits or auto transfers into savings at all?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Not really. We try to do manual transfers, but they're irregular.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. That's usually the thing, isn't it? Manual means it happens when life is calm, which is never. If we can automate even a small amount, it helps. But that's more of a next step. Right now I just need to know the starting point, which I think I've got.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, I think so too.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Let me ask one more clarifying question about the monthly cashflow because I'm trying to picture the room. Is seven four net the total household and you're both paid monthly?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, that's total combined net monthly. We're paid regularly through the month, but that's the average total.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And no other household income, side hustles, rental income, anything like that?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Nope.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Fine. Sorry, I just asked because sometimes there's a little extra here and there and it changes the picture, but not in your case. Okay. And are the card minimums current, no missed payments?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Current, yeah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Up to date.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Important. And nothing in arrears on rent or utilities either?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, nothing like that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Great. So the strain is there, but it's not in a crisis stage. That's good. I think we've covered the main factual stuff. Is there anything you've been worried about that I haven't asked? Could be silly, doesn't matter.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I don't know if it's silly, but we worry we're not saving enough for retirement.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah. That and the emergency fund. Mostly that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Not silly at all. That's basically the whole job, isn't it. And the answer is, you're not doing nothing, which matters. You're contributing, you've got some pot built, and the issue is the order of priorities rather than total failure. That said, we should make the buffer stronger. Does that feel fair?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah. Fair.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Definitely.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. I think just one last admin thing: are you both happy for this to be treated as a joint household fact-find, rather than separate single client notes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, joint is fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes, joint.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Lovely. Then I'll summarise what we'll do. I'll map the emergency-fund target against your monthly outgoings, look at the card balances and maybe the rates if you send them, and then check whether the current 401(k) contributions are okay to leave as match-only for now. Nothing dramatic today. Just a plan.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Sounds good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, sounds helpful.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And if I need anything else, I'll email rather than making you sit through another long call. I think we've all had enough of that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Haha, yeah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Definitely.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. Any final questions from either of you before we wrap?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, I don't think so.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Nope.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Brilliant. Thanks both, and try not to let the weather or the bills ruin your week, yeah? We'll speak soon.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Thanks, Sam.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Thanks. Bye.",
+      "timestamp": null
+    }
+  ],
+  "speakers": [
+    "advisor",
+    "client1",
+    "client2"
+  ]
+}

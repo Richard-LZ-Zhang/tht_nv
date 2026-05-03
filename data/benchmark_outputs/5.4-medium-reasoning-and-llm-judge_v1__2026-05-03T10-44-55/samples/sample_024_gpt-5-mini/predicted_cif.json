@@ -1,0 +1,219 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "David",
+    "middle_names": "J.",
+    "last_name": "Harrington",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1968-03-12",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Laura",
+    "middle_names": "M.",
+    "last_name": "Reynolds",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1976-10-04",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged homeowner",
+    "postcode": "94110",
+    "house_name_or_number": "142",
+    "street_name": "Valencia Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Francisco",
+    "county": "San Francisco County",
+    "country": "USA",
+    "move_in_date": "2012-08",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "United States (California)",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65-67",
+    "occupation": "Senior Engineering Manager",
+    "employer": "Atlas Cloud Solutions",
+    "employment_started": "2006-07-15",
+    "highest_rate_of_tax_paid": "Approx. 32%-37% (uncertain)",
+    "notes": "Planning phased retirement around ages 65-67; bonus likely to reduce or stop when hours reduce."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "United States (California)",
+    "national_insurance_number": "",
+    "employment_status": "Part-time",
+    "desired_retirement_age": "65-67",
+    "occupation": "Program Director",
+    "employer": "Westside Community Foundation",
+    "employment_started": "2014-04-02",
+    "highest_rate_of_tax_paid": "Approx. 32%-37% (uncertain)",
+    "notes": "May continue some part-time consulting/project work into retirement."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$220,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current / ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "$30,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current / ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$65,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current / ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Investment / dividend income",
+      "amount": "$8,500",
+      "frequency": "Annual",
+      "net_or_gross": "Net",
+      "timeframe": "Current / ongoing"
+    }
+  ],
+  "incomes_notes": "David's bonus may reduce or stop in phased retirement. Laura may continue limited consulting/project income in retirement.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "$550",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current / ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "$3,120",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current / ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Property tax",
+        "amount": "$9,500",
+        "frequency": "Annual",
+        "priority": "Essential",
+        "timeframe": "Current / ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance",
+        "amount": "$1,400",
+        "frequency": "Annual",
+        "priority": "Essential",
+        "timeframe": "Current / ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Atlas Retirement Plan",
+      "value": "$450,000",
+      "policy_number": "ACSI-401-1987"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Greenfield Investments",
+      "value": "$52,000",
+      "policy_number": "GF-RIRA-0452"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "403(b)",
+      "provider": "Community Foundation Retirement Trust",
+      "value": "$120,000",
+      "policy_number": "CF-403B-3391"
+    }
+  ],
+  "pensions_notes": "No defined benefit pensions and no plan loans. David is interested in staged Roth conversions from the Atlas 401(k), potentially starting around ages 62-63 depending on income and tax bands. Laura may consider smaller coordinated conversions later. Beneficiaries are spouse on the retirement plans.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage",
+      "provider": "Harbor Capital Partners",
+      "value": "$200,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "First Horizon Bank",
+      "value": "$60,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Vested RSUs / employer stock",
+      "provider": "Atlas Cloud Solutions",
+      "value": "$175,000"
+    }
+  ],
+  "savings_and_investments_notes": "Brokerage is a taxable account holding ETFs, individual stocks, and concentrated Atlas stock exposure from vested RSUs. Some unrealised gains exist but are described as manageable. Cash savings are mainly an emergency fund of about six months' expenses and to cover taxes/home repairs. Planned home renovation and seismic retrofit in the next two years may cost roughly $60,000-$80,000.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Client reported good health.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care needs or concerns reported.",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place naming spouse; charities also mentioned as beneficiaries and documents may need review/update.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Laura named as durable power of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Client reported good health.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care needs or concerns reported.",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place naming spouse; charities also mentioned as beneficiaries and documents may need review/update.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "David named as durable power of attorney."
+  },
+  "objectives": "Preserve capital and maintain stable cashflow through phased retirement around ages 65-67, with a lower-risk allocation as retirement approaches. Reduce income tax in retirement through staged Roth conversion planning (especially David's 401(k), potentially starting around ages 62-63), while managing marginal tax brackets, Medicare premium impacts, and future RMDs. Coordinate tax planning with their CPA. Explore charitable planning, including donor-advised fund funding, charitable bunching, future QCDs, and tax-efficient giving/bequests. Address market volatility, sequence-of-returns risk, and concentrated Atlas stock exposure. Model retirement spending needs of roughly $70,000-$100,000 per year and account for upcoming home renovation costs."
+}

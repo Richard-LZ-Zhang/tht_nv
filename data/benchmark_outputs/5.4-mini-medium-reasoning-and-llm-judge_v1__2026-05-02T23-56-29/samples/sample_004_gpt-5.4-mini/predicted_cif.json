@@ -1,0 +1,181 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Robert",
+    "middle_names": "James",
+    "last_name": "Harris",
+    "known_as": "Robert",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "US citizen",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Linda",
+    "middle_names": "Marie",
+    "last_name": "Harris",
+    "known_as": "Linda",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "US citizen",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Cambridge",
+    "county": "Massachusetts",
+    "country": "United States",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former high school history teacher; occasional tutor",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Fully retired; does occasional tutoring for a few students per year."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former library administrator",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired; did a little volunteering but no paid work after leaving the library role."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State teacher pension",
+      "amount": "$2,450",
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Tutoring income",
+      "amount": "$4,000",
+      "frequency": "annually",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Public sector pension",
+      "amount": "$1,650",
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Social Security",
+      "amount": "$3,200",
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax",
+        "amount": "$10,000",
+        "frequency": "annually",
+        "priority": null,
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "State teacher pension",
+      "provider": "State Teachers' Retirement System",
+      "value": "$2,450",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Public sector pension",
+      "provider": "State system",
+      "value": "$1,650",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account",
+      "provider": null,
+      "value": "$68,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "IRA",
+      "provider": "Fidelity",
+      "value": "$142,000"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No ongoing conditions; generally well.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current need for long-term care or assisted living.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills; they are old and likely need reviewing/updating.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each other first, then their daughter if needed."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Nothing serious.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current need for long-term care or assisted living.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills; they are old and likely need reviewing/updating.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each other first, then their daughter if needed."
+  },
+  "objectives": "Sustainable retirement income, with enough cash for home upkeep and travel; review and update beneficiary nominations, mirror wills, and powers of attorney; reassurance on whether savings and the IRA are sufficient as a backup if expenses rise."
+}

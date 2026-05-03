@@ -1,0 +1,195 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Ethan",
+    "middle_names": "J.",
+    "last_name": "Marsh",
+    "known_as": "Ethan",
+    "pronouns": "he/him",
+    "date_of_birth": "1988-05-14",
+    "place_of_birth": "Chicago, IL",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "M",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "+1 (312) 555-0187",
+    "email_address": "ethan.marsh@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned (mortgage)",
+    "postcode": "60611",
+    "house_name_or_number": "1200",
+    "street_name": "N Dearborn St",
+    "address_line_3": "Unit 14B",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "Cook County",
+    "country": "US",
+    "move_in_date": "2019-07-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "XXX-XX-4321",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Associate, Corporate Law",
+    "employer": "Barton & Reed LLP",
+    "employment_started": "2015-09-01",
+    "highest_rate_of_tax_paid": "24%",
+    "notes": "Works in corporate transactions and compliance; expects to partner-track."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$180,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus (expected)",
+      "amount": "$25,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income (brokerage)",
+      "amount": "$3,200",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Salary paid through employer; bonus historically 10-15% of base.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Mortgage",
+        "amount": "$2,150",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property tax / HOA",
+        "amount": "$475",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$145,000",
+      "policy_number": "401K-CH-98765"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "$48,500",
+      "policy_number": "RIRA-VC-33421"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA (old employer)",
+      "provider": "Schwab",
+      "value": "$22,300",
+      "policy_number": "IRA-SC-11209"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage",
+      "provider": "Schwab",
+      "value": "$65,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings",
+      "provider": "Ally Bank",
+      "value": "$18,400"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "HSA",
+      "provider": "HealthEquity",
+      "value": "$6,200"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions; annual physical normal.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place, named executor sibling.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build retirement savings to maintain current lifestyle, increase taxable investment allocation, and purchase a second home within 5–7 years for rental/investment income."
+}

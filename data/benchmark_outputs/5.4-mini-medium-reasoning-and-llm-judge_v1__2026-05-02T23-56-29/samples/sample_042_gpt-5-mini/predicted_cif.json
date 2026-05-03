@@ -1,0 +1,202 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": "Andrew",
+    "last_name": "Harrison",
+    "known_as": "David",
+    "pronouns": null,
+    "date_of_birth": "12 October 1958",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Widowed",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "SW1V 3QQ",
+    "house_name_or_number": "12",
+    "street_name": "St. James's Gate",
+    "address_line_3": "Flat, leasehold",
+    "address_line_4": null,
+    "town_city": "London",
+    "county": null,
+    "country": "UK",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receives DWP and LGPS defined benefit pensions, plus state pension; no accountant; tax position described as straightforward."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "DWP pension",
+      "amount": "",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "LGPS pension",
+      "amount": "",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "£4,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "SIPP drawdown withdrawals",
+      "amount": "£1,000",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Client estimated combined DWP + LGPS + state pension income at around £30,000-£35,000 per year, exact figures to be confirmed from statements.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Council tax, service charge and building insurance",
+        "amount": "£6,000-£6,500",
+        "frequency": "annually",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "DWP",
+      "value": "£650,000",
+      "policy_number": "CS-19851234"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Final salary pension",
+      "provider": "Local Government Pension Scheme",
+      "value": "£310,000",
+      "policy_number": "LGPS-77219"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SIPP drawdown",
+      "provider": "AJ Bell",
+      "value": "£220,000",
+      "policy_number": "SIPP-458712"
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "£185,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "General Investment Account",
+      "provider": "Interactive Investor",
+      "value": "£120,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£45,000"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Generally good",
+    "state_of_health_explanation": "Occasional arthritis in the knees, worse in cold weather; otherwise fit with no major illnesses.",
+    "smoker": "No",
+    "cigarettes_per_day": "0",
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will dated 2019; solicitor named as executor.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve capital, generate sustainable income, travel a little, and pass the estate to the two children equally in a tax-efficient way. The client is concerned about inflation, longevity risk, and inheritance tax, and wants conservative, simple options with modest drawdown modelling."
+}

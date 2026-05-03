@@ -1,0 +1,203 @@
+{
+  "client_1": {
+    "title": "Mrs",
+    "first_name": "Angela",
+    "middle_names": "M",
+    "last_name": "Thompson",
+    "known_as": "Angela",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "R",
+    "last_name": "Thompson",
+    "known_as": "David",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": "12",
+    "street_name": "Clifton Park Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Bristol",
+    "county": null,
+    "country": "United Kingdom",
+    "move_in_date": "2005",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former retail manager",
+    "employer": "Marks & Spencer",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Retired in 2023, around March 2023."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former chef",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Stopped cooking full time around 2019; now fully retired."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "DC pension drawdown",
+      "amount": "£18,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "£9,600",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from flat",
+      "amount": "£6,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "David also has a Local Government Pension Scheme pension, but the annual income figure was not confirmed on the call; valuation mentioned at about £320,000.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£250",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "6 months remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£1,800",
+        "frequency": "annually",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance",
+        "amount": "£420",
+        "frequency": "annually",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP / DC drawdown",
+      "provider": "Hargreaves Lansdown",
+      "value": "£185,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension / DC pot",
+      "provider": "Aviva",
+      "value": "£42,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit / final salary scheme",
+      "provider": "Local Government Pension Scheme",
+      "value": "£320,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Angela takes flexible drawdown from the Hargreaves Lansdown SIPP and Aviva pot. A small PCLS was taken years ago. David's LGPS annual pension amount and survivor details to be confirmed from statements.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": "Fidelity",
+      "value": "£95,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£30,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General investment account",
+      "provider": null,
+      "value": "£55,000"
+    }
+  ],
+  "savings_and_investments_notes": "The Fidelity ISA is invested; the Nationwide cash ISA is kept as an emergency buffer. The GIA is used occasionally for cash needs.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Annual check-ups, nothing chronic.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Both clients have wills in place.",
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Mild osteoarthritis; independent and able to look after himself.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care concerns at present.",
+    "will_exists": "Yes",
+    "information_about_will": "Both clients have wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "David has granted an enduring power of attorney to Angela Thompson."
+  },
+  "objectives": "Retiree drawdown review with a focus on tax-efficient withdrawal sequencing, sustainable income, preserving capital, managing market/sequencing risk, and leaving an inheritance for their children."
+}

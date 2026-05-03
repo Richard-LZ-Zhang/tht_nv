@@ -1,0 +1,209 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "James",
+    "middle_names": "Oliver",
+    "last_name": "Harper",
+    "known_as": "James",
+    "pronouns": null,
+    "date_of_birth": "1994-06-12",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Sophie",
+    "middle_names": null,
+    "last_name": "Harper",
+    "known_as": "Sophie",
+    "pronouns": null,
+    "date_of_birth": "1988-11-03",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned with mortgage",
+    "postcode": "LS8 2DF",
+    "house_name_or_number": "14",
+    "street_name": "Riverside Drive",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Leeds",
+    "county": null,
+    "country": "UK",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Olivia Harper",
+      "date_of_birth": "2017-04-22",
+      "dependent_until": null
+    },
+    {
+      "name": "Thomas Harper",
+      "date_of_birth": "2020-12-05",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Mechanical Design Engineer",
+    "employer": "Northern Precision Engineering Ltd",
+    "employment_started": "2017",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Workplace pension only; no separate pension contributions currently. Approximate employee contribution 5% and employer contribution 3-4%."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Manufacturing Process Engineer",
+    "employer": "Bristol Manufacturing Co",
+    "employment_started": "2012",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Workplace pension only; no separate pension contributions currently. Approximate employee contribution 5% and employer contribution 4%."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment salary",
+      "amount": "£42,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Employment salary",
+      "amount": "£48,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Child benefit",
+      "amount": "£1,900",
+      "frequency": "Annual",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client2",
+        "name": "Car finance",
+        "amount": "£280",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "£1,250",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£160",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "£220",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Nexus Pensions",
+      "value": "£18,400",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace pension",
+      "provider": "Bristol Corporate Pensions",
+      "value": "£34,200",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": null,
+      "value": "£6,500"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": "High street platform",
+      "value": "£9,800"
+    }
+  ],
+  "savings_and_investments_notes": "ISA invested in mixed funds; client preference is for passive, low-cost and ethically tilted options where possible.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Primary priority is to build an emergency cash reserve first, then start saving for the children's education, and then increase pension contributions when affordable. They want to maintain liquidity for short-term costs and are cautious about market volatility, preferring not to tie up everything in long-term investments."
+}

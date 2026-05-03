@@ -1,0 +1,186 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Jennifer",
+    "middle_names": "Anne",
+    "last_name": "Harris",
+    "known_as": "Jenny",
+    "pronouns": "she/her",
+    "date_of_birth": "1977-08-14",
+    "place_of_birth": "Ohio, USA",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Divorced",
+    "home_phone": "",
+    "mobile_phone": "(614) 555-0198",
+    "email_address": "jennifer.harris@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "43215",
+    "house_name_or_number": "214",
+    "street_name": "Maplewood Ave",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Columbus",
+    "county": "Franklin County",
+    "country": "USA",
+    "move_in_date": "2021-06-01",
+    "previous_addresses": "2021-2014: 88 W. Broad St, Columbus, OH"
+  },
+  "dependants": [
+    {
+      "name": "Ethan Harris",
+      "date_of_birth": "2011-03-22",
+      "dependent_until": "2029-06-01"
+    },
+    {
+      "name": "Mia Harris",
+      "date_of_birth": "2014-11-09",
+      "dependent_until": "2032-06-01"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Quality Control Engineer",
+    "employer": "MidWest Auto Components, Inc.",
+    "employment_started": "2016-09-12",
+    "highest_rate_of_tax_paid": "22% federal / 5% state",
+    "notes": "Works a standard day shift in a manufacturing plant; eligible for company 401(k) match."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$6,250",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child support",
+      "amount": "$450",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Occasional bonus based on plant performance, typically paid once per year.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "$385",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,450",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "$260",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$48,000",
+      "policy_number": "QK-184920"
+    }
+  ],
+  "pensions_notes": "Contributes 6% of salary; employer matches 3%.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings account",
+      "provider": "Huntington Bank",
+      "value": "$12,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "$8,300"
+    }
+  ],
+  "savings_and_investments_notes": "Cash savings held for home deposit and school expenses.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No current health concerns; sees primary care physician annually.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will naming guardian for the children.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Review protection for the children, make sure retirement contributions are on track, and build a plan to buy a home within the next 3–5 years."
+}

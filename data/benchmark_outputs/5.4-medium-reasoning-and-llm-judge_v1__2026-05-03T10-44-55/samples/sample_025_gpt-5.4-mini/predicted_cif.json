@@ -1,0 +1,199 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Rachel",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Rachel",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Separated",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owner with mortgage",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Manchester",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "2016",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Oliver",
+      "date_of_birth": "Age 14 (exact date not provided)",
+      "dependent_until": ""
+    },
+    {
+      "name": "Amelia",
+      "date_of_birth": "Age 12 (exact date not provided)",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Employed full time",
+    "desired_retirement_age": "65",
+    "occupation": "Head of Sixth Form",
+    "employer": "Manchester Grammar School",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Same employer for a while. Also does tutoring and exam marking income on top of salary, averaging around £6,000 gross per year. No known salary sacrifice arrangement."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£72,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Tutoring and exam marking",
+      "amount": "£6,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Also receives child benefit following the separation; amount not provided. Tutoring/exam marking income varies and is not completely steady.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Mortgage",
+        "amount": "£1,450",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£210",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "£285",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined Benefit",
+      "provider": "Teachers' Pension Scheme",
+      "value": "£168,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "",
+      "value": "£54,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Teachers' Pension Scheme value is approximate and may have increased slightly since last checked. SIPP provider not recalled. Client contributes to SIPP on an ad hoc basis, usually a few hundred pounds per month when able. Teachers' Pension contributions are through payroll.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": "£38,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stocks and Shares ISA",
+      "provider": "",
+      "value": "£62,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": "NS&I",
+      "value": "£12,000"
+    }
+  ],
+  "savings_and_investments_notes": "All investments are in client 1's sole name. Cash ISA is partly emergency fund / liquidity reserve. Stocks and shares ISA is intended more for longer-term investing and is split across several funds. Client also keeps a current account buffer and likes to hold around 6-7 months' outgoings in cash.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally in good health. No ongoing medical issues disclosed, no regular medication, and no previous claims mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will updated in 2022 after separation; includes refreshed arrangements including guardianship for the children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Sister Karen holds property and financial affairs power of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Primary priorities are protection first, then funding university costs for Oliver and Amelia, then retirement planning. Client wants tax-efficient investing guidance, especially balancing ISA versus pension contributions, while maintaining sufficient accessible cash. She wants to retire at age 65 if possible, maintain comfort and flexibility in retirement, and have peace of mind. She is also open to life insurance, critical illness cover, and income protection to protect the family if she dies or becomes ill."
+}

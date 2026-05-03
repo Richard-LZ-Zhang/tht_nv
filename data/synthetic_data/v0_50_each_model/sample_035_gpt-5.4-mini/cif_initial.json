@@ -1,0 +1,202 @@
+{
+  "client_1": {
+    "title": "Mrs",
+    "first_name": "Helen",
+    "middle_names": "",
+    "last_name": "Ashcroft",
+    "known_as": "Helen",
+    "pronouns": "",
+    "date_of_birth": "1964-08-19",
+    "place_of_birth": "Leeds",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07123 456789",
+    "email_address": "helen.ashcroft@example.com"
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Ashcroft",
+    "known_as": "David",
+    "pronouns": "",
+    "date_of_birth": "1956-03-02",
+    "place_of_birth": "Manchester",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07123 987654",
+    "email_address": "david.ashcroft@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "LS17 8QH",
+    "house_name_or_number": "24",
+    "street_name": "Cedar Drive",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "West Yorkshire",
+    "country": "UK",
+    "move_in_date": "2001-06-15",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 12 34 56 C",
+    "employment_status": "Retired",
+    "desired_retirement_age": "62",
+    "occupation": "Former regional store manager",
+    "employer": "Marks & Spencer (retired)",
+    "employment_started": "1986-09-01",
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Retired in 2024 after a long career in retail management."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 65 43 21 D",
+    "employment_status": "Retired",
+    "desired_retirement_age": "65",
+    "occupation": "Former operations supervisor",
+    "employer": "National retailer (retired)",
+    "employment_started": "1980-04-14",
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Receives occupational pension and state pension."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "£11,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "£10,800",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Occupational pensions",
+      "amount": "£34,200",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Savings interest",
+      "amount": "£2,400",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Income is sufficient to cover day-to-day living costs with additional investment income from ISAs.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£210",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "£260",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution pension",
+      "provider": "Aviva",
+      "value": "£285,000",
+      "policy_number": "AV-482193"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": "Former employer scheme",
+      "value": "£18,900 p.a.",
+      "policy_number": "DB-771204"
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP",
+      "provider": "Hargreaves Lansdown",
+      "value": "£126,500",
+      "policy_number": "HL-559812"
+    }
+  ],
+  "pensions_notes": "Both clients are in receipt of retirement benefits; client 1 also holds a small personal pension from previous employment.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Barclays",
+      "value": "£78,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Fidelity",
+      "value": "£164,200"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": "NS&I",
+      "value": "£25,000"
+    }
+  ],
+  "savings_and_investments_notes": "Portfolios are managed conservatively with a preference for income and capital preservation.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy, with mild arthritis in the hands.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills completed in 2022.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is named as attorney for the other."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Stable health; managing blood pressure with medication.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills completed in 2022.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is named as attorney for the other."
+  },
+  "objectives": "Preserve retirement capital, maintain a reliable income for the next 10-15 years, and review inheritance planning for their two adult children."
+}

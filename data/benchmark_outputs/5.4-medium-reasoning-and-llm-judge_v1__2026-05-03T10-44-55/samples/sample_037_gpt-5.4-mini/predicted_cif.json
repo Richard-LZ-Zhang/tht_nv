@@ -1,0 +1,197 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Lauren",
+    "middle_names": "Elizabeth",
+    "last_name": "Whitaker",
+    "known_as": "Lauren",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "Female",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Own",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "Illinois",
+    "country": "United States",
+    "move_in_date": "May 2016",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "60-65",
+    "occupation": "Director of Development",
+    "employer": "Midwest Community Arts Foundation",
+    "employment_started": "2017",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Gross base salary $128,000 plus typical gross bonus around $12,000. 401(k) contributions are mostly pre-tax at around 12.5% of salary via payroll, with employer match available (exact match to confirm)."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$128,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "$12,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "typical; not guaranteed"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividends",
+      "amount": "$3,600",
+      "frequency": "annual",
+      "net_or_gross": "",
+      "timeframe": "roughly current"
+    }
+  ],
+  "incomes_notes": "Client also does occasional small freelance fundraising consulting a couple of times per year, generating only a few hundred dollars and not relied upon as regular income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "$485",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "about 18 months remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage",
+        "amount": "$2,150",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Property taxes and homeowners insurance",
+        "amount": "$740",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$410,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Fidelity",
+      "value": "$118,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Charles Schwab",
+      "value": "$76,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "No defined benefit pension or other employer pension. Client contributes to the Vanguard 401(k) via payroll at roughly 12.5% and is mostly/all pre-tax. Employer match exists but exact 4%-5% detail to confirm. Roth IRA contributions are made in some years; traditional IRA contributions vary by year.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "",
+      "value": "$96,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings account",
+      "provider": "",
+      "value": "$42,500"
+    }
+  ],
+  "savings_and_investments_notes": "Brokerage is mostly long-term holdings in index funds and dividend holdings; dividends are usually reinvested. High-yield savings is mainly for emergency reserve and house-related costs.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good overall with no major issues; annual checkups only.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "Never",
+    "long_term_care_needed": "No current concerns",
+    "long_term_care_explanation": "Client does not expect any immediate long-term care needs. Mother had mobility issues later in life, but nothing diagnosed for client.",
+    "will_exists": "Yes",
+    "information_about_will": "Will is in place and was fully updated after buying the house.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Sister Melissa Whitaker has power of attorney for both financial and healthcare decisions."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Retirement review. Client wants to know whether she is on track to retire in about 10-15 years (roughly age 60-65, with 12 years specifically mentioned) and still live comfortably. She wants guidance on whether to increase or optimise contributions across her 401(k), traditional IRA, and Roth IRA, improve tax efficiency and avoid a large future tax burden, and assess whether her current cash savings balance is too high. She is also open to a phased retirement with part-time consulting or board work rather than a full stop immediately."
+}

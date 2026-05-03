@@ -1,0 +1,241 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Dan",
+    "pronouns": "",
+    "date_of_birth": "18 April 1996",
+    "place_of_birth": "Manchester",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Sophie",
+    "middle_names": "Emma",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "2 September 1994",
+    "place_of_birth": "Bristol",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgage",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "Holland Park Avenue",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "United Kingdom",
+    "move_in_date": "2022",
+    "previous_addresses": "Previously rented in Clapham; before that owned a flat in Manchester."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Employed full time",
+    "desired_retirement_age": "",
+    "occupation": "Operations Director",
+    "employer": "Boutique hotel group",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Receives an average gross annual bonus of £18,000."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Employed full time",
+    "desired_retirement_age": "",
+    "occupation": "Head of Partnerships",
+    "employer": "Charity",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£98,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "£18,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£74,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income (2 buy-to-lets)",
+      "amount": "£2,900",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Rental income is from two buy-to-let properties held in personal names and is mostly stable, with occasional void periods. Household is net positive monthly.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Residential mortgage",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage 1",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage 2",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "client2",
+        "name": "Student loan",
+        "amount": "",
+        "frequency": "",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "",
+      "value": "£146,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace pension",
+      "provider": "",
+      "value": "£112,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP",
+      "provider": "",
+      "value": "£238,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both workplace pensions are with current employers. Both clients contribute via salary sacrifice at set percentages. SIPP contributions are irregular and funded from bonus and rental income. Client 2 may have a small old pension from a prior employer, details to be confirmed.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "ISA",
+      "provider": "Vanguard",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General Investment Account",
+      "provider": "Fidelity",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Barclays",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Buy-to-let property equity",
+      "provider": "",
+      "value": "£620,000"
+    }
+  ],
+  "savings_and_investments_notes": "Assets are mainly joint. Vanguard ISA and Fidelity GIA values to be confirmed; both appear invested broadly in global equity-type funds. Barclays cash is used as emergency fund and for holding unallocated cash. Investments may be used flexibly for either a future property deposit or retirement. ISA allowances for the current tax year are not fully used.",
+  "health_client_1": {
+    "current_state_of_health": "Good health",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills completed in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Client 2 is named as attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good health",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills completed in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Client 1 is named as attorney."
+  },
+  "objectives": "Improve tax efficiency across salaries, bonus, rental income and pension funding; review pension contribution strategy and salary sacrifice; balance possible future property purchase against retirement planning; keep estate planning and protection arrangements up to date; maintain liquidity and emergency cash; address concerns about market volatility, rates and overall structure."
+}

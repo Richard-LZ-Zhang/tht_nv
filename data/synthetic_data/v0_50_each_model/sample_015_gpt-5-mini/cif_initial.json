@@ -1,0 +1,183 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Margaret",
+    "middle_names": "E.",
+    "last_name": "Turner",
+    "known_as": "Maggie",
+    "pronouns": "she/her",
+    "date_of_birth": "1959-04-18",
+    "place_of_birth": "Lewisham, London",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Separated",
+    "home_phone": "",
+    "mobile_phone": "07412 345678",
+    "email_address": "m.turner@example.co.uk"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Council tenant",
+    "postcode": "SE12 8AB",
+    "house_name_or_number": "12",
+    "street_name": "Highfield Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "Greater London",
+    "country": "United Kingdom",
+    "move_in_date": "2010-06-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Oliver Turner",
+      "date_of_birth": "2011-09-03",
+      "dependent_until": "2028-09-01"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United Kingdom",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ123456C",
+    "employment_status": "Part-time (still working)",
+    "desired_retirement_age": "",
+    "occupation": "School administrative assistant",
+    "employer": "London Borough of Lewisham (Primary Schools Admin)",
+    "employment_started": "1995-09-01",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Reduced hours since age 62; works 18 hours/week to supplement pension and help with childcare."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£9,600",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Part-time salary",
+      "amount": "£8,640",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Child Benefit",
+      "amount": "£1,915",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Main income is State Pension and a small part-time salary. Household budget is tight; relies on council tenancy and benefits where eligible.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£120",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": "2 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent (council)",
+        "amount": "£600",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£1,200",
+        "frequency": "annually",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution",
+      "provider": "Local Government Pension Scheme (LGPS)",
+      "value": "£14,500",
+      "policy_number": "LGPS-789321"
+    }
+  ],
+  "pensions_notes": "Small accrued pension from long service in local government; currently taking State Pension and small withdrawals are being considered if required.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings (current account)",
+      "provider": "Nationwide",
+      "value": "£1,200"
+    }
+  ],
+  "savings_and_investments_notes": "Very limited savings held for emergencies; no stocks or ISAs of significant value.",
+  "health_client_1": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Generally fit for age; mild hypertension managed with medication.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place, solicitor contact unknown",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Maintain stable housing and meet dependent child's schooling costs. Build a small emergency buffer, avoid high-risk investments and ensure essential bills are covered. Discuss entitlement to any additional benefits and affordable ways to top up pension income."
+}

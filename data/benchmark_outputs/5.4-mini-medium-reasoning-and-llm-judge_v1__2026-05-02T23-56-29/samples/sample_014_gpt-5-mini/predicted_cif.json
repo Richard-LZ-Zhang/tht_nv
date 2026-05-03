@@ -1,0 +1,212 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Alan",
+    "middle_names": null,
+    "last_name": "Holloway",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Margaret",
+    "middle_names": null,
+    "last_name": "Holloway",
+    "known_as": "Mags",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": "14",
+    "street_name": "Clifton Hill",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Bristol",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "James Holloway",
+      "date_of_birth": null,
+      "dependent_until": "31st December 2028"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receives a local government pension and the State Pension."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": null,
+    "occupation": "Logistics coordinator",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receives a State Pension and a personal pension from Aviva."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Local government pension",
+      "amount": "£14,800",
+      "frequency": "Annual",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£9,600",
+      "frequency": "Annual",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Part-time salary",
+      "amount": "£8,400",
+      "frequency": "Annual",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "State Pension",
+      "amount": "£8,960",
+      "frequency": "Annual",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from room / lodger",
+      "amount": "£2,400",
+      "frequency": "Annual",
+      "net_or_gross": "Net",
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£220",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "2 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£1,800",
+        "frequency": "Annual",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance",
+        "amount": "£320",
+        "frequency": "Annual",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "Local government scheme",
+      "value": "£15,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Personal pension",
+      "provider": "Aviva",
+      "value": "£28,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Easy access savings account",
+      "provider": null,
+      "value": "£12,400"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Stocks and shares ISA",
+      "provider": null,
+      "value": "£6,200"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally well and attends check-ups.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will; leaves everything to spouse and then James.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Generally okay",
+    "state_of_health_explanation": "Has arthritis and aching knees, but is mobile and managing fine.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will; leaves everything to spouse and then James.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve retirement income; support James until 31st December 2028; keep a modest accessible cash reserve for unexpected costs and home repairs; remain conservative and avoid higher-risk investments; gently review the ISA without making major changes."
+}

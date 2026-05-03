@@ -1,0 +1,194 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Emily",
+    "middle_names": null,
+    "last_name": "Harris",
+    "known_as": "Em",
+    "pronouns": "she/her",
+    "date_of_birth": "1993-08-14",
+    "place_of_birth": "Milwaukee, Wisconsin",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Divorced",
+    "home_phone": null,
+    "mobile_phone": "3125550184",
+    "email_address": "emily.harris@example.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "N Richmond St",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Chicago",
+    "county": null,
+    "country": "United States",
+    "move_in_date": "About 2 to 2.5 years ago",
+    "previous_addresses": "Milwaukee, Wisconsin; brief summer stay in Madison"
+  },
+  "dependants": [
+    {
+      "name": "Noah",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Lily",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed full time",
+    "desired_retirement_age": null,
+    "occupation": "Program Manager",
+    "employer": "Lakeview Community Outreach",
+    "employment_started": "2019-04-01",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Contributes enough to get employer match in a 401(k); pre-tax contributions."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$5,400",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child support",
+      "amount": "$650",
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Bonus sometimes possible but not guaranteed and not included in figures provided.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Student loan",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": "Minimum repayment",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Credit cards",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": "Minimum payment",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,850",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities / internet / mobile",
+        "amount": "$300",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": null,
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Contributing enough to receive the employer match.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings account",
+      "provider": "Local bank",
+      "value": "$9,200"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "$6,400"
+    }
+  ],
+  "savings_and_investments_notes": "High-yield savings is intended as the emergency fund; Roth IRA is separate retirement money.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No ongoing medical issues",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will in place",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build an emergency fund first, with a target around $15,000, then start children’s education savings, review retirement contributions, and arrange life insurance/protection cover."
+}

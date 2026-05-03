@@ -1,0 +1,219 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": "J.",
+    "last_name": "Harrington",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "March 12, 1968",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Laura",
+    "middle_names": "M.",
+    "last_name": "Reynolds",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "October 4, 1976",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": null,
+    "postcode": "94110",
+    "house_name_or_number": "142",
+    "street_name": "Valencia Street",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "San Francisco",
+    "county": "San Francisco County",
+    "country": "United States",
+    "move_in_date": "August 2012",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States / California",
+    "national_insurance_number": null,
+    "employment_status": "Full time employed",
+    "desired_retirement_age": "65-67",
+    "occupation": "Senior engineering manager",
+    "employer": "Atlas Cloud Solutions",
+    "employment_started": "July 15, 2006",
+    "highest_rate_of_tax_paid": "32% or 37% (uncertain)",
+    "notes": "Discussing phased retirement; bonus may reduce or stop as retirement approaches."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States / California",
+    "national_insurance_number": null,
+    "employment_status": "Part time employed",
+    "desired_retirement_age": "65-67",
+    "occupation": "Program director",
+    "employer": "Westside Community Foundation",
+    "employment_started": "April 2, 2014",
+    "highest_rate_of_tax_paid": null,
+    "notes": "May keep some part-time consulting or project work into retirement."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£220,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "£30,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£65,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Investment/dividend income",
+      "amount": "£8,500",
+      "frequency": "Annual",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Household gross income discussed as approximately £295,000 per year.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "£550",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "£3,120",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Property tax",
+        "amount": "£9,500",
+        "frequency": "Annual",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance",
+        "amount": "£1,400",
+        "frequency": "Annual",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Atlas Retirement Plan",
+      "value": "£450,000",
+      "policy_number": "ACS-401-1987"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Greenfield Investments",
+      "value": "£52,000",
+      "policy_number": "GF-RIRA-0452"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "403(b)",
+      "provider": "Community Foundation Retirement Trust",
+      "value": "£120,000",
+      "policy_number": "CF-403B-3391"
+    }
+  ],
+  "pensions_notes": "No defined benefit pensions. No plan loans. Atlas in-plan Roth conversion rules to be checked.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage",
+      "provider": "Harbor Capital Partners",
+      "value": "£200,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "First Horizon Bank",
+      "value": "£60,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Vested RSUs",
+      "provider": "Atlas",
+      "value": "£175,000"
+    }
+  ],
+  "savings_and_investments_notes": "Joint brokerage and cash accounts. David also mentioned some additional unvested stock options/RSUs, but no precise value was provided. Cash savings used as emergency fund and for upcoming home repairs/taxes.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No long-term care concerns reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long term care planned at present.",
+    "will_exists": "Yes",
+    "information_about_will": "Will naming spouse and charities; may need updating.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable power of attorney names Laura."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No long-term care concerns reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long term care needs at present.",
+    "will_exists": "Yes",
+    "information_about_will": "Will naming spouse and charities; may need updating.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable power of attorney names David."
+  },
+  "objectives": "Preserve capital, maintain cashflow, and reduce tax liability during phased retirement around ages 65 to 67. Interested in staggered Roth conversions, donor-advised fund/charitable gifting strategies, reducing future RMDs, and managing market volatility/sequence risk. Also wants to consider conservative allocation glide paths, Medicare premium sensitivity, and cashflow planning for home renovation costs."
+}

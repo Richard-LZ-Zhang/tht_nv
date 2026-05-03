@@ -1,0 +1,199 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Robert",
+    "middle_names": "Alan",
+    "last_name": "Whitaker",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1957-04-18",
+    "place_of_birth": "Chicago, Illinois",
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": "3125550148",
+    "email_address": "robert.whitaker@example.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Linda",
+    "middle_names": "Marie",
+    "last_name": "Whitaker",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1965-09-02",
+    "place_of_birth": "Milwaukee, WI",
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": "3125550196",
+    "email_address": "linda.whitaker@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Chicago",
+    "county": null,
+    "country": "USA",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Emily",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Jacob",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "70",
+    "occupation": "Senior Compliance Officer",
+    "employer": "Great Lakes Bank",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Considering a gradual move to part-time in around two years."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "67",
+    "occupation": "Manufacturing Project Engineer",
+    "employer": "Midwest Industrial Systems",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Target retirement age may flex slightly if needed."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "",
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "",
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividend income",
+      "amount": "",
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Income is mainly salary-led with modest dividends. No rental, side hustle, or pension income currently.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client2",
+        "name": "Auto loan",
+        "amount": "",
+        "frequency": "",
+        "priority": null,
+        "timeframe": "Short remaining term"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes, insurance and maintenance",
+        "amount": "",
+        "frequency": "",
+        "priority": null,
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": null,
+      "value": "£420,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "£265,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Robert's plan provider was unclear during the call; may be Fidelity, Vanguard, or another administrator and needs confirmation from a statement. Both say they have only one main workplace plan each and no annuities or frozen pensions.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account",
+      "provider": null,
+      "value": "£78,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": null,
+      "value": "£78,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Series I bonds",
+      "provider": null,
+      "value": "£25,000"
+    }
+  ],
+  "savings_and_investments_notes": "Amounts for the high-yield account and brokerage were not exact in the transcript; brokerage was described as joint and concentrated in index funds with a little cash. Robert also holds Series I bonds bought over time, described as around £20,000-£25,000.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major medical conditions; normal age-related aches and pains only.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will is up to date and was done recently.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as power of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major medical conditions.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will is up to date and was done recently.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as power of attorney."
+  },
+  "objectives": "Retirement readiness and income planning; support Emily and Jacob through college without compromising retirement. They want a sustainable, tax-efficient drawdown approach and want to maintain a cash buffer to reduce sequence-of-returns risk. Inflation and longevity are key concerns."
+}

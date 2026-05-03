@@ -1,0 +1,182 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Gareth",
+    "middle_names": "Alan",
+    "last_name": "Hughes",
+    "known_as": "Gaz",
+    "pronouns": "",
+    "date_of_birth": "14 May 1974",
+    "place_of_birth": "Swindon, Wiltshire",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "07731 482915",
+    "email_address": "gareth.hughes@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Own outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "Clifton",
+    "address_line_4": "",
+    "town_city": "Bristol",
+    "county": "",
+    "country": "United Kingdom",
+    "move_in_date": "2018",
+    "previous_addresses": "Redland, Bristol (rented); Swindon, Wiltshire"
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes - UK tax resident",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "62",
+    "occupation": "Builder and property renovator",
+    "employer": "Hughes Property Works",
+    "employment_started": "2006",
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Sole trader. General builder/renovations/lofts/kitchens. Also has rental properties in personal name. Wants to semi-retire around age 62 and reduce physical building work."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Self-employed trading income",
+      "amount": "£9,500",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross / before tax",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income from two buy-to-let properties",
+      "amount": "£2,750",
+      "frequency": "Monthly",
+      "net_or_gross": "Net (approx. after mortgage)",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividends",
+      "amount": "£8,400",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Self-employed income fluctuates seasonally. Rental income is from two buy-to-let properties and is roughly after mortgage costs. Dividends are sometimes taken as income and sometimes reinvested.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Investment property mortgage (interest-only)",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Car finance (PCP)",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "About 1.5 years remaining"
+      }
+    ],
+    "housing_expenses": []
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution pension",
+      "provider": "Legal & General",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution pension",
+      "provider": "Aviva",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution pension",
+      "provider": "Unconfirmed (possibly Royal London or Scottish Widows)",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Three pensions in total with combined value of approximately £593,000. Client described them as one old workplace pension, one personal pension, and one previous arrangement/transfer. None have been accessed. One may have an old guaranteed annuity rate and/or an exit penalty, but this is unconfirmed. Main goal is consolidation, simpler management, lower charges if possible, and better structure for future withdrawals.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Mixed investments and cash (ISA, general investment account, shares/funds, cash savings)",
+      "provider": "Various platforms/accounts",
+      "value": "£495,000"
+    }
+  ],
+  "savings_and_investments_notes": "Client also has a small equity portfolio producing dividends. Holdings are spread across ISA, general investment accounts, and cash savings. In addition, client owns two buy-to-let properties in personal name with approximate net equity of £1,180,000 after mortgage(s).",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No real health issues; described himself as fit enough and working physically.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Existing solicitor-drafted will in place; client believes it may need updating.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Claire Hughes (sister) has property and finance power of attorney. No backup attorney mentioned."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Client wants to consolidate pensions, improve tax efficiency, and plan for semi-retirement around age 62. He wants to reduce physical building work and rely more on rental income, investments, and a better pension structure for future income. He also wants estate planning simplified so Claire Hughes can manage matters easily if needed, with assets passing efficiently to siblings and selected beneficiaries. Client would like simplicity, lower charges if possible, appropriate investment structure, and to avoid unnecessary tax or administration."
+}

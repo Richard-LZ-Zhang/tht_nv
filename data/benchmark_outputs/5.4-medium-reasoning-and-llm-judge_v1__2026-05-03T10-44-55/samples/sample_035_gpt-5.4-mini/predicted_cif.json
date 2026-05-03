@@ -1,0 +1,188 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Helen",
+    "middle_names": "",
+    "last_name": "Ashcroft",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "19 August 1964",
+    "place_of_birth": "Leeds",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Ashcroft",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "2 March 1956",
+    "place_of_birth": "Manchester",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "24",
+    "street_name": "Cedar Drive",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "",
+    "country": "",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Regional Store Manager (retail)",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired in 2024 after phased retirement. Long career in retail. Always employed; not self-employed."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Operations Supervisor (retail distribution)",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Long career in retail operations/distribution. Always employed; not self-employed."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£11,500",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "State Pension",
+      "amount": "£10,800",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Occupational pensions",
+      "amount": "£34,200",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Savings interest / investment income",
+      "amount": "£2,400",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Income is described as comfortably covering day-to-day living costs without needing to draw materially on capital. Pension income is paid mostly into a joint account.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Household essentials (council tax, utilities, food, fuel, broadband, etc.)",
+        "amount": "£3,000",
+        "frequency": "monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined Contribution pension",
+      "provider": "",
+      "value": "£285,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined Benefit pension (in payment)",
+      "provider": "",
+      "value": "£18,900 p.a.",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP (drawdown)",
+      "provider": "",
+      "value": "£126,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Helen has a workplace DC pension held mainly as a reserve and has not materially drawn on it. David's DB pension is already in payment and includes survivor benefits (exact figures unknown). The joint SIPP is in drawdown and invested cautiously, mainly for income with capital preservation in mind. Provider names to be confirmed.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash and Stocks & Shares ISAs (combined)",
+      "provider": "",
+      "value": "£242,600"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": "",
+      "value": "£25,000"
+    }
+  ],
+  "savings_and_investments_notes": "ISA holdings are mixed, mostly stocks and shares with some cash. Investment approach is cautious/conservative; no direct shares, mainly funds. Clients also mentioned some easy-access cash outside wrappers, but exact balances were not confirmed.",
+  "health_client_1": {
+    "current_state_of_health": "Pretty good",
+    "state_of_health_explanation": "Mild arthritis in hands; otherwise generally good health. No recent hospital treatment or operations.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care needs.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place; client said they may need reviewing soon.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Reciprocal lasting powers of attorney are registered for financial and health decisions."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Blood pressure controlled with medication; otherwise okay. No recent hospital treatment or operations.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care needs.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place; likely due a review soon.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Reciprocal lasting powers of attorney are registered for financial and health decisions."
+  },
+  "objectives": "Primary objectives are to preserve retirement capital, maintain a reliable income, and keep investments cautious over the next 10-15 years. Secondary objectives include inheritance/estate planning for their two adult children, improving tax efficiency around pensions and savings interest, and keeping affairs tidy and simple for the family without taking unnecessary investment risk."
+}

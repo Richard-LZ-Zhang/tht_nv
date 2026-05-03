@@ -1,0 +1,202 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Andrew",
+    "middle_names": "J",
+    "last_name": "Harrison",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1959-11-12",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Margaret",
+    "middle_names": null,
+    "last_name": "Harrison",
+    "known_as": "Maggie",
+    "pronouns": null,
+    "date_of_birth": "1958-04-03",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright / mortgage-free",
+    "postcode": null,
+    "house_name_or_number": "18",
+    "street_name": "Cheadle Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Didsbury",
+    "county": null,
+    "country": null,
+    "move_in_date": "July 2001",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": "1980s",
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Has a defined benefit/final salary pension and a personal SIPP in drawdown."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Receives drawdown income from a Fidelity SIPP."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Final salary pension",
+      "amount": "£28,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Drawdown income from DC pension",
+      "amount": "£15,000",
+      "frequency": "Annual",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "State pension",
+      "amount": "£18,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends and interest",
+      "amount": "£9,600",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Combined drawdown withdrawals from DC pots were discussed as c. £18,000-£20,000 p.a. between the two clients.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£1,900",
+        "frequency": "Annual",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance and maintenance",
+        "amount": "£3,200",
+        "frequency": "Annual",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit / final salary",
+      "provider": null,
+      "value": "£450,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SIPP (drawdown)",
+      "provider": null,
+      "value": "£190,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SIPP (drawdown)",
+      "provider": "Fidelity",
+      "value": "£120,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Andrew's final salary scheme pays a pension for life and may provide spouse's benefits. Both clients said they had taken tax-free cash previously when starting drawdown.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Vanguard stocks and shares ISA",
+      "provider": "Vanguard",
+      "value": "£230,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Santander",
+      "value": "£45,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage / trading account",
+      "provider": "Hargreaves Lansdown",
+      "value": "£160,000"
+    }
+  ],
+  "savings_and_investments_notes": "Most investments are joint, except the SIPPs which are held individually.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Recovered well from knee replacement surgery in 2020; attends GP check-ups.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will dated 2018.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Holds Lasting Power of Attorney for Maggie (health and finance); registered with the Office of the Public Guardian."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Has hypertension and reduced mobility; concerned about possible future care needs.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "Potential future need",
+    "long_term_care_explanation": "No current care in place, but long-term care planning is a concern due to mobility and possible later-life care needs.",
+    "will_exists": "Yes",
+    "information_about_will": "Will dated 2017.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Andrew Harrison holds LPA for health and finance."
+  },
+  "objectives": "Capital preservation, predictable drawdown, minimising tax, managing sequencing risk, possible lump-sum gifts to adult children, planning for long-term care, and legacy planning for the children."
+}

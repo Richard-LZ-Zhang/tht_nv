@@ -1,0 +1,88 @@
+{
+  "run_id": "try__2026-05-02T13-04-55",
+  "timestamp": "try__2026-05-02T13-04-55",
+  "parser_name": "vanilla",
+  "parser_kwargs": {
+    "model": "gpt-5.4-mini",
+    "reasoning_effort": null,
+    "use_cache": true
+  },
+  "embedding_model": "text-embedding-3-large",
+  "input_dataset_dir": "data/synthetic_data/v0_50_each_model",
+  "output_dir": "data/benchmark_outputs/try__2026-05-02T13-04-55",
+  "num_samples": 2,
+  "overall": 0.6738220521832526,
+  "exact_match_avg": 0.6807010475423045,
+  "embedding_avg": 0.607638537428377,
+  "section_averages": {
+    "client_1": 0.8666666666666667,
+    "client_2": 1.0,
+    "current_address": 0.9090909090909091,
+    "employment_client_1": 0.5,
+    "employment_client_2": 1.0,
+    "incomes": 0.15625,
+    "incomes_notes": 0.0,
+    "expenses": 0.4935897435897436,
+    "pensions": 0.9,
+    "pensions_notes": 0.3213063173309325,
+    "savings_and_investments": 0.65,
+    "savings_and_investments_notes": 0.0,
+    "health_client_1": 0.721683938832663,
+    "health_client_2": 1.0,
+    "objectives": 0.8547484169354302,
+    "dependants": 0.0
+  },
+  "samples": [
+    {
+      "sample_id": "sample_000_gpt-5-mini",
+      "input_sample_dir": "data/synthetic_data/v0_50_each_model/sample_000_gpt-5-mini",
+      "generator_model": "gpt-5-mini",
+      "overall": 0.6741544680156051,
+      "exact_match_avg": 0.6764705882352942,
+      "embedding_avg": 0.6531549780237581,
+      "section_averages": {
+        "client_1": 0.8666666666666667,
+        "client_2": 1.0,
+        "current_address": 0.9090909090909091,
+        "employment_client_1": 0.6,
+        "employment_client_2": 1.0,
+        "incomes": 0.3125,
+        "incomes_notes": 0.0,
+        "expenses": 0.15384615384615385,
+        "pensions": 0.8,
+        "pensions_notes": 0.0,
+        "savings_and_investments": 0.8333333333333334,
+        "savings_and_investments_notes": 0.0,
+        "health_client_1": 0.8070042413016896,
+        "health_client_2": 1.0,
+        "objectives": 0.9202780160377858
+      }
+    },
+    {
+      "sample_id": "sample_000_gpt-5.4-mini",
+      "input_sample_dir": "data/synthetic_data/v0_50_each_model/sample_000_gpt-5.4-mini",
+      "generator_model": "gpt-5.4-mini",
+      "overall": 0.6734896363509002,
+      "exact_match_avg": 0.684931506849315,
+      "embedding_avg": 0.562122096832996,
+      "section_averages": {
+        "client_1": 0.8666666666666667,
+        "client_2": 1.0,
+        "current_address": 0.9090909090909091,
+        "dependants": 0.0,
+        "employment_client_1": 0.4,
+        "employment_client_2": 1.0,
+        "incomes": 0.0,
+        "incomes_notes": 0.0,
+        "expenses": 0.8333333333333334,
+        "pensions": 1.0,
+        "pensions_notes": 0.642612634661865,
+        "savings_and_investments": 0.4666666666666667,
+        "savings_and_investments_notes": 0.0,
+        "health_client_1": 0.6363636363636364,
+        "health_client_2": 1.0,
+        "objectives": 0.7892188178330748
+      }
+    }
+  ]
+}

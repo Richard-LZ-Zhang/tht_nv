@@ -1,0 +1,252 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Alicia",
+    "middle_names": "Marie",
+    "last_name": "Bennett",
+    "known_as": "Ali",
+    "pronouns": "she/her",
+    "date_of_birth": "1991",
+    "place_of_birth": "Seattle",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "",
+    "marital_status": "Divorced",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned",
+    "postcode": "",
+    "house_name_or_number": "742",
+    "street_name": "E Roy Street",
+    "address_line_3": "Apartment 1204",
+    "address_line_4": "",
+    "town_city": "Seattle",
+    "county": "",
+    "country": "USA",
+    "move_in_date": "2022",
+    "previous_addresses": "Previously lived in Ballard and Capitol Hill."
+  },
+  "dependants": [
+    {
+      "name": "Noah",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "62-63",
+    "occupation": "Chief Development Officer",
+    "employer": "Harbor Futures Foundation",
+    "employment_started": "After the pandemic",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Paid biweekly. Current role focused on fundraising. Contributes to current Fidelity 401(k) through payroll; employer offers a match."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$210,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "$35,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income",
+      "amount": "",
+      "frequency": "monthly",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend / investment income",
+      "amount": "",
+      "frequency": "irregular",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Family trust distribution",
+      "amount": "",
+      "frequency": "annual",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Dividend and investment income comes mainly from client 1's taxable portfolio, with some joint holdings also producing dividends. Family trust distribution is annual and expected to continue. Two rental properties generate income, though one is near break-even and the other performs somewhat better. Exact amounts for non-employment income were not provided.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Primary home mortgage",
+        "amount": "$4,250",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Vacation condo mortgage",
+        "amount": "$1,650",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Primary home property tax (via escrow)",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Primary home insurance",
+        "amount": "",
+        "frequency": "",
+        "priority": "high",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "HOA dues",
+        "amount": "",
+        "frequency": "",
+        "priority": "high",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "403(b)",
+      "provider": "TIAA",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Fidelity 401(k) is the current workplace retirement plan and receives ongoing payroll contributions. TIAA 403(b) is from a former nonprofit employer and is no longer being contributed to. Vanguard traditional IRA consists of rollovers / prior contributions. No values or account numbers were provided.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Schwab",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "Fidelity",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 plans for children",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings / emergency fund",
+      "provider": "",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "Client 1 also has significant equity across five properties: primary home, vacation condo, two rental properties, and an Arizona apartment used mainly by family / for occasional short stays. Brokerage is invested mostly in diversified funds with some individual equities and a small bond allocation. Roth IRA is mostly funds. Emergency cash reserves estimated at around six months. No values were provided.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good overall health; no major issues.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Updated will in place; guardians named for the children; revocable trust established.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Sister Lauren Bennett holds power of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Protect the children first; improve cashflow and tax efficiency; simplify property-related tax/admin burden; keep investments and retirement planning on track for a comfortable retirement in the early sixties; continue supporting college funding through 529 plans; review estate planning over time."
+}

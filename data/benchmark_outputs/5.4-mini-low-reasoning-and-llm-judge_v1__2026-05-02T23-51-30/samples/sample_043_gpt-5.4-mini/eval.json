@@ -1,0 +1,1201 @@
+{
+  "field_scores": [
+    {
+      "path": "client_1.first_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Martin",
+      "gt_value": "Martin"
+    },
+    {
+      "path": "client_1.middle_names",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "James",
+      "gt_value": "James"
+    },
+    {
+      "path": "client_1.last_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Ellis",
+      "gt_value": "Ellis"
+    },
+    {
+      "path": "client_1.known_as",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_1.pronouns",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_1.date_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_1.place_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Liverpool",
+      "gt_value": "Liverpool"
+    },
+    {
+      "path": "client_1.nationality",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "British",
+      "gt_value": "British"
+    },
+    {
+      "path": "client_1.gender",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_1.legal_sex",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_1.marital_status",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Widowed",
+      "gt_value": "Widowed"
+    },
+    {
+      "path": "client_1.home_phone",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_1.mobile_phone",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_1.email_address",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.first_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.middle_names",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.last_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.known_as",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.pronouns",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.date_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.place_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.nationality",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.gender",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.legal_sex",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.marital_status",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.home_phone",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.mobile_phone",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_2.email_address",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.ownership_status",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Owned outright",
+      "gt_value": "Owned outright"
+    },
+    {
+      "path": "current_address.postcode",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.house_name_or_number",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.street_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.address_line_3",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.address_line_4",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.town_city",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "London",
+      "gt_value": "London"
+    },
+    {
+      "path": "current_address.county",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.country",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "United Kingdom",
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.move_in_date",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "2018",
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.previous_addresses",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.country_domiciled",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "United Kingdom",
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.resident_for_tax",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.national_insurance_number",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.employment_status",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Retired",
+      "gt_value": "Retired"
+    },
+    {
+      "path": "employment_client_1.desired_retirement_age",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.occupation",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Former hotel and retail business owner / retired director",
+      "gt_value": "Former hotel and retail business owner"
+    },
+    {
+      "path": "employment_client_1.employer",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Retired director"
+    },
+    {
+      "path": "employment_client_1.employment_started",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.highest_rate_of_tax_paid",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Higher rate",
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.notes",
+      "metric": "embedding",
+      "score": 0.6960772948363183,
+      "output_value": "Retired gradually; now oversees a small family office.",
+      "gt_value": "Sold majority interest in a regional boutique hotel chain in 2021; now oversees a small family office."
+    },
+    {
+      "path": "employment_client_2.country_domiciled",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.resident_for_tax",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.national_insurance_number",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.employment_status",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.desired_retirement_age",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.occupation",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.employer",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.employment_started",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.highest_rate_of_tax_paid",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.notes",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "incomes[0].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "incomes[0].name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "State pension",
+      "gt_value": "State Pension"
+    },
+    {
+      "path": "incomes[0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£250",
+      "gt_value": ""
+    },
+    {
+      "path": "incomes[0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Weekly",
+      "gt_value": ""
+    },
+    {
+      "path": "incomes[0].net_or_gross",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "incomes[0].timeframe",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Current",
+      "gt_value": "current"
+    },
+    {
+      "path": "incomes[missed_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "incomes[missed_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Rental Income"
+    },
+    {
+      "path": "incomes[missed_0].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "current"
+    },
+    {
+      "path": "incomes[missed_1].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "incomes[missed_1].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Dividend Income"
+    },
+    {
+      "path": "incomes[missed_1].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "current"
+    },
+    {
+      "path": "incomes[missed_2].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "incomes[missed_2].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Investment returns"
+    },
+    {
+      "path": "incomes[missed_2].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "current"
+    },
+    {
+      "path": "incomes[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Rental income from Cheshire property",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£1,650",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Monthly",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].net_or_gross",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Net",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Current",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Dividends",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£25,000",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Yearly",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Current",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_2].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_2].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Defined benefit pension",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_2].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£28,000",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_2].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Yearly",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_2].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Current",
+      "gt_value": null
+    },
+    {
+      "path": "incomes_notes",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "Also mentioned investment returns/distributions from the portfolio, but no separate amount provided.",
+      "gt_value": ""
+    },
+    {
+      "path": "expenses.loan_repayments[missed_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "expenses.loan_repayments[missed_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Buy-to-let mortgage"
+    },
+    {
+      "path": "expenses.loan_repayments[missed_0].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "current"
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Buy-to-let mortgage payment",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£850",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Monthly",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Current",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[missed_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "expenses.housing_expenses[missed_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Regular housing costs"
+    },
+    {
+      "path": "expenses.housing_expenses[missed_0].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "current"
+    },
+    {
+      "path": "expenses.housing_expenses[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[extra_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "London home bills / council tax / maintenance",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[extra_0].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Current",
+      "gt_value": null
+    },
+    {
+      "path": "pensions[missed_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "pensions[missed_0].plan_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "SIPP"
+    },
+    {
+      "path": "pensions[missed_1].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "pensions[missed_1].plan_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Defined benefit"
+    },
+    {
+      "path": "pensions[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "pensions[extra_0].plan_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "SIPP",
+      "gt_value": null
+    },
+    {
+      "path": "pensions[extra_0].provider",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "AJ Bell",
+      "gt_value": null
+    },
+    {
+      "path": "pensions[extra_0].value",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£750,000",
+      "gt_value": null
+    },
+    {
+      "path": "pensions[extra_1].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "pensions[extra_1].plan_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Defined benefit pension",
+      "gt_value": null
+    },
+    {
+      "path": "pensions[extra_1].provider",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Former hotel group / employer scheme",
+      "gt_value": null
+    },
+    {
+      "path": "pensions[extra_1].value",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£28,000",
+      "gt_value": null
+    },
+    {
+      "path": "pensions_notes",
+      "metric": "embedding",
+      "score": 0.28780043797502514,
+      "output_value": "Client said some tax-free cash had previously been taken from the SIPP, around £50,000 to £60,000.",
+      "gt_value": "Defined benefit pension in payment."
+    },
+    {
+      "path": "savings_and_investments[0].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "savings_and_investments[0].investment_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Investment portfolio",
+      "gt_value": "Cash ISA"
+    },
+    {
+      "path": "savings_and_investments[0].provider",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "savings_and_investments[0].value",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£1,800,000",
+      "gt_value": ""
+    },
+    {
+      "path": "savings_and_investments[1].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "savings_and_investments[1].investment_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Commercial property holdings",
+      "gt_value": "Premium Bonds"
+    },
+    {
+      "path": "savings_and_investments[1].provider",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "savings_and_investments[1].value",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£800,000",
+      "gt_value": ""
+    },
+    {
+      "path": "savings_and_investments[2].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "savings_and_investments[2].investment_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Residential buy-to-let property in Cheshire",
+      "gt_value": "Investment portfolio"
+    },
+    {
+      "path": "savings_and_investments[2].provider",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "savings_and_investments[2].value",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£400,000",
+      "gt_value": ""
+    },
+    {
+      "path": "savings_and_investments[3].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "savings_and_investments[3].investment_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "London home",
+      "gt_value": "Commercial property holdings"
+    },
+    {
+      "path": "savings_and_investments[3].provider",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "savings_and_investments[3].value",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£1,500,000",
+      "gt_value": ""
+    },
+    {
+      "path": "savings_and_investments[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[extra_0].investment_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Cash ISA",
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[extra_0].provider",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "High street bank / possibly Nationwide",
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[extra_0].value",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£120,000",
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[extra_1].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[extra_1].investment_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Premium Bonds",
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[extra_1].provider",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "NS&I",
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[extra_1].value",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£62,500",
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments_notes",
+      "metric": "embedding",
+      "score": 0.7623426361947203,
+      "output_value": "Commercial holdings were described as smallish but meaningful; ownership structure was uncertain and possibly via a holding vehicle/family office structure. The Cheshire property is separate from commercial property holdings.",
+      "gt_value": "Includes commercial property holdings and a Cheshire rental property."
+    },
+    {
+      "path": "health_client_1.current_state_of_health",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Good",
+      "gt_value": "Good"
+    },
+    {
+      "path": "health_client_1.state_of_health_explanation",
+      "metric": "embedding",
+      "score": 0.6433045808218335,
+      "output_value": "Pretty fit overall; walks daily; minor stiff knees sometimes.",
+      "gt_value": "Walks daily and keeps active."
+    },
+    {
+      "path": "health_client_1.smoker",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "No",
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.cigarettes_per_day",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.smoker_since",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.long_term_care_needed",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "No",
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.long_term_care_explanation",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "No long-term care needs mentioned.",
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.will_exists",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Yes",
+      "gt_value": "Yes"
+    },
+    {
+      "path": "health_client_1.information_about_will",
+      "metric": "embedding",
+      "score": 0.655011942713649,
+      "output_value": "Will updated in 2023 after his wife passed away.",
+      "gt_value": "Will updated in 2023."
+    },
+    {
+      "path": "health_client_1.power_of_attorney",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Yes",
+      "gt_value": "Yes"
+    },
+    {
+      "path": "health_client_1.details_of_individual_with_power_of_attorney",
+      "metric": "embedding",
+      "score": 0.8921589225766346,
+      "output_value": "Property and financial affairs LPA; attorney is niece Sarah Ellis.",
+      "gt_value": "Property and financial affairs LPA in place for his niece, Sarah Ellis."
+    },
+    {
+      "path": "health_client_2.current_state_of_health",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.state_of_health_explanation",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.smoker",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.cigarettes_per_day",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.smoker_since",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.long_term_care_needed",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.long_term_care_explanation",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.will_exists",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.information_about_will",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.power_of_attorney",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_2.details_of_individual_with_power_of_attorney",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "objectives",
+      "metric": "embedding",
+      "score": 0.8290196697504784,
+      "output_value": "Review cashflow; preserve capital; maintain steady income; improve tax efficiency; keep things tidy for the estate; travel; make philanthropic gifts; organise inheritance tax planning sensibly; annual review preferred.",
+      "gt_value": "Review retirement cashflow and tax efficiency across pensions, investments and property assets. Preserve capital, maintain income for travel and philanthropic giving, and keep estate planning neatly organised."
+    }
+  ],
+  "overall": 0.5106368402702932,
+  "exact_match_avg": 0.4900662251655629,
+  "embedding_avg": 0.7177143656579106,
+  "section_averages": {
+    "client_1": 1.0,
+    "client_2": 1.0,
+    "current_address": 0.8181818181818182,
+    "employment_client_1": 0.5696077294836318,
+    "employment_client_2": 1.0,
+    "incomes": 0.12903225806451613,
+    "incomes_notes": 0.0,
+    "expenses": 0.0,
+    "pensions": 0.0,
+    "pensions_notes": 0.28780043797502514,
+    "savings_and_investments": 0.3333333333333333,
+    "savings_and_investments_notes": 0.7623426361947203,
+    "health_client_1": 0.6536795860101925,
+    "health_client_2": 1.0,
+    "objectives": 0.8290196697504784
+  },
+  "llm_judge_issues": [
+    {
+      "section": "employment_client_1",
+      "explanation": "The notes field omits a grounded fact from the transcript/GT: Martin said the main chunk of the hotel business was sold in 2021 (“the main chunk went in 2021”), and the GT records this as “Sold majority interest in a regional boutique hotel chain in 2021.” The parser only says he retired gradually and now oversees a small family office, so it misses that specific sale detail."
+    },
+    {
+      "section": "incomes",
+      "explanation": "The transcript says the fourth income source is \"investment returns\" / \"whatever the portfolio throws off,\" but the output replaces this with a \"Defined benefit pension\" entry. The DB pension is mentioned elsewhere in the transcript, but it does not match the GT income item for this section."
+    },
+    {
+      "section": "pensions_notes",
+      "explanation": "The transcript explicitly notes that the client's defined benefit pension is in payment (“Yes, that one’s in payment” / “the DB pension, yes, in payment”), but the output only mentions previous tax-free cash taken from the SIPP and omits this ground-truth pension note."
+    }
+  ],
+  "llm_judge_reported_mistakes": 3
+}

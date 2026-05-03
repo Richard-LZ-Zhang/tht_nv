@@ -1,0 +1,194 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Laura",
+    "middle_names": "",
+    "last_name": "Hendrix",
+    "known_as": "Laura",
+    "pronouns": "she/her",
+    "date_of_birth": "1976-03-12",
+    "place_of_birth": "Akron, OH",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "F",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "+1-330-555-0184",
+    "email_address": "laura.hendrix@email.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "44321",
+    "house_name_or_number": "214",
+    "street_name": "Maplewood Drive",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Akron",
+    "county": "Summit County",
+    "country": "US",
+    "move_in_date": "2016-07-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Ethan Hendrix",
+      "date_of_birth": "2012-09-04",
+      "dependent_until": "2030-06-01"
+    },
+    {
+      "name": "Maya Hendrix",
+      "date_of_birth": "2015-05-19",
+      "dependent_until": "2033-06-01"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Manufacturing Engineer",
+    "employer": "Midwest Components Inc.",
+    "employment_started": "2008-04-15",
+    "highest_rate_of_tax_paid": "22%",
+    "notes": "Works in production engineering overseeing assembly line improvements."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary - Midwest Components Inc.",
+      "amount": "$82,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Overtime / bonuses (estimate)",
+      "amount": "$4,200",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Primary income from engineering role. Occasional year-end bonus.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car loan",
+        "amount": "$350",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": "2 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage repayment",
+        "amount": "$1,600",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Property taxes and insurance (estimated)",
+        "amount": "$320",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Childcare / after-school care",
+        "amount": "$400",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Midwest Components 401(k) Plan",
+      "value": "$45,000",
+      "policy_number": "MC-401-0918"
+    }
+  ],
+  "pensions_notes": "Contributes 6% with employer match. Expect continued participation until retirement.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": "Akron Community Bank",
+      "value": "$8,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Individual brokerage",
+      "provider": "Online Broker",
+      "value": "$6,200"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency fund roughly 1.5 months' expenses; some small investments in index funds.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions; regular check-ups.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build emergency savings to cover 6 months' essential expenses, increase 401(k) contributions gradually, and save for children's college education through a 529 plan."
+}

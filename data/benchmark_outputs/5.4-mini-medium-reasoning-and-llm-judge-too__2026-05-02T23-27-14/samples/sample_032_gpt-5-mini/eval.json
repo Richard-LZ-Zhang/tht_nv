@@ -1,0 +1,1249 @@
+{
+  "field_scores": [
+    {
+      "path": "client_1.first_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Ethan",
+      "gt_value": "Ethan"
+    },
+    {
+      "path": "client_1.middle_names",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Michael",
+      "gt_value": "Michael"
+    },
+    {
+      "path": "client_1.last_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Garcia",
+      "gt_value": "Garcia"
+    },
+    {
+      "path": "client_1.known_as",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Ethan",
+      "gt_value": "Ethan"
+    },
+    {
+      "path": "client_1.pronouns",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "he/him",
+      "gt_value": "he/him"
+    },
+    {
+      "path": "client_1.date_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "1994-07-15",
+      "gt_value": "1994-07-15"
+    },
+    {
+      "path": "client_1.place_of_birth",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "San Francisco, California",
+      "gt_value": "San Francisco, CA"
+    },
+    {
+      "path": "client_1.nationality",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "United States"
+    },
+    {
+      "path": "client_1.gender",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Male",
+      "gt_value": "Male"
+    },
+    {
+      "path": "client_1.legal_sex",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Male",
+      "gt_value": "Male"
+    },
+    {
+      "path": "client_1.marital_status",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Single",
+      "gt_value": "Single"
+    },
+    {
+      "path": "client_1.home_phone",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "client_1.mobile_phone",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "+1 415 555 0184",
+      "gt_value": "+1 415-555-0184"
+    },
+    {
+      "path": "client_1.email_address",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "ethan.garcia@example.com",
+      "gt_value": "ethan.garcia@example.com"
+    },
+    {
+      "path": "client_2.first_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.middle_names",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.last_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.known_as",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.pronouns",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.date_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.place_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.nationality",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.gender",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.legal_sex",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.marital_status",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.home_phone",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.mobile_phone",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.email_address",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "current_address.ownership_status",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Owned, primary residence",
+      "gt_value": "Owned (primary residence)"
+    },
+    {
+      "path": "current_address.postcode",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.house_name_or_number",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "7th Street",
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.street_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "7th Street",
+      "gt_value": "7th Street"
+    },
+    {
+      "path": "current_address.address_line_3",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.address_line_4",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.town_city",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "San Francisco",
+      "gt_value": "San Francisco"
+    },
+    {
+      "path": "current_address.county",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "California",
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.country",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "USA",
+      "gt_value": "United States"
+    },
+    {
+      "path": "current_address.move_in_date",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "current_address.previous_addresses",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.country_domiciled",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "US",
+      "gt_value": "United States"
+    },
+    {
+      "path": "employment_client_1.resident_for_tax",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "US",
+      "gt_value": "Yes"
+    },
+    {
+      "path": "employment_client_1.national_insurance_number",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.employment_status",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Employed",
+      "gt_value": "Employed full-time"
+    },
+    {
+      "path": "employment_client_1.desired_retirement_age",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Around 65",
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.occupation",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Senior manufacturing engineer",
+      "gt_value": "Senior Manufacturing Engineer"
+    },
+    {
+      "path": "employment_client_1.employer",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "AeroTech Manufacturing",
+      "gt_value": "AeroTech Manufacturing"
+    },
+    {
+      "path": "employment_client_1.employment_started",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.highest_rate_of_tax_paid",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_1.notes",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "Salary stable; occasional RSUs; bonus not guaranteed.",
+      "gt_value": ""
+    },
+    {
+      "path": "employment_client_2.country_domiciled",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.resident_for_tax",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.national_insurance_number",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.employment_status",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.desired_retirement_age",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.occupation",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.employer",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.employment_started",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.highest_rate_of_tax_paid",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.notes",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "incomes[missed_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "incomes[missed_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Base salary"
+    },
+    {
+      "path": "incomes[missed_0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "$220,000"
+    },
+    {
+      "path": "incomes[missed_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "annually"
+    },
+    {
+      "path": "incomes[missed_0].net_or_gross",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "gross"
+    },
+    {
+      "path": "incomes[missed_1].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "incomes[missed_1].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Rental income (2 investment properties)"
+    },
+    {
+      "path": "incomes[missed_1].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "$4,500"
+    },
+    {
+      "path": "incomes[missed_1].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "monthly"
+    },
+    {
+      "path": "incomes[missed_1].net_or_gross",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "net"
+    },
+    {
+      "path": "incomes[missed_2].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "incomes[missed_2].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Dividend & investment income"
+    },
+    {
+      "path": "incomes[missed_2].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "$28,000"
+    },
+    {
+      "path": "incomes[missed_2].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "annually"
+    },
+    {
+      "path": "incomes[missed_2].net_or_gross",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "net"
+    },
+    {
+      "path": "incomes[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Salary",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "$220,000",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Annually",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].net_or_gross",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Gross",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Dividends and investments",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "$28,000",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Annually",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].net_or_gross",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Net",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_2].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_2].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Rental income",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_2].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "$4,500",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_2].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Monthly",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_2].net_or_gross",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Net",
+      "gt_value": null
+    },
+    {
+      "path": "incomes_notes",
+      "metric": "embedding",
+      "score": 0.47595320520789985,
+      "output_value": "Rental income is net after mortgage payments and typical upkeep. 1099s received personally; no LLC currently.",
+      "gt_value": "Primary income from engineering salary; additional rental and investment income forming significant portion of cashflow."
+    },
+    {
+      "path": "expenses.loan_repayments[missed_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "expenses.loan_repayments[missed_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Mortgage - Investment Property 1"
+    },
+    {
+      "path": "expenses.loan_repayments[missed_0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "$2,100"
+    },
+    {
+      "path": "expenses.loan_repayments[missed_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "monthly"
+    },
+    {
+      "path": "expenses.loan_repayments[missed_1].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "expenses.loan_repayments[missed_1].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Mortgage - Investment Property 2"
+    },
+    {
+      "path": "expenses.loan_repayments[missed_1].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "$1,850"
+    },
+    {
+      "path": "expenses.loan_repayments[missed_1].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "monthly"
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Investment property mortgage 1",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "$2,100",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Monthly",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_1].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_1].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Investment property mortgage 2",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_1].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "$1,850",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_1].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Monthly",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[missed_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "expenses.housing_expenses[missed_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Primary residence property tax & utilities"
+    },
+    {
+      "path": "expenses.housing_expenses[missed_0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "$1,150"
+    },
+    {
+      "path": "expenses.housing_expenses[missed_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "monthly"
+    },
+    {
+      "path": "expenses.housing_expenses[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[extra_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Property tax and utilities",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[extra_0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "$1,150",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.housing_expenses[extra_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Monthly",
+      "gt_value": null
+    },
+    {
+      "path": "pensions[0].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "pensions[0].plan_type",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "401(k)",
+      "gt_value": "401(k)"
+    },
+    {
+      "path": "pensions[0].provider",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Fidelity",
+      "gt_value": "Fidelity"
+    },
+    {
+      "path": "pensions[0].value",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "$250,000",
+      "gt_value": "$250,000"
+    },
+    {
+      "path": "pensions[0].policy_number",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "F-401-98765",
+      "gt_value": "F-401-98765"
+    },
+    {
+      "path": "pensions[1].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "pensions[1].plan_type",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Roth IRA",
+      "gt_value": "Roth IRA"
+    },
+    {
+      "path": "pensions[1].provider",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Vanguard",
+      "gt_value": "Vanguard"
+    },
+    {
+      "path": "pensions[1].value",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "$85,000",
+      "gt_value": "$85,000"
+    },
+    {
+      "path": "pensions[1].policy_number",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "V-RIRA-3321",
+      "gt_value": "V-RIRA-3321"
+    },
+    {
+      "path": "pensions[2].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "pensions[2].plan_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "401(k)",
+      "gt_value": "Previous employer 401(k)"
+    },
+    {
+      "path": "pensions[2].provider",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Charles Schwab",
+      "gt_value": "Charles Schwab"
+    },
+    {
+      "path": "pensions[2].value",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "$120,000",
+      "gt_value": "$120,000"
+    },
+    {
+      "path": "pensions[2].policy_number",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "CS-401-2233",
+      "gt_value": "CS-401-2233"
+    },
+    {
+      "path": "pensions_notes",
+      "metric": "embedding",
+      "score": 0.6679354043499955,
+      "output_value": "Client is still contributing to the Fidelity 401(k). Open to rollovers to simplify and reduce fees.",
+      "gt_value": "Aggressively invested; client intends to continue contributions and rollover where advantageous."
+    },
+    {
+      "path": "savings_and_investments[0].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "savings_and_investments[0].investment_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Taxable brokerage",
+      "gt_value": "Brokerage - equities & ETFs"
+    },
+    {
+      "path": "savings_and_investments[0].provider",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Morgan Stanley",
+      "gt_value": "Morgan Stanley"
+    },
+    {
+      "path": "savings_and_investments[0].value",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "$1,200,000",
+      "gt_value": "$1,200,000"
+    },
+    {
+      "path": "savings_and_investments[1].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "savings_and_investments[1].investment_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Family trust",
+      "gt_value": "Trust - family"
+    },
+    {
+      "path": "savings_and_investments[1].provider",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Private Trustee Services",
+      "gt_value": "Private Trustee Services"
+    },
+    {
+      "path": "savings_and_investments[1].value",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "$900,000",
+      "gt_value": "$900,000"
+    },
+    {
+      "path": "savings_and_investments[missed_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client1"
+    },
+    {
+      "path": "savings_and_investments[missed_0].investment_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "High-yield savings"
+    },
+    {
+      "path": "savings_and_investments[missed_0].provider",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Ally Bank"
+    },
+    {
+      "path": "savings_and_investments[missed_0].value",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "$150,000"
+    },
+    {
+      "path": "savings_and_investments[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client1",
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[extra_0].investment_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "High-yield savings",
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[extra_0].provider",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Ally",
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[extra_0].value",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "$150,000",
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments_notes",
+      "metric": "embedding",
+      "score": 0.3547409984301997,
+      "output_value": "Client said the Ally account is personal, not in the trust. A small amount of cash may also sit in the brokerage, but no exact figure was confirmed.",
+      "gt_value": "Diversified portfolio including US equities, international ETFs and alternative allocations."
+    },
+    {
+      "path": "health_client_1.current_state_of_health",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Good",
+      "gt_value": "Good"
+    },
+    {
+      "path": "health_client_1.state_of_health_explanation",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.smoker",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "No",
+      "gt_value": "No"
+    },
+    {
+      "path": "health_client_1.cigarettes_per_day",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.smoker_since",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.long_term_care_needed",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "No",
+      "gt_value": "No"
+    },
+    {
+      "path": "health_client_1.long_term_care_explanation",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "No long-term care concerns at the moment.",
+      "gt_value": ""
+    },
+    {
+      "path": "health_client_1.will_exists",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Yes",
+      "gt_value": "Yes"
+    },
+    {
+      "path": "health_client_1.information_about_will",
+      "metric": "embedding",
+      "score": 0.8284499423276641,
+      "output_value": "Wills are up to date and coordinated with the trust; attorney is involved.",
+      "gt_value": "Wills up to date; working with attorney for trust documents."
+    },
+    {
+      "path": "health_client_1.power_of_attorney",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Yes",
+      "gt_value": "Yes"
+    },
+    {
+      "path": "health_client_1.details_of_individual_with_power_of_attorney",
+      "metric": "embedding",
+      "score": 0.9508733094818248,
+      "output_value": "Mother, Maria Garcia; phone +1 213 555 0122.",
+      "gt_value": "Mother - Maria Garcia, +1 213-555-0122"
+    },
+    {
+      "path": "health_client_2.current_state_of_health",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.state_of_health_explanation",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.smoker",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.cigarettes_per_day",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.smoker_since",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.long_term_care_needed",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.long_term_care_explanation",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.will_exists",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.information_about_will",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.power_of_attorney",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.details_of_individual_with_power_of_attorney",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "objectives",
+      "metric": "embedding",
+      "score": 0.7875622094268028,
+      "output_value": "Primary: preserve and grow capital. Secondary: improve tax-efficient retirement planning and complete estate planning. Tertiary: buy another rental property within 12-18 months (up to 24 months mentioned earlier), while managing liquidity and avoiding forced sales in a downturn.",
+      "gt_value": "Preserve and grow capital; improve tax-efficient retirement provisions; complete estate planning to pass assets into the family trust; purchase another income-producing property within 24 months. Client is generally healthy, non-smoking, invests aggressively and has short-term unease about market volatility while preparing for the next property purchase."
+    }
+  ],
+  "overall": 0.5297971474660258,
+  "exact_match_avg": 0.5096774193548387,
+  "embedding_avg": 0.7377010046149591,
+  "section_averages": {
+    "client_1": 0.7857142857142857,
+    "client_2": 1.0,
+    "current_address": 0.6363636363636364,
+    "employment_client_1": 0.5,
+    "employment_client_2": 1.0,
+    "incomes": 0.0,
+    "incomes_notes": 0.47595320520789985,
+    "expenses": 0.0,
+    "pensions": 0.9333333333333333,
+    "pensions_notes": 0.6679354043499955,
+    "savings_and_investments": 0.375,
+    "savings_and_investments_notes": 0.3547409984301997,
+    "health_client_1": 0.8890293865281353,
+    "health_client_2": 1.0,
+    "objectives": 0.7875622094268028
+  },
+  "llm_judge_issues": [
+    {
+      "section": "client_1",
+      "explanation": "The parser left `title` as null, but the transcript explicitly identifies him as \"Mr\" when the advisor says, \"you’re Ethan Garcia, Mr — Ethan Michael Garcia?\" and the client confirms. This is a grounded field that is missing from the output."
+    },
+    {
+      "section": "current_address",
+      "explanation": "The parser filled `house_name_or_number` with `7th Street`, but the transcript only gives the street as \"7th Street, San Francisco\" and never mentions a house name or number. That field should be blank rather than duplicating the street name."
+    },
+    {
+      "section": "current_address",
+      "explanation": "The parser set `county` to `California`, but California is a state, not a county, and the transcript never provides a county for this address. This is a wrong hallucinated value."
+    },
+    {
+      "section": "incomes",
+      "explanation": "The rental income item is missing the GT detail that it comes from \"2 investment properties\". The transcript explicitly says, \"rental income from two properties\" and \"$4,500 a month net, between the two units,\" so this descriptive part should be captured."
+    },
+    {
+      "section": "incomes_notes",
+      "explanation": "The output omits the key income summary in the transcript: Ethan says his primary income is his engineering salary ($220k base) and that rental plus investment income make up a significant portion of his cashflow. That information is grounded in the dialogue and is present in the GT but missing from the notes."
+    },
+    {
+      "section": "pensions_notes",
+      "explanation": "The transcript explicitly says the client is \"aggressively invested\" and that the pensions have an \"aggressive tilt,\" but the output note does not capture this material point. This is a grounded GT detail that is missing from the output and not recoverable from the rest of the note."
+    },
+    {
+      "section": "savings_and_investments_notes",
+      "explanation": "The output misses the portfolio/allocation note that is clearly grounded in the transcript: the client says the account is \"mostly equities and some international ETFs, a bit of alternatives\" and later gives an overall allocation of roughly 85% equities, 10% alternatives, and 5% fixed income. That is the substance captured in the GT but not in the output."
+    },
+    {
+      "section": "objectives",
+      "explanation": "The output says only \"complete estate planning,\" but the transcript makes the objective more specific: the client wants assets to move into the family trust without hiccups. That trust-transfer goal is present in the GT and is missing here."
+    }
+  ],
+  "llm_judge_reported_mistakes": 8
+}

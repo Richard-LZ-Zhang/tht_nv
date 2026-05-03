@@ -1,0 +1,209 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Avery",
+    "middle_names": "Jordan",
+    "last_name": "Whitaker",
+    "known_as": "Avery",
+    "pronouns": "she/her",
+    "date_of_birth": "1984-03-18",
+    "place_of_birth": "Seattle, WA",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "(415) 555-0187",
+    "email_address": "avery.whitaker@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owns with mortgage",
+    "postcode": "94110",
+    "house_name_or_number": "2147",
+    "street_name": "Valencia Street",
+    "address_line_3": "Apt 5",
+    "address_line_4": "",
+    "town_city": "San Francisco",
+    "county": "San Francisco County",
+    "country": "United States",
+    "move_in_date": "2020-08-14",
+    "previous_addresses": "Lived in a rented loft in Brooklyn, NY prior to 2020."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "62",
+    "occupation": "Creative Director and Brand Consultant",
+    "employer": "Whitaker Brand Studio LLC",
+    "employment_started": "2017-05-01",
+    "highest_rate_of_tax_paid": "37%",
+    "notes": "Primarily works with tech and luxury lifestyle clients; income fluctuates year to year."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Consulting and retainer fees",
+      "amount": "$18,500",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "$2,400",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    },
+    {
+      "owner": "client1",
+      "name": "Short-term rental income",
+      "amount": "$3,100",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "Income is diversified across consulting, investments, and property holdings.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Investment property mortgage",
+        "amount": "$4,850",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Primary residence mortgage",
+        "amount": "$6,900",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Condo HOA fees",
+        "amount": "$780",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$1,250,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "$420,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SEP IRA",
+      "provider": "Schwab",
+      "value": "$680,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Material retirement savings accumulated through self-employment and prior corporate employment.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Morgan Stanley",
+      "value": "$1,800,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Municipal bond ladder",
+      "provider": "BlackRock",
+      "value": "$950,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash and money market reserves",
+      "provider": "JP Morgan Private Bank",
+      "value": "$310,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Limited partnership interest",
+      "provider": "Private equity fund",
+      "value": "$600,000"
+    }
+  ],
+  "savings_and_investments_notes": "Client holds multiple properties and maintains a diversified investment portfolio with a focus on income and capital preservation.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No known significant medical issues.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place; should be reviewed after property and investment updates.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Brother, Daniel Whitaker, appointed for financial matters."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Review retirement planning, streamline property and investment holdings, and assess tax-efficient strategies for future income and estate planning."
+}

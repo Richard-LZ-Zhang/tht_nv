@@ -1,0 +1,1364 @@
+{
+  "transcript_turns": [
+    {
+      "speaker": "advisor",
+      "text": "Hi both, it’s Mark from the office. Can you hear me okay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, yeah, loud and clear. Hi Mark.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Hello. Sorry, I’m just shutting the kitchen door, it’s a bit noisy.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "No worries at all. So before we get into the numbers, can I just check I’ve got the right people on the call — Daniel Harrington and Sophie Harrington?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, Daniel James Harrington.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And Sophie Louise Harrington, yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Brilliant. And you’re both together today, married couple?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, married. Been married a while now, don’t make me say how long, makes us feel old.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Heh, yes, married.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Noted. And just for my notes, you’re at home today?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We are. At 24 Ellerby Street, London.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, that’s the one. Mortgage-free, thankfully.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Lovely. Mortgage-free, nice. I’m just gonna make sure I’ve heard the address right — twenty four Ellerby Street, London, yes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That’s it. No postcode needed if you’ve got the street, I think.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. And just a tiny bit of admin first, this is mainly a fact-find on retirement planning and tax efficiency, yeah? We’ll keep it nice and informal.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep, that’s what we want.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Exactly. And, um, some cash access for possible property stuff later.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. And before we dive in, how are you both doing? It’s been a bit miserable weather-wise.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Oh god, don’t. It’s been grey for days.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, London in November, classic. Our little dog refuses to go out unless it’s sunny, the diva.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Ha, brilliant. Dog’s got standards then.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Too many standards, honestly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, so let me start with work. Daniel, you’re employed full-time, is that right?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah. Senior Associate Solicitor, Mason and Vale LLP.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Senior Associate Solicitor at Mason and Vale. And you’re thinking retirement at sixty?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That’s the plan. Sixty feels right, if we can make the numbers behave.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Mm-hm. And Sophie, same sort of thing for you, employed full-time?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, Operations Manager at Harbour House Hotels Ltd.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And your target retirement age was fifty eight, I think?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, fifty eight. Maybe fifty seven if I got my way, but, you know, I’m being realistic.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "She’s not realistic about much else, but there you go.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Oh, hush.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Ha. And just to check, Daniel, your salary is about one hundred and forty five thousand gross a year?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep, one four five. Gross.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And Sophie, yours is sixty eight thousand gross?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "That’s right. Sixty eight.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, good. Any bonus or overtime or anything like that, or is that basically the main income?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Main income, yeah. I mean there’s the dividends too, but from work it’s that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And rental. Don’t forget the rental, Daniel, you always forget the rental.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I wasn’t forgetting, I was getting to it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, right, we’ll come to that. Just staying on jobs a sec — no self-employment, no side businesses?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, nothing like that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, just the day jobs and the flat stuff.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And are you both UK tax resident, living here full-time?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Definitely. We’re here all the time.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Daniel, do you want to talk me through the extra income bits, just roughly?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Sure. We get joint dividends, about twelve and a half thousand a year. From, um, a family investment thing. Not loads, but it’s something.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Twelve thousand five hundred annually, got it. Joint dividends.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And there’s the rental. That’s a joint flat in London.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, and that brings in what now?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Two nine five zero a month, gross. Well, around that. Sometimes it lands a bit odd because of timing.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, about two thousand nine fifty each month, before costs.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. And there’s a mortgage on that one as well, yeah?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Buy-to-let mortgage, yes. One thousand four hundred and eighty a month.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And the service charges and little bits, but the mortgage is the main one.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, one four eight zero monthly buy-to-let mortgage. Any other regular costs on that property?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Not huge. Let me think. Insurance, repairs, the odd agent fee. Nothing dramatic.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, modest property running costs, sort of predictable most months.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good, that helps. And the flat, just to be clear, is jointly held too?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes. Jointly held.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Now, you mentioned wanting to keep accessible cash and maybe some future property opportunities. Can you tell me a bit more about that?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Well, we like having options. If something comes up, or if a better property deal appears, we don’t want everything locked away.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, markets feel a bit wobbly at the moment too, so we don’t want to be overexposed, you know, all eggs in one basket.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Mm, sure. So some liquidity, some flexibility, that kind of thing.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Exactly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Let’s do pensions next. Daniel, you said you’ve got a personal or workplace pension around, what, six hundred and eighty five thousand?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah. Six hundred and eighty five thousand. Give or take — last statement was near enough that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, and any idea of provider or is it all through work?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mostly workplace over the years, a few transfers. I can dig out provider names, but off the top of my head, no.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "No problem, we can chase provider details later. Sophie, yours was about two hundred and thirty eight thousand?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, two three eight. I think that’s right. Might be a shade over, but basically that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. And same question, provider details later if needed. And then you also mentioned a joint SIPP?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, joint SIPP. Four hundred and ten thousand.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "That one’s the one we keep meaning to tidy up.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, four one zero in the joint SIPP. Is that an ISA wrapper or separate pension?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Separate pension, SIPP. Sorry, I said it badly. Not ISA.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "No worries, that’s fine. So, just to make sure I’ve got the retirement pots straight, Daniel six eighty five, Sophie two thirty eight, joint SIPP four ten.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That’s it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Brilliant. Any other pensions knocking around, old defined benefits, frozen schemes, anything like that?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "There might be one old one from years ago, but honestly I think it’s tiny. We should find out, though.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, there’s a small old workplace one on Sophie’s side maybe, but it’s not material, I don’t think.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, we can note a possible legacy pot and pick it up later. Let’s move to investments and cash. You mentioned a stocks and shares ISA?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes, joint. Three hundred and twenty five thousand.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Joint stocks and shares ISA at three twenty five. Any idea what it’s invested in?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mostly funds. A bit mixed. Nothing fancy, just a sort of blended portfolio.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And it’s not all equities, before you ask. There’s some bonds in there. He gets twitchy.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I do not get twitchy. I’m measured.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Measured, yes. And then a general investment account as well?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, quite a chunky one. Five hundred and forty thousand.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Five forty in the GIA, got it. Is that also joint?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Joint, yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And cash savings?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "About one hundred and eighty thousand in cash. Between easy access and a couple of deposit accounts.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, one eight zero cash. That’s a decent buffer.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We like sleeping at night.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And you also mentioned a second residential property. What’s that worth roughly?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Ah yes, that one’s around one point one five million. It’s the other property, not the rental flat.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, the second residential property at about one million one hundred and fifty thousand.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah. We don’t live there, obviously.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Of course. And is that owned jointly too?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, jointly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Just to back up a touch, you said mortgage-free at home. That’s the main residence, yes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes, this one. No mortgage on the house we live in.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Paid off years ago, thank goodness.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Lovely. And you’ve lived there since 2019, is that right?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, since twenty nineteen.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Moved in just before everything got a bit chaotic, as it turned out.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Indeed. Okay, can I ask about health as well, just the basic stuff. Are you both in good health overall?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, good. Nothing major.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Good health, yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And neither of you smoke?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Nope. Non-smokers.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Never have, really.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Any long-term care issues or concerns at the moment?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, none.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, thank goodness.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. And wills — do you both have wills in place?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, we do.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, both of us have wills.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And powers of attorney as well?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes. Both. We did that a while back.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, we sorted it out properly, finally.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Any children or dependants I should note?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No dependants, no. The kids are grown up, all independent.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep, no one financially dependent on us now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And are there any big debts other than the buy-to-let mortgage? Credit cards, loans, that sort of thing?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, nothing really. Just normal spending stuff each month.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, nothing material. No car finance, no loans.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. I’m just going to ask again on the rental flat because I missed the first bit — two nine five zero gross monthly income, and one four eight zero mortgage, correct?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep. Two thousand nine hundred and fifty in, fourteen eighty out for the mortgage.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "There’s tax after that, of course, but yeah that’s the rough gross.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. And the dividends, was that exactly twelve and a half thousand or about that?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "About that. Twelve five, maybe a touch over some years. Not massive.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And is that from a company you both own?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes, jointly. It’s a family holding type thing.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. I’m going to ask a slightly boring question now — any expectation that salaries change soon, promotions, reduced hours, anything like that?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Well, mine might creep up a little, law firm nonsense, but nothing certain.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mine’s probably steady. Maybe a bonus if the year goes well, but not something we want to bank on.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, sensible. And Daniel, you’re aiming to stop at sixty, but do you want full retirement then, or more of a phased thing?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Probably stop work-work at sixty. Maybe some consultancy on the side, not sure. But I’d like to be done with the office by then.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Mm-hm. Sophie, you said fifty eight, maybe fifty seven, but you’re not set on a hard date?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I’m pretty set on fifty eight. If I can go earlier, lovely, but I don’t want to push it if it messes everything up.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Fair enough. And once retired, what does the income picture look like in your heads? Have you got a target number?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We’ve been thinking about that, yeah, but it’s a bit messy. Like, if the rental keeps coming in and the investments behave, we should be okay.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And we don’t spend insanely. House is paid off, and we’re not flashy.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Sure. Any idea of the spending level you’d need in retirement, just roughly?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Hmm. Maybe around seventy to eighty a year, gross? Depends on travel and property stuff.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, and some years less, some years more if we do renovations or a holiday.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. I’m noting that as a flexible spending range rather than a fixed number.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That’s fair. It’s not neat.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Nothing ever is. Now, on the accessible cash point, is the one hundred and eighty thousand intended as emergency buffer, or also for opportunities?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Both, really. Some emergency buffer, but also if a property comes up, we’d like to be able to move quickly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, markets are a bit jumpy, so being able to wait is useful too.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. And have you got the cash split between joint accounts?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mostly joint, yes. A bit in individual savings accounts, but effectively joint money.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Let me just check, are the ISA and the GIA both joint, or just the ISA?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Both joint.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Both joint, okay. And the second residential property, is that let out or just held?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "It’s held. Not our main rental flat. Different property.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, we’re not renting that one out currently.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Got you. And do you know if there’s any mortgage or borrowing on that second property?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No mortgage on that one, no. Sorry, I should have said that earlier.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Fine, thanks. Mortgage-free as well. Nice. And do you own any other property, timeshares, bits and pieces?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, just the home, the rental flat, and the other residential property.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. I’m going to bounce around a bit now, apologies. Daniel, do you pay tax at the higher or additional rate?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Higher rate, yes. Maybe edging into additional with all the bits, but mainly higher rate.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And Sophie, you’re higher rate too?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes, higher rate. Easy answer there.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Any salary sacrifice or pension contributions through work?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, a bit. Mine goes into pension via work, standard stuff.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same-ish for me. Not huge extra contributions, but yes, some pension saving through payroll.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. And do you use cash ISAs or anything else besides the stocks and shares ISA?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "There may be some cash ISAs, but the main thing we care about is the big joint pile.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, we can send all the statements. I’ve got a folder somewhere, shockingly organised by me for once.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Excellent. I might ask for those later. Just to clarify the people again — Daniel James Harrington, Sophie Louise Harrington — is that both correct spellings?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, Harrington. H-a-r-r-i-n-g-t-o-n.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And Sophie with a ph, not an f. People get that wrong on calls all the time.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good shout. And Daniel, any middle name you want on file?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "James.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And Sophie Louise, got that. Thanks. I’m just making sure I haven’t missed any immediate goals beyond retirement, tax efficiency and cash flexibility. Anything else you’re worried about?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Inheritance tax, probably. I mean, it’s one of those things, isn’t it, you look at the numbers and think, hmm.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah. And whether we should be drawing things down or keeping them invested. That’s the bit we’re a bit fuzzy on.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, very fair. We can look at tax wrappers, sequencing, that sort of thing. Any intention to gift money to children or family?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Potentially, but nothing fixed.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Maybe later, not right now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Understood. And just quickly on the house you live in, do you own it outright in joint names?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, outright, joint names.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. And no plans to downsize immediately?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Not immediately, no. Maybe eventually, but not now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We like the area. And the dog likes the park nearby.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Nice. I’m going to ask a repeat because I want to get the retirement ages right. Daniel, sixty, and Sophie, fifty eight?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep, sixty for me.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Fifty eight for me. Clean enough.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And just one more check on the pension numbers — Daniel six eight five, Sophie two three eight, joint SIPP four one zero. Right?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. And you both feel comfortable with the current asset mix, or are you leaning toward de-risking a bit?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Probably a bit of both. I don’t want to go all cash, but equally not everything in growth assets if we’re near retirement.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, markets have been making me grumpy, so maybe more balanced. Not panicking, just, you know, cautious.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "That makes sense. Any specific investments you want to keep because of tax sheltering?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "The ISA obviously, and maybe keep some GIA for flexibility. The cash is useful too.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, and the dividend stream. We like that it’s relatively simple.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Any beneficiaries or estate planning notes beyond the wills and LPAs?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Not really. Wills are up to date, and the attorneys are sorted.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, that’s all in place.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. And can I ask, who are the attorneys on the powers of attorney? Husband and wife, family, solicitor, that sort of thing?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mostly each other, and then one of our children as replacement maybe. I’d have to check the wording.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, we should check. I don’t want to say the wrong thing.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "No problem. We can confirm from the documents later. And just to be clear, no current care needs or anything like that?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, nothing. Touch wood.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "All good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. I’m going to go back to the rental because I want the ownership and income set properly. That’s the London flat, jointly owned, gross rent about two thousand nine hundred and fifty a month, buy-to-let mortgage one thousand four eighty. Anything else I’m missing?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, that’s it. Maybe the occasional repair bill. A boiler went last year, joy of joys.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And a letting agent fee. But nothing major.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. And the second residential property, worth around one point one five million, is that in the same area or elsewhere?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Elsewhere. Different area.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "It’s not the one we rent out, just to be clear. We own it and that’s it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And just in case I’ve misunderstood, do you have any mortgages left on your main home?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Nope.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No mortgage, none at all.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. I’m also seeing you wanted tax efficiency. Are you already using your pension allowances and ISA allowances as much as possible?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mostly, but not perfectly. There’s probably room to do better.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, I think we’ve done the obvious stuff, but not the clever stuff.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "That’s often the case. And you’re both okay with risk at a moderate level?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I’d say moderate, maybe slightly above moderate when I’m feeling brave.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I’m more moderate. Daniel likes to pretend he’s adventurous.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I am adventurous. In small doses.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Ha. Okay, good. I think I’ve got the key pieces, but I want to double check the employment bits one more time. Daniel employed full-time at Mason and Vale LLP as Senior Associate Solicitor, and Sophie employed full-time at Harbour House Hotels Ltd as Operations Manager. Correct?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes, that’s right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And the salary numbers, Daniel about one hundred forty five thousand, Sophie about sixty eight thousand, gross annually.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And the joint dividends about twelve thousand five hundred a year, plus the rental income monthly. Okay. Anything else from work I should know — company car, private medical, anything odd?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No company car. Private medical through work maybe, but not something we need to dwell on here.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, standard benefits stuff, nothing material.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. And one last thing on cash — one hundred and eighty thousand, is that all easy access or some fixed term?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Some easy access, some fixed term. I dunno, maybe split fifty-fifty?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Maybe not exactly fifty-fifty, but close enough. We keep changing it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Fine, no worries. Are any of the accounts in one name only, or mostly joint?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mostly joint. Some bits in our own names for tax reasons.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, understood. I’m just going to pause and see if either of you has anything you were hoping I’d ask but haven’t?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Um, maybe just the exit plan. Like when Daniel stops, how much tax we’ll actually pay.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, and whether we should use the joint SIPP before touching the GIA, or the other way around.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yes, that’s exactly the sort of thing we can map out. We don’t need to solve it this second though.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Good, because I’m already tired.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "We’re nearly there. Just confirming no smoking history for either of you?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Correct. Neither of us smokes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, no smoking.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And good health overall, as you said. Any medications or conditions worth noting?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Nothing serious. Just normal age-related stuff if that counts.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, nothing that affects planning.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. I think that’s the bulk of the fact-find. Let me just recap the headline points and you can stop me if I’ve got anything wrong.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Go on.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "You’re Daniel James Harrington and Sophie Louise Harrington, married, living mortgage-free at 24 Ellerby Street, London since 2019. Daniel’s a Senior Associate Solicitor at Mason and Vale LLP earning about one forty five gross, aiming to retire at sixty. Sophie’s Operations Manager at Harbour House Hotels Ltd earning about sixty eight gross, aiming to retire at fifty eight.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "You also have joint dividends of around twelve and a half thousand a year and joint rental income of about two nine five zero a month from the London flat, with a buy-to-let mortgage at one four eight zero monthly and modest running costs.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That sounds right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Pensions: Daniel about six eight five thousand, Sophie about two three eight thousand, and a joint SIPP around four hundred and ten thousand. Investments: joint stocks and shares ISA about three twenty five, joint GIA about five forty, cash about one eighty, and a second residential property at around one point one five million.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep, that’s the picture.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Health is good, no smoking, wills and powers of attorney in place, no dependants, and the main goals are retirement planning, tax efficiency, and keeping enough accessible cash for future property opportunities, especially given the market uncertainty.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Exactly. That’s it in a nutshell.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep, nailed it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. I’ll tidy this up and then next step we’ll look at the retirement cash-flow and tax sequencing. Sound okay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Sounds good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah, thank you.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Brilliant. Thanks both, and enjoy the rest of your day — hopefully the dog goes out without a drama.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No promises.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "He’s looking at me right now, actually.",
+      "timestamp": null
+    }
+  ],
+  "speakers": [
+    "advisor",
+    "client1",
+    "client2"
+  ]
+}

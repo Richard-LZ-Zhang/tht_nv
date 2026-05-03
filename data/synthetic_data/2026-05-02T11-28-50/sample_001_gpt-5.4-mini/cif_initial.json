@@ -1,0 +1,229 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "Alan",
+    "last_name": "Hughes",
+    "known_as": "Dave",
+    "pronouns": "",
+    "date_of_birth": "1965-03-14",
+    "place_of_birth": "Boston, MA",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(617) 555-0148",
+    "email_address": "david.hughes@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Laura",
+    "middle_names": "Anne",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1972-11-02",
+    "place_of_birth": "Hartford, CT",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(617) 555-0196",
+    "email_address": "laura.hughes@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Own outright",
+    "postcode": "02116",
+    "house_name_or_number": "42",
+    "street_name": "Beacon Street",
+    "address_line_3": "Back Bay",
+    "address_line_4": "",
+    "town_city": "Boston",
+    "county": "Suffolk County",
+    "country": "USA",
+    "move_in_date": "2012-08-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Emily Hughes",
+      "date_of_birth": "2010-05-22",
+      "dependent_until": "2028-06-30"
+    },
+    {
+      "name": "Benjamin Hughes",
+      "date_of_birth": "2013-09-17",
+      "dependent_until": "2031-06-30"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Partner, Corporate Law",
+    "employer": "Mason & Reed LLP",
+    "employment_started": "2008-04-01",
+    "highest_rate_of_tax_paid": "Federal 35% bracket",
+    "notes": "Also receives annual profit share and deferred compensation."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Managing Director, Private Wealth",
+    "employer": "North Shore Bank",
+    "employment_started": "2014-09-15",
+    "highest_rate_of_tax_paid": "Federal 32% bracket",
+    "notes": "Variable bonus linked to performance."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$285,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual profit share",
+      "amount": "$95,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "typical"
+    },
+    {
+      "owner": "client2",
+      "name": "Base salary",
+      "amount": "$210,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Annual bonus",
+      "amount": "$60,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "Both salaries are paid through payroll; bonus/profit share varies year to year.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "University tuition loan",
+        "amount": "$650",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "temporary"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes",
+        "amount": "$1,850",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Home maintenance and utilities",
+        "amount": "$1,400",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$1,250,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "$420,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Schwab",
+      "value": "$760,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "$180,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client 1 also has a small deferred compensation plan held with employer; client 2 contributes 12% of salary to retirement savings.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Fidelity",
+      "value": "$540,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "US savings bonds",
+      "provider": "",
+      "value": "$75,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "529 college savings plan",
+      "provider": "Vanguard",
+      "value": "$118,000"
+    }
+  ],
+  "savings_and_investments_notes": "Portfolio is diversified across cash, index funds and municipal bond funds; no significant concentrated stock position.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Mild hypertension, controlled with medication.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Updated will completed in 2021.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse is named as primary attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse is named as primary attorney."
+  },
+  "objectives": "Retire comfortably between age 65 and 67 while maintaining current lifestyle, funding both children through college, and reviewing pension drawdown and tax-efficient investment strategy. The couple would also like to ensure adequate protection for the family and keep cash reserves in place for home and education costs."
+}

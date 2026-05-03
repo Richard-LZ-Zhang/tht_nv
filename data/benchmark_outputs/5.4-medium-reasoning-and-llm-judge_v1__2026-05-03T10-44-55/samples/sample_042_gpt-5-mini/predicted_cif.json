@@ -1,0 +1,197 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "David",
+    "middle_names": "Andrew",
+    "last_name": "Harrison",
+    "known_as": "David",
+    "pronouns": "",
+    "date_of_birth": "12 October 1958",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Widowed",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright (leasehold flat)",
+    "postcode": "SW1V 3QQ",
+    "house_name_or_number": "12",
+    "street_name": "St. James's Gate",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Emma",
+      "date_of_birth": "",
+      "dependent_until": "Adult / independent"
+    },
+    {
+      "name": "Michael",
+      "date_of_birth": "",
+      "dependent_until": "Adult / independent"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Previously worked in civil service/DWP and local government roles. No accountant; tax position described as straightforward."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Defined benefit pensions and State Pension (combined, approximate)",
+      "amount": "£30,000-£35,000",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "SIPP drawdown (AJ Bell)",
+      "amount": "£12,000",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "£4,000",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Civil Service/DWP pension and LGPS pension are paid monthly into client's NatWest current account. Exact DB and State Pension income figures to be confirmed from statements/payslips. SIPP withdrawals are regular monthly payments of about £1,000. Dividend income mainly arises from the Stocks & Shares ISA and GIA and is usually used for spending rather than fully reinvested.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Council tax, service charge and buildings insurance",
+        "amount": "£6,000-£6,500",
+        "frequency": "Annual",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined Benefit - Civil Service pension",
+      "provider": "DWP",
+      "value": "£650,000",
+      "policy_number": "CS-19851234"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined Benefit - Local Government final salary pension",
+      "provider": "LGPS",
+      "value": "£310,000",
+      "policy_number": "LGPS-77219"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SIPP in drawdown",
+      "provider": "AJ Bell",
+      "value": "£220,000",
+      "policy_number": "SIPP-458712"
+    }
+  ],
+  "pensions_notes": "Client receives income from the DWP/Civil Service pension and LGPS monthly. AJ Bell SIPP is already in drawdown. Client previously took the tax-free lump sum from the SIPP, approximately £55,000 (exact figure to be confirmed). Current SIPP drawdown is about £12,000 per year via regular monthly withdrawals. State Pension is also in payment. Client has annual DB benefit statements.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "£185,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "General Investment Account",
+      "provider": "Interactive Investor",
+      "value": "£120,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£45,000"
+    }
+  ],
+  "savings_and_investments_notes": "Holdings are a mix of funds and some individual dividend-paying blue-chip stocks; client believes portfolio is not overly concentrated. Risk preference described as low to medium. Client is open to some equities for income but wants to avoid large swings and is also open to bonds/short-dated gilts. Client has online access to AJ Bell, Hargreaves Lansdown and Interactive Investor accounts.",
+  "health_client_1": {
+    "current_state_of_health": "Good overall",
+    "state_of_health_explanation": "Occasional knee arthritis, especially in cold weather, but otherwise fit with no major illnesses.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current or planned care needs mentioned.",
+    "will_exists": "Yes",
+    "information_about_will": "Will dated 2019; solicitor named as executor.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Client wants to preserve capital, ensure sustainable income, and review SIPP drawdown so he does not run out of money in later life. He wants to maintain current lifestyle and fund travel, with an additional travel budget of roughly £5,000-£8,000 per year. He prefers a conservative/simple approach with low to medium risk, some income-generating equities but not excessive volatility, and is open to bonds to smooth returns. Estate planning is a key objective: he wants remaining assets passed tax-efficiently and equally to his two adult children, Emma and Michael. He is concerned about inflation, inheritance tax, and longevity risk, and wants modelling of keeping SIPP drawdown unchanged, increasing it modestly for travel, or reducing it to preserve capital. He does not plan to move in the near term, though may downsize eventually."
+}

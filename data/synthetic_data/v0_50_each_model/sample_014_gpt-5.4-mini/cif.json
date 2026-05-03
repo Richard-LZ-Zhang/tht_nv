@@ -1,0 +1,190 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1957-04-18",
+    "place_of_birth": "Leeds",
+    "nationality": "",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Susan",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1959-09-02",
+    "place_of_birth": "Bradford",
+    "nationality": "",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owns outright",
+    "postcode": "",
+    "house_name_or_number": "24",
+    "street_name": "Beechwood Crescent",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Local Government Pension",
+      "amount": "£1,450",
+      "frequency": "monthly",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Occupational Pension",
+      "amount": "£980",
+      "frequency": "monthly",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "State Pension",
+      "amount": "£1,550",
+      "frequency": "monthly",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Income covers day-to-day costs with a modest surplus for savings and holidays.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£220",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "until 2027"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": "",
+      "value": "£265,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined contribution",
+      "provider": "Aviva",
+      "value": "£168,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Easy-access savings account",
+      "provider": "Barclays",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "Cash reserves total £42,700 and are held mainly for flexibility.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Managing high blood pressure.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Powers of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Mild arthritis in hands.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Powers of attorney in place."
+  },
+  "objectives": "Keep retirement income secure, preserve flexibility for home repairs and helping their children, and consider whether cash savings could be made to work more efficiently over the short to medium term."
+}

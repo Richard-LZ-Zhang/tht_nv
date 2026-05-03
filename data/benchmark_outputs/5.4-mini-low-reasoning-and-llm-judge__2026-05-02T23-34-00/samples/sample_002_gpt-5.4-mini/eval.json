@@ -1,0 +1,1038 @@
+{
+  "field_scores": [
+    {
+      "path": "client_1.first_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Emily",
+      "gt_value": "Emily"
+    },
+    {
+      "path": "client_1.middle_names",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Rose",
+      "gt_value": "Rose"
+    },
+    {
+      "path": "client_1.last_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Henderson",
+      "gt_value": "Henderson"
+    },
+    {
+      "path": "client_1.known_as",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_1.pronouns",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_1.date_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_1.place_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_1.nationality",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_1.gender",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_1.legal_sex",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_1.marital_status",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Married",
+      "gt_value": "Married"
+    },
+    {
+      "path": "client_1.home_phone",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_1.mobile_phone",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_1.email_address",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.first_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "David",
+      "gt_value": "David"
+    },
+    {
+      "path": "client_2.middle_names",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Alan",
+      "gt_value": "Alan"
+    },
+    {
+      "path": "client_2.last_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Henderson",
+      "gt_value": "Henderson"
+    },
+    {
+      "path": "client_2.known_as",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.pronouns",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.date_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.place_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.nationality",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.gender",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.legal_sex",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.marital_status",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Married",
+      "gt_value": "Married"
+    },
+    {
+      "path": "client_2.home_phone",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.mobile_phone",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "client_2.email_address",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "current_address.ownership_status",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Owned with a mortgage",
+      "gt_value": "Owned with mortgage"
+    },
+    {
+      "path": "current_address.postcode",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "current_address.house_name_or_number",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "18",
+      "gt_value": "18"
+    },
+    {
+      "path": "current_address.street_name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Arborview Road",
+      "gt_value": "Arborview Road"
+    },
+    {
+      "path": "current_address.address_line_3",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "current_address.address_line_4",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "current_address.town_city",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Boston",
+      "gt_value": "Boston"
+    },
+    {
+      "path": "current_address.county",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "current_address.country",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "current_address.move_in_date",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Last year, early last year",
+      "gt_value": null
+    },
+    {
+      "path": "current_address.previous_addresses",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "dependants[0].name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Sofia",
+      "gt_value": "Sofia"
+    },
+    {
+      "path": "dependants[0].date_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "dependants[0].dependent_until",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "dependants[1].name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Noah",
+      "gt_value": "Noah"
+    },
+    {
+      "path": "dependants[1].date_of_birth",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "dependants[1].dependent_until",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_1.country_domiciled",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_1.resident_for_tax",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_1.national_insurance_number",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_1.employment_status",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Full-time employed",
+      "gt_value": "Employed full-time"
+    },
+    {
+      "path": "employment_client_1.desired_retirement_age",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "67",
+      "gt_value": "67"
+    },
+    {
+      "path": "employment_client_1.occupation",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Development Director",
+      "gt_value": "Development Director"
+    },
+    {
+      "path": "employment_client_1.employer",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Nonprofit",
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_1.employment_started",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_1.highest_rate_of_tax_paid",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_1.notes",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "Receives a year-end nonprofit bonus. Contributes enough to get employer pension match.",
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.country_domiciled",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.resident_for_tax",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.national_insurance_number",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.employment_status",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Full-time employed",
+      "gt_value": "Employed full-time"
+    },
+    {
+      "path": "employment_client_2.desired_retirement_age",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "67",
+      "gt_value": "67"
+    },
+    {
+      "path": "employment_client_2.occupation",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Partner in Commercial Litigation",
+      "gt_value": "Partner in Commercial Litigation"
+    },
+    {
+      "path": "employment_client_2.employer",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.employment_started",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.highest_rate_of_tax_paid",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "employment_client_2.notes",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "Base salary £210,000 gross, average bonus about £35,000 gross, plus occasional irregular partner distributions. Contributes enough to get employer pension match.",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[0].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "incomes[0].name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Salary",
+      "gt_value": "Salary"
+    },
+    {
+      "path": "incomes[0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£145,000",
+      "gt_value": "$145,000"
+    },
+    {
+      "path": "incomes[0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Annual",
+      "gt_value": "annually"
+    },
+    {
+      "path": "incomes[0].net_or_gross",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Gross",
+      "gt_value": "gross"
+    },
+    {
+      "path": "incomes[0].timeframe",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Current",
+      "gt_value": "current"
+    },
+    {
+      "path": "incomes[1].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client2",
+      "gt_value": "client2"
+    },
+    {
+      "path": "incomes[1].name",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Salary",
+      "gt_value": "Salary"
+    },
+    {
+      "path": "incomes[1].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£210,000",
+      "gt_value": "$210,000"
+    },
+    {
+      "path": "incomes[1].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Annual",
+      "gt_value": "annually"
+    },
+    {
+      "path": "incomes[1].net_or_gross",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Gross",
+      "gt_value": "gross"
+    },
+    {
+      "path": "incomes[1].timeframe",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Current",
+      "gt_value": "current"
+    },
+    {
+      "path": "incomes[missed_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "client2"
+    },
+    {
+      "path": "incomes[missed_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "Average annual bonus"
+    },
+    {
+      "path": "incomes[missed_0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "$35,000"
+    },
+    {
+      "path": "incomes[missed_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "annually"
+    },
+    {
+      "path": "incomes[missed_0].net_or_gross",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "gross"
+    },
+    {
+      "path": "incomes[missed_0].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": null,
+      "gt_value": "average"
+    },
+    {
+      "path": "incomes[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client2",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Bonus",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].amount",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "£35,000",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Annual",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].net_or_gross",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Gross",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_0].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Average",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "client2",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Partner distributions",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Irregular",
+      "gt_value": null
+    },
+    {
+      "path": "incomes[extra_1].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Occasional",
+      "gt_value": null
+    },
+    {
+      "path": "incomes_notes",
+      "metric": "embedding",
+      "score": 0.589078951911504,
+      "output_value": "Emily also receives a small year-end nonprofit bonus. No rental income.",
+      "gt_value": "Household income also includes occasional partner distributions and a year-end nonprofit bonus."
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "joint",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].name",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Mortgage",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].frequency",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Monthly",
+      "gt_value": null
+    },
+    {
+      "path": "expenses.loan_repayments[extra_0].timeframe",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Current",
+      "gt_value": null
+    },
+    {
+      "path": "pensions_notes",
+      "metric": "embedding",
+      "score": 0.6152124149226286,
+      "output_value": "Both have workplace pension plans and contribute enough to get the employer match. No pensions currently in payment.",
+      "gt_value": "Both clients contribute enough to receive employer matches."
+    },
+    {
+      "path": "savings_and_investments[0].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "joint",
+      "gt_value": "joint"
+    },
+    {
+      "path": "savings_and_investments[0].investment_type",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Joint brokerage account",
+      "gt_value": "Joint brokerage account"
+    },
+    {
+      "path": "savings_and_investments[0].provider",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[0].value",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[1].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "joint",
+      "gt_value": "joint"
+    },
+    {
+      "path": "savings_and_investments[1].investment_type",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Emergency cash reserve",
+      "gt_value": "Emergency cash reserve"
+    },
+    {
+      "path": "savings_and_investments[1].provider",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[1].value",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[2].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "joint",
+      "gt_value": "joint"
+    },
+    {
+      "path": "savings_and_investments[2].investment_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "529 plan for Sofia",
+      "gt_value": "529 college plans"
+    },
+    {
+      "path": "savings_and_investments[2].provider",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[2].value",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[3].owner",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "client1",
+      "gt_value": "client1"
+    },
+    {
+      "path": "savings_and_investments[3].investment_type",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Roth IRA",
+      "gt_value": "Roth IRA"
+    },
+    {
+      "path": "savings_and_investments[3].provider",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[3].value",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[extra_0].owner",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "joint",
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments[extra_0].investment_type",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "529 plan for Noah",
+      "gt_value": null
+    },
+    {
+      "path": "savings_and_investments_notes",
+      "metric": "embedding",
+      "score": 0.48504252802723624,
+      "output_value": "Joint brokerage account is mostly diversified funds with some individual stocks. Emergency reserve is held mainly in savings and some money market. Emily's Roth IRA is mostly in funds. There may also be a few small bank savings accounts.",
+      "gt_value": "College funding is already in place for both children. The couple is mindful of cash flow and market volatility given the scale of their investment assets."
+    },
+    {
+      "path": "health_client_1.current_state_of_health",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Good",
+      "gt_value": "Good"
+    },
+    {
+      "path": "health_client_1.state_of_health_explanation",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "No major health issues reported.",
+      "gt_value": null
+    },
+    {
+      "path": "health_client_1.smoker",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "No",
+      "gt_value": null
+    },
+    {
+      "path": "health_client_1.cigarettes_per_day",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_1.smoker_since",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_1.long_term_care_needed",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "No",
+      "gt_value": null
+    },
+    {
+      "path": "health_client_1.long_term_care_explanation",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_1.will_exists",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Yes",
+      "gt_value": null
+    },
+    {
+      "path": "health_client_1.information_about_will",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "Existing will may be out of date.",
+      "gt_value": null
+    },
+    {
+      "path": "health_client_1.power_of_attorney",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Not sure",
+      "gt_value": null
+    },
+    {
+      "path": "health_client_1.details_of_individual_with_power_of_attorney",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "Unclear whether powers of attorney are in place; needs checking.",
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.current_state_of_health",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": "Good",
+      "gt_value": "Good"
+    },
+    {
+      "path": "health_client_2.state_of_health_explanation",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "No major health issues reported.",
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.smoker",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "No",
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.cigarettes_per_day",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.smoker_since",
+      "metric": "exact_match",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.long_term_care_needed",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "No",
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.long_term_care_explanation",
+      "metric": "embedding",
+      "score": 1.0,
+      "output_value": null,
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.will_exists",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Yes",
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.information_about_will",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "Existing will may be out of date.",
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.power_of_attorney",
+      "metric": "exact_match",
+      "score": 0.0,
+      "output_value": "Not sure",
+      "gt_value": null
+    },
+    {
+      "path": "health_client_2.details_of_individual_with_power_of_attorney",
+      "metric": "embedding",
+      "score": 0.0,
+      "output_value": "Unclear whether powers of attorney are in place; needs checking.",
+      "gt_value": null
+    },
+    {
+      "path": "objectives",
+      "metric": "embedding",
+      "score": 0.7419791114543807,
+      "output_value": "Retirement readiness at age 67, tax efficiency, confirming and funding college plans for Sofia and Noah, and updating protection/estate planning after the home purchase. Also wants clarity on cash flow, mortgage affordability, and investment structure.",
+      "gt_value": "Review retirement readiness, improve tax efficiency, confirm the children’s education funding, and update protection and estate planning after the home purchase."
+    }
+  ],
+  "overall": 0.6484490284135869,
+  "exact_match_avg": 0.6825396825396826,
+  "embedding_avg": 0.3620875337543833,
+  "section_averages": {
+    "client_1": 1.0,
+    "client_2": 1.0,
+    "current_address": 0.8181818181818182,
+    "dependants": 1.0,
+    "employment_client_1": 0.7,
+    "employment_client_2": 0.8,
+    "incomes": 0.2857142857142857,
+    "incomes_notes": 0.589078951911504,
+    "expenses": 0.0,
+    "pensions_notes": 0.6152124149226286,
+    "savings_and_investments": 0.8333333333333334,
+    "savings_and_investments_notes": 0.48504252802723624,
+    "health_client_1": 0.36363636363636365,
+    "health_client_2": 0.36363636363636365,
+    "objectives": 0.7419791114543807
+  },
+  "llm_judge_issues": [
+    {
+      "section": "incomes",
+      "explanation": "Client1’s salary amount is rendered as \"£145,000\" in the output, but the transcript indicates \"one forty-five\" / \"one hundred and forty-five thousand a year\" in a US context (Boston), matching the GT’s \"$145,000\" rather than pounds."
+    },
+    {
+      "section": "incomes",
+      "explanation": "Client2’s salary amount is rendered as \"£210,000\" in the output, but the transcript says \"Two ten base. Two hundred and ten thousand gross\" and the GT records this as \"$210,000\". The pound sign is unsupported and wrong here."
+    },
+    {
+      "section": "incomes",
+      "explanation": "Client2’s average bonus is rendered as \"£35,000\" in the output, but the transcript says \"about thirty-five K average\" / \"average annual bonus\" and the GT records \"$35,000\". The currency symbol should not be pounds."
+    },
+    {
+      "section": "incomes_notes",
+      "explanation": "The output omits the occasional partner distributions, which are explicitly mentioned in the transcript when David says there are \"partner distributions\" and the advisor recaps the household income as including \"occasional partner distributions\" plus Emily’s bonus."
+    },
+    {
+      "section": "savings_and_investments_notes",
+      "explanation": "The output omits that college funding is already in place for both Sofia and Noah, which is clearly stated in the transcript when they discuss the two 529 plans being set up and already funded. This is a material note in the GT and is not captured elsewhere in the output."
+    },
+    {
+      "section": "savings_and_investments_notes",
+      "explanation": "The output also misses the couple’s concern about cash flow and market volatility given the size of their investments. In the transcript, they explicitly say they notice the market swings because of the scale of the brokerage account and that cash flow around the house is a worry."
+    }
+  ],
+  "llm_judge_reported_mistakes": 6
+}

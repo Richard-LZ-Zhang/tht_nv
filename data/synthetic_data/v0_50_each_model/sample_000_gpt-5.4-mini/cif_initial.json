@@ -1,0 +1,196 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Hannah",
+    "middle_names": "",
+    "last_name": "Bennett",
+    "known_as": "Hannah",
+    "pronouns": "she/her",
+    "date_of_birth": "1996-04-18",
+    "place_of_birth": "Bristol",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "07123 456789",
+    "email_address": "hannah.bennett@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "SW18 2AB",
+    "house_name_or_number": "24",
+    "street_name": "Clapham Junction Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "2022-09-01",
+    "previous_addresses": "1 previous address in London within the last 3 years"
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 12 34 56 C",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "62",
+    "occupation": "Senior Marketing Manager",
+    "employer": "Lumen Creative Agency Ltd",
+    "employment_started": "2021-03-15",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Works mostly hybrid, managing brand campaigns and a small client team."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "£68,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "£6,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "Bonus varies by agency performance; no other regular household income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Student loan",
+        "amount": "£220",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£1,650",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£155",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and broadband",
+        "amount": "£180",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Aviva",
+      "value": "£42,000",
+      "policy_number": "AV-4938217"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Previous employer pension",
+      "provider": "Legal & General",
+      "value": "£18,500",
+      "policy_number": "LG-882104"
+    }
+  ],
+  "pensions_notes": "Contributions are via salary sacrifice at 6% employee and 4% employer.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Barclays",
+      "value": "£24,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "£31,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings account",
+      "provider": "Monzo",
+      "value": "£12,000"
+    }
+  ],
+  "savings_and_investments_notes": "Comfortable cash reserves and a long-term ISA portfolio built up over several years.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No significant medical issues disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Wants to make sure investments are working efficiently for long-term goals, including buying a home within the next 3 years and retiring comfortably in her early 60s. Also interested in reviewing pension contributions and building a more diversified ISA portfolio."
+}

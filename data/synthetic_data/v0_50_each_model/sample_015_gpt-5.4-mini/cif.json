@@ -1,0 +1,188 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Janet",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "Liverpool",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Divorced",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "Stanley Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Liverpool",
+    "county": "",
+    "country": "",
+    "move_in_date": "2019-09-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Ella",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Thomas",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": "67",
+    "occupation": "School administrator",
+    "employer": "Liverpool City Council",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Works three days a week and is supporting two dependant children."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Part-time salary",
+      "amount": "£1,420",
+      "frequency": "monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child Benefit",
+      "amount": "£156",
+      "frequency": "monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Budget is tight and most income goes on rent, council tax, utilities, school costs and a monthly catalog/credit card payment.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Catalog/credit card payment",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": "Local Government Pension Scheme",
+      "value": "£38,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Seeking clearer guidance on retirement income options ahead of desired retirement age of 67.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings",
+      "provider": "",
+      "value": "£1,250"
+    }
+  ],
+  "savings_and_investments_notes": "Limited cash savings and wants to gradually build a small emergency fund.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Wants help keeping essential monthly bills affordable, building a small emergency fund, understanding retirement income options, and supporting two dependant children."
+}

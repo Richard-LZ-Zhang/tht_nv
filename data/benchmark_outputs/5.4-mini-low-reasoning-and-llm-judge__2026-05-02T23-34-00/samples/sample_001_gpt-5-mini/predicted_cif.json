@@ -1,0 +1,233 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Clara",
+    "middle_names": "Evelyn",
+    "last_name": "Harrington",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1993-06-14",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": "James",
+    "last_name": "Brooks",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1986-11-02",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Jointly owned",
+    "postcode": "SW3 4BX",
+    "house_name_or_number": "12",
+    "street_name": "Cromwell Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "London",
+    "county": null,
+    "country": "UK",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": null,
+    "occupation": "Senior associate solicitor",
+    "employer": "Langley & Co",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "45%",
+    "notes": "On the partner track. Basic salary £110,000 with estimated discretionary bonus of about £25,000. Has share options/restricted shares vesting over time."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Self-employed",
+    "desired_retirement_age": null,
+    "occupation": "Operations director",
+    "employer": "Coastline Hospitality Ltd",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Drawing about £85,000 a year mostly via director's drawings/profits."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£110,000",
+      "frequency": "Yearly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Discretionary bonus",
+      "amount": "£25,000",
+      "frequency": "Yearly",
+      "net_or_gross": "Gross",
+      "timeframe": "Estimated/current"
+    },
+    {
+      "owner": "client2",
+      "name": "Self-employed drawings / business profits",
+      "amount": "£85,000",
+      "frequency": "Yearly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "£48,000",
+      "frequency": "Yearly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends",
+      "amount": "£12,000",
+      "frequency": "Yearly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Rental income is gross rent before agent fees and mortgage interest. Dividends are gross. Clara also has potential share-based remuneration, but details are unclear.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Main mortgage",
+        "amount": "£2,400",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage 1",
+        "amount": "£1,200",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage 2",
+        "amount": "£950",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax and utilities",
+        "amount": "£620",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace DC pension",
+      "provider": "Langley & Co workplace pension",
+      "value": "£280,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SIPP",
+      "provider": null,
+      "value": "£160,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Deferred pension",
+      "provider": "Aviva",
+      "value": "£120,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client indicated the Aviva deferred scheme may have special/protected features and paperwork should be reviewed. Beneficiaries have been nominated but not reviewed recently.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": null,
+      "value": "£180,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "ISAs and general investment portfolios",
+      "provider": null,
+      "value": "£620,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Private equity / VC stakes",
+      "provider": null,
+      "value": "£95,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Buy-to-let properties (combined value)",
+      "provider": null,
+      "value": "£1,150,000"
+    }
+  ],
+  "savings_and_investments_notes": "Cash savings are partly earmarked; around £80,000 was described as readily available emergency cash. Most ISAs are stocks and shares ISAs with a small cash ISA. Investments are a mix of discretionary-managed and DIY holdings. Private equity is mostly illiquid. Joint property ownership confirmed.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions mentioned; routine screening only.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "Not currently considering long-term care planning.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills updated around three years ago.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No LPAs in place yet; considering appointing each other and possibly a sibling as successor."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No health issues mentioned.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "Not currently considering long-term care planning.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills updated around three years ago.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No LPAs in place yet; considering appointing each other and possibly a sibling as successor."
+  },
+  "objectives": "Preserve and grow wealth for retirement; optimise tax across pensions and property; potentially buy another buy-to-let in 3-5 years; estate planning / IHT planning; review pension contributions and carry forward; consider ESG tilt; review cashflow and stress test for market drawdowns; explore family investment company and LPA options; maintain lifestyle in retirement with similar standard of living."
+}

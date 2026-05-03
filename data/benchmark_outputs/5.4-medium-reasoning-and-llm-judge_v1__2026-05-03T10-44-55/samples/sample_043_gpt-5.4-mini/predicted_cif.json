@@ -1,0 +1,216 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Martin",
+    "middle_names": "James",
+    "last_name": "Ellis",
+    "known_as": "Martin",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "Liverpool",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Widowed",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "",
+    "move_in_date": "2018",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired director; former hotel and retail business owner; now oversees a small family office",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher rate (likely)",
+    "notes": "Gradual retirement. Sold majority interest in boutique hotel chain in 2021. Not operating businesses day to day."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "£250",
+      "frequency": "weekly",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Defined benefit pension",
+      "amount": "£27,000-£28,000",
+      "frequency": "annual",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income (Cheshire property)",
+      "amount": "£1,600-£1,700",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "£20,000-£30,000",
+      "frequency": "annual",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Investment distributions/returns",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Income is a mix of pension, rental, dividends and portfolio distributions. Rental income can fluctuate with repairs/voids. Odd advisory work mentioned but not treated as formal income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Buy-to-let mortgage (Cheshire rental property)",
+        "amount": "£850",
+        "frequency": "monthly",
+        "priority": "Committed",
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Council tax, household bills and maintenance",
+        "amount": "",
+        "frequency": "",
+        "priority": "Essential",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "AJ Bell",
+      "value": "£740,000-£760,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "Former employer hotel group scheme",
+      "value": "£27,000-£28,000 p.a. in payment",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "SIPP invested mostly in funds with some cash; some tax-free cash already taken previously. Defined benefit pension is in payment, indexed, and provider details were not confirmed beyond former employer/hotel group scheme. Client mentioned old smaller pots may have been consolidated years ago.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide or another high street bank (unclear)",
+      "value": "£115,000-£130,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": "NS&I",
+      "value": "£60,000-£65,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Investment portfolio (funds, shares and direct holdings)",
+      "provider": "",
+      "value": "£1,700,000-£2,000,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Commercial property holdings",
+      "provider": "",
+      "value": "£800,000+"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Residential buy-to-let property (Cheshire)",
+      "provider": "",
+      "value": "£400,000"
+    }
+  ],
+  "savings_and_investments_notes": "London main residence owned outright, approximately £1,500,000. Cheshire property is separate from commercial holdings and is held personally as a residential buy-to-let. Commercial property ownership structure may involve a holding vehicle/family office structure and needs later confirmation. Portfolio split across ISA and general account.",
+  "health_client_1": {
+    "current_state_of_health": "Good overall",
+    "state_of_health_explanation": "Pretty fit, walks daily, keeps active, no major health issues, occasional stiff knees.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No care needs.",
+    "will_exists": "Yes",
+    "information_about_will": "Will updated in 2023 after wife passed away.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Property and financial affairs LPA in place. Sarah Ellis (niece) is the main attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Review cashflow properly; maintain steady income without running out of money; preserve capital where possible; improve tax efficiency across income tax, capital gains tax and inheritance tax; keep estate affairs tidy and organised; support travel plans; continue sensible charitable/philanthropic giving; maintain a fairly stable net income of around £6,000-£6,500 per month; avoid being forced to sell growth assets in a market downturn."
+}

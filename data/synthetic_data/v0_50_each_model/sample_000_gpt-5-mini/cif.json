@@ -1,0 +1,188 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Hannah",
+    "middle_names": "E.",
+    "last_name": "Marshall",
+    "known_as": "Hannah",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owner with mortgage",
+    "postcode": "W1T 4TJ",
+    "house_name_or_number": "12",
+    "street_name": "Fitzroy Street",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "London",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Full-time",
+    "desired_retirement_age": null,
+    "occupation": "Senior Marketing Manager (Creative & Content)",
+    "employer": "BrightWave Creative Ltd",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£62,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Freelance project work",
+      "amount": "£6,500",
+      "frequency": "annually",
+      "net_or_gross": null,
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£320",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage repayment",
+        "amount": "£1,250",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": null
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax & utilities",
+        "amount": "£280",
+        "frequency": "monthly (average)",
+        "priority": "high",
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension (defined contribution)",
+      "provider": "Aviva",
+      "value": "£28,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Personal SIPP",
+      "provider": "Hargreaves Lansdown",
+      "value": "£42,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Fidelity",
+      "value": "£38,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "General investment account (equities)",
+      "provider": "AJ Bell",
+      "value": "£24,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Emergency cash savings",
+      "provider": "Nationwide",
+      "value": "£12,000"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No ongoing medical conditions.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": null,
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Grow retirement savings tax-efficiently through SIPP and ISAs, build passive investment income, buy a larger flat within five years, and establish a clear drawdown plan for retirement. Concerned about recent market volatility and considering accelerating pension contributions."
+}

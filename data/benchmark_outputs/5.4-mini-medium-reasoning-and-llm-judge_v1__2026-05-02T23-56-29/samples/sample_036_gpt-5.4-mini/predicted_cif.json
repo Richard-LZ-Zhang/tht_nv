@@ -1,0 +1,186 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Jennifer",
+    "middle_names": "Anne",
+    "last_name": "Harris",
+    "known_as": "Jenny",
+    "pronouns": "",
+    "date_of_birth": "1977-03-10",
+    "place_of_birth": "United States",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "",
+    "marital_status": "Divorced",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Columbus",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "2021-06",
+    "previous_addresses": "Previously lived in another part of Columbus, Ohio."
+  },
+  "dependants": [
+    {
+      "name": "Ethan",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Mia",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "",
+    "occupation": "Quality control engineer",
+    "employer": "MidWest Auto Components, Inc.",
+    "employment_started": "2019",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Day shift. Occasional overtime. Current workplace 401(k) with Fidelity."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$6,250",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Child support",
+      "amount": "$450",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Occasional annual bonus, variable and not guaranteed.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "$385",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "About 2 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,650",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "$300-$350",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$48,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Employee contributes 6% of salary and employer matches 3%. Possible small old workplace pension from a previous warehouse job, provider unknown.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings",
+      "provider": "Savings account",
+      "value": "$12,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "$8,300"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency savings is easy access. No other investments mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Pretty good overall; normal stuff but good.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will put in place after the divorce; names guardians for Ethan and Mia, with sister first and brother as backup.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Protect the kids/family, make sure retirement is on track, and save for a house deposit over the next 3 to 5 years."
+}

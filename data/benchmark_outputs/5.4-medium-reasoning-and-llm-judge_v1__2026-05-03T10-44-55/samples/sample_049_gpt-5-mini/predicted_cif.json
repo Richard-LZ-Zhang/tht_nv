@@ -1,0 +1,202 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Andrew",
+    "middle_names": "J",
+    "last_name": "Harrison",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1959-11-12",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Margaret",
+    "middle_names": "",
+    "last_name": "Harrison",
+    "known_as": "Maggie",
+    "pronouns": "",
+    "date_of_birth": "1958-04-03",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "18",
+    "street_name": "Cheadle Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Didsbury",
+    "county": "",
+    "country": "",
+    "move_in_date": "July 2001",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Retired. Was in final salary scheme for most of working life; started in the 1980s."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Retired."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Final salary pension",
+      "amount": "£28,500",
+      "frequency": "annual",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "DC pension drawdown income",
+      "amount": "£15,000",
+      "frequency": "annual",
+      "net_or_gross": "unclear",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "State pension",
+      "amount": "£18,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends and interest",
+      "amount": "£9,600",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Andrew said combined withdrawals from defined contribution drawdown pots are approximately £18,000-£20,000 p.a. between them, with Margaret's drawdown income making up about £15,000 of this. Exact net/gross position for Margaret's drawdown to be confirmed from statements.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£1,900",
+        "frequency": "annual",
+        "priority": "",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance and maintenance",
+        "amount": "£3,200",
+        "frequency": "annual",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Final salary / defined benefit pension",
+      "provider": "",
+      "value": "£450,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SIPP in drawdown",
+      "provider": "",
+      "value": "£190,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Fidelity SIPP",
+      "provider": "Fidelity",
+      "value": "£120,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Andrew's defined benefit pension is currently paying £28,500 p.a. and may include a spouse's pension; exact survivor benefits to be confirmed from scheme paperwork. Andrew said he did not take a lump sum from the DB scheme. Both clients said they previously took tax-free cash from drawdown arrangements.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and Shares ISA",
+      "provider": "Vanguard",
+      "value": "£230,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Santander",
+      "value": "£45,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage / trading account",
+      "provider": "Hargreaves Lansdown",
+      "value": "£160,000"
+    }
+  ],
+  "savings_and_investments_notes": "Clients described the Vanguard ISA, Santander Cash ISA and Hargreaves Lansdown brokerage account as joint holdings. Santander Cash ISA is used as a cash buffer for liquidity.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Had a knee replacement in 2020 and recovered well; attends GP check-ups.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will dated 2018.",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Hypertension and reduced mobility",
+    "state_of_health_explanation": "Has high blood pressure and reduced mobility; concerned about possible later-life care needs. No current care in place.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "Potential future need",
+    "long_term_care_explanation": "Wants to plan for possible long-term care and avoid expensive care bills; would prefer to stay at home if possible.",
+    "will_exists": "Yes",
+    "information_about_will": "Will dated 2017.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Andrew Harrison holds registered Lasting Power of Attorney for Margaret for health and finance."
+  },
+  "objectives": "Capital preservation; more predictable retirement income and drawdown; minimise tax and use allowances efficiently; manage sequencing risk and market volatility; consider partial annuitisation and/or a cash/lower-risk buffer; preserve flexibility while improving certainty of income; plan for possible long-term care costs, especially for Margaret; consider future lump-sum gifts to adult children; review estate planning, legacy for children, spouse's pension benefits and inheritance tax planning."
+}

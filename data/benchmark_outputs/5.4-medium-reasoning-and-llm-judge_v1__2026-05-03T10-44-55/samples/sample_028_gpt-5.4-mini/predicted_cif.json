@@ -1,0 +1,204 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Tanya",
+    "middle_names": "Renee",
+    "last_name": "Brooks",
+    "known_as": "Tanya",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Divorced",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "W Commerce St",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Antonio",
+    "county": "",
+    "country": "USA",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Maya",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Eli",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "",
+    "occupation": "Police officer",
+    "employer": "City police / City of San Antonio",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Rotating shifts including nights and weekends. Overtime is variable. Has been with the city a few years; thought start date may have been late 2017 or 2018."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$4,250",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Overtime",
+      "amount": "$450",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "variable"
+    },
+    {
+      "owner": "client1",
+      "name": "Child support",
+      "amount": "$300",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Base salary is paid monthly. Overtime is variable, sometimes around $300 to $600 per month. Child support is generally reliable, occasionally a day late.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "$390",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "22 months remaining"
+      },
+      {
+        "owner": "client1",
+        "name": "Credit card minimum payment",
+        "amount": "$85",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,650",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "$240",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries / household supplies",
+        "amount": "$700",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "City of San Antonio Deferred Compensation Plan",
+      "value": "$8,400",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Plan is active and contributions are deducted via payroll, but exact contribution amount was not known. No other retirement accounts. Beneficiary nomination likely needs updating and may still name ex-spouse. Client would like to increase contributions later, potentially once the auto loan ends.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings account",
+      "provider": "",
+      "value": "$1,200"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency savings are held in a regular account with instant access. Client has had to dip into it for emergencies. No investments outside retirement. Target is to build a stronger buffer, starting with around three months' expenses; nearer-term target around $5,000 and longer-term around $10,000.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy; tired due to police work and parenting. No long-term health issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "Wants a basic but solid will covering children, guardianship, and management of money for them. Leaning toward sister, or possibly sister and brother together, as guardians. Cost is a concern.",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Primary objective is to build a stronger emergency cash buffer and improve monthly resilience, with debt reduction second and retirement savings maintained. Client wants to keep the 401(k) active and increase contributions later, ideally after the auto loan ends. Also wants to update retirement beneficiary nominations, which may still name her ex-spouse, and put a will in place to cover guardianship and money management for her children."
+}

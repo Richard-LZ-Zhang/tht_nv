@@ -1,0 +1,196 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Hannah",
+    "middle_names": "",
+    "last_name": "Bennett",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "",
+    "move_in_date": "September 2022",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Mid sixties",
+    "occupation": "Senior Marketing Manager",
+    "employer": "Lumen Creative Agency Ltd",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "At employer for just over four years; exact start date to be confirmed."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£68,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "£6,500",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Bonus is not guaranteed but has been fairly steady; usually paid yearly around March or April. No other income stated.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Student loan",
+        "amount": "£220",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£1,650",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£155",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and broadband",
+        "amount": "£180",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Aviva",
+      "value": "£42,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Previous employer workplace pension",
+      "provider": "Legal and General",
+      "value": "£18,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Current workplace pension uses salary sacrifice. Client contributes 6% and employer contributes 4%. Old Legal and General pension is from a previous employer. Client is considering consolidation and wants review of charges/performance. No known guarantees on Aviva plan.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": "£24,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stocks and Shares ISA",
+      "provider": "",
+      "value": "£31,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Easy access savings / emergency fund",
+      "provider": "",
+      "value": "£12,000"
+    }
+  ],
+  "savings_and_investments_notes": "Stocks and Shares ISA is mostly invested in funds, including global equities/all-world, a bond fund, and some cash; generally mostly passive funds. Cash ISA and emergency savings are partly intended for home deposit / safety buffer. Client wants better efficiency/diversification and is concerned about market volatility ahead of a possible house purchase.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good health; nothing to report.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "No will currently in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Buy a home within the next three years and build a deposit; review pensions including whether to consolidate old pension(s) and assess charges/performance; make cash and ISA holdings work more efficiently; improve diversification while managing volatility given the planned house purchase; understand whether increasing pension contributions is appropriate versus prioritising the home deposit."
+}

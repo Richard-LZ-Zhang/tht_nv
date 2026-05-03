@@ -1,0 +1,181 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Dave",
+    "pronouns": "",
+    "date_of_birth": "1955-04-18",
+    "place_of_birth": "Manchester",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07123 456789",
+    "email_address": "david.hughes@example.co.uk"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Susan",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1957-09-02",
+    "place_of_birth": "Leeds",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07123 456790",
+    "email_address": "susan.hughes@example.co.uk"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "LS7 3AB",
+    "house_name_or_number": "14",
+    "street_name": "Crescent Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "West Yorkshire",
+    "country": "UK",
+    "move_in_date": "1998-06-12",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 12 34 56 C",
+    "employment_status": "Retired",
+    "desired_retirement_age": "65",
+    "occupation": "Marketing Consultant",
+    "employer": "Self-employed / formerly at Northstar Media Ltd",
+    "employment_started": "1987-08-01",
+    "highest_rate_of_tax_paid": "20% basic rate",
+    "notes": "Now does occasional freelance brand work for former clients."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 65 43 21 D",
+    "employment_status": "Retired",
+    "desired_retirement_age": "66",
+    "occupation": "Local Government Administrator",
+    "employer": "Leeds City Council",
+    "employment_started": "1980-09-10",
+    "highest_rate_of_tax_paid": "20% basic rate",
+    "notes": "Retired from public sector administration in 2022."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "£930",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "£780",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Freelance consulting",
+      "amount": "£450",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "occasional"
+    }
+  ],
+  "incomes_notes": "Combined pensions cover day-to-day spending; freelance income varies through the year.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£165",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and broadband",
+        "amount": "£240",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution pension",
+      "provider": "Aviva",
+      "value": "£148,000",
+      "policy_number": "AV-4481921"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": "West Yorkshire Pension Fund",
+      "value": "£1,120",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client 1 also has a small deferred workplace pension from a media employer; details to be confirmed.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£28,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": "Barclays",
+      "value": "£12,000"
+    }
+  ],
+  "savings_and_investments_notes": "Modest liquid savings held for home maintenance and travel.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally well for age; mild osteoarthritis in the knees.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills held with a local solicitor.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good overall health; manages blood pressure with medication.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills held with a local solicitor.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Review retirement income and make sure pension withdrawals remain tax-efficient. Explore a cautious savings plan for home repairs and occasional travel, while keeping enough accessible cash for emergencies."
+}

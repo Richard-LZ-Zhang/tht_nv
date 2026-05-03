@@ -1,0 +1,179 @@
+{
+  "client_1": {
+    "title": "Dr.",
+    "first_name": "Eleanor",
+    "middle_names": "M.",
+    "last_name": "Reed",
+    "known_as": "Ellen",
+    "pronouns": "",
+    "date_of_birth": "1958-09-14",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Mr.",
+    "first_name": "Alan",
+    "middle_names": "T.",
+    "last_name": "Reed",
+    "known_as": "Alan",
+    "pronouns": "",
+    "date_of_birth": "1959-04-03",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned (mortgage-free)",
+    "postcode": "",
+    "house_name_or_number": "42",
+    "street_name": "Willow Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Boston",
+    "county": "",
+    "country": "US",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Professor (retired)",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired (formerly civil engineer)",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "University pension",
+      "amount": "$28,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Social Security",
+      "amount": "$30,600",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "IRA withdrawals",
+      "amount": "$10,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Ellen receives a defined-benefit university pension. Household receives Social Security totaling about $30,600 annually between them. Occasional IRA withdrawals (~$10,000) to supplement income.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Housing costs (property tax, insurance and utilities)",
+        "amount": "$8,300",
+        "frequency": "annually",
+        "priority": "",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit (university pension)",
+      "provider": "",
+      "value": "$28,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Occupational pension",
+      "provider": "",
+      "value": "$9,800",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Traditional IRA",
+      "provider": "",
+      "value": "$78,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage",
+      "provider": "Vanguard",
+      "value": "$24,500"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings (high-yield)",
+      "provider": "",
+      "value": "$12,300"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Managed hypertension; stable on medication.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; spouse beneficiary.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Mutual power of attorney (spouse)"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Type 2 diabetes and some mobility issues; managed with medication.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; solicitor involved.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Mutual power of attorney (spouse)"
+  },
+  "objectives": "Capital preservation to cover living and healthcare costs; generate steady low-risk income with a modest travel budget; ensure estate passes to their adult children. Consider portfolio review to reduce volatility and confirm beneficiary designations."
+}

@@ -1,0 +1,182 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Gareth",
+    "middle_names": "Alan",
+    "last_name": "Hughes",
+    "known_as": "Gaz",
+    "pronouns": null,
+    "date_of_birth": "14 May 1974",
+    "place_of_birth": "Swindon, Wiltshire",
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": "Male",
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": "07731 482915",
+    "email_address": "gareth.hughes@example.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": "Clifton",
+    "address_line_4": null,
+    "town_city": "Bristol",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "2018",
+    "previous_addresses": "Redland; Swindon"
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK resident",
+    "national_insurance_number": null,
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "62",
+    "occupation": "General builder and property renovator",
+    "employer": "Hughes Property Works",
+    "employment_started": "2006",
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Sole trader; also has rental income and dividends. Intends to ease back into semi-retirement rather than fully stop."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Self-employed trading income",
+      "amount": "£9,500",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income from two buy-to-lets",
+      "amount": "£2,750",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividends",
+      "amount": "£8,400",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Self-employed income, rental income and dividends were discussed. Rental income is after mortgages; self-employed income is before tax/turnover-style income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Investment property mortgage",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Car finance (PCP)",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": "About 1.5 years left"
+      }
+    ],
+    "housing_expenses": []
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution pension",
+      "provider": "Legal & General",
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution pension",
+      "provider": "Aviva",
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution pension",
+      "provider": "Royal London / Scottish Widows (uncertain)",
+      "value": null,
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client said he has three pensions with a combined value just over £593,000. Providers mentioned from memory include Legal & General and Aviva; the third provider was uncertain (possibly Royal London or Scottish Widows). He is considering consolidation for simplicity, lower charges and better retirement structure.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Investments and cash",
+      "provider": "Various accounts/platforms",
+      "value": "£495,000"
+    }
+  ],
+  "savings_and_investments_notes": "Investments and cash combined were estimated at about £495,000, spread across an ISA, a general investment account and cash savings. Client also mentioned a small equity portfolio and shares/funds.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No real health issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care needs mentioned.",
+    "will_exists": "Yes",
+    "information_about_will": "Existing solicitor-drafted will in place; may need updating after property changes.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Claire Hughes, sister; property and finance attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Semi-retire around age 62, reduce heavy building work, keep income flowing from rentals/investments, consolidate pensions, improve tax efficiency, reduce charges, simplify estate planning and ensure Claire can manage things without hassle."
+}

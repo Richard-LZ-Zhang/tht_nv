@@ -1,0 +1,192 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Robert",
+    "middle_names": "J",
+    "last_name": "Miller",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Linda",
+    "middle_names": "",
+    "last_name": "Miller",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "June 2012",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Bank branch manager",
+    "employer": "JPMorgan Chase",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Former bank branch manager at JPMorgan Chase; fully retired."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Administrative assistant",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Former administrative assistant; fully retired."
+  },
+  "incomes": [
+    {
+      "owner": "joint",
+      "name": "Social Security",
+      "amount": "$3,450",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Bank pension",
+      "amount": "$650",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Household retirement income is used for day-to-day living costs and medical expenses. Linda has no separate pension income currently; her 401(k) is used only occasionally if needed.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Credit card payment",
+        "amount": "Under $200",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes",
+        "amount": "",
+        "frequency": "",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance",
+        "amount": "",
+        "frequency": "",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Healthcare premiums",
+        "amount": "",
+        "frequency": "",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "JPMorgan Chase",
+      "value": "$145,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Old employer plan",
+      "value": "$38,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Robert's JPMorgan Chase defined benefit pension is in payment and taken monthly. Linda's 401(k) is not currently contributed to and is mainly retained as a reserve, with only occasional withdrawals if needed.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings account",
+      "provider": "",
+      "value": "$9,800"
+    }
+  ],
+  "savings_and_investments_notes": "Joint easy-access emergency savings account; limited savings kept for emergencies and generally not touched unless needed for unexpected costs such as medical expenses.",
+  "health_client_1": {
+    "current_state_of_health": "Mild hypertension, manageable",
+    "state_of_health_explanation": "Managed with blood pressure medication and regular checks; no complications mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Basic power of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Arthritis, manageable",
+    "state_of_health_explanation": "Arthritis is manageable; some days are worse than others.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Basic power of attorney in place."
+  },
+  "objectives": "Maintain a stable retirement budget, cover essential living and medical costs, protect limited emergency savings, and preserve capital with a low-risk approach. Main concerns are inflation, rising household and medical costs, and potential financial pressure if one spouse survives the other."
+}

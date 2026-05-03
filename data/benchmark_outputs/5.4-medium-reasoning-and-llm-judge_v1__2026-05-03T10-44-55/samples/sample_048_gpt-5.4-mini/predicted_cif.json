@@ -1,0 +1,204 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Sarah",
+    "middle_names": "",
+    "last_name": "Miller",
+    "known_as": "Sarah",
+    "pronouns": "",
+    "date_of_birth": "24 November 1975",
+    "place_of_birth": "Leeds",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Separated",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Private rented",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "",
+    "country": "",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Emily",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Jacob",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "Around 60 (not firm)",
+    "occupation": "HGV driver",
+    "employer": "Northern Freight Logistics Ltd",
+    "employment_started": "2018",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Mixed shifts with early starts and some nights. Occasional overtime is available but not guaranteed. Possible employer death-in-service cover, amount unknown."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment income",
+      "amount": "£2,150",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Child maintenance",
+      "amount": "£320",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Occasional overtime paid through salary, typically around £100-£200 when available, but not regular enough to rely on. Child benefit is received for both children but was intentionally left out of the main budgeting picture.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£298",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Store card repayment",
+        "amount": "£45",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£795",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£162",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Gas and electricity",
+        "amount": "£150-£160",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Broadband",
+        "amount": "£35",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Legal and General",
+      "value": "£6,400",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Value is approximate and based on the last statement. Client believes there may have been an older pension from a previous job, but is unsure whether it was merged or remains separate.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings pot",
+      "provider": "",
+      "value": "£850"
+    }
+  ],
+  "savings_and_investments_notes": "Instant-access emergency savings. No ISA, premium bonds, or other investments mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health conditions, medication, or recent hospital stays mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "Client does not have a will and wants to put protection/guardianship arrangements in place for the children. Sister would likely be first choice guardian.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Protect the children financially if anything happens to the client; explore life cover and will/guardianship arrangements; reduce monthly financial pressure and outgoings; target debts such as the store card; and build an accessible emergency buffer/savings pot without adding unaffordable monthly costs."
+}

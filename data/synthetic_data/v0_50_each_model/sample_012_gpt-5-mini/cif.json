@@ -1,0 +1,181 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "James",
+    "middle_names": "R.",
+    "last_name": "Holloway",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1956",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Eleanor",
+    "middle_names": null,
+    "last_name": "Holloway",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1953",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": "24",
+    "street_name": "Maple Street",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Boston",
+    "county": null,
+    "country": null,
+    "move_in_date": "1995",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Professor Emeritus",
+    "employer": "Northeast State University (retired)",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired from full-time academic role in 2021; occasionally gives guest lectures."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Retired school administrator",
+    "employer": "Formerly City School District (retired)",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State University Pension",
+      "amount": "$14,400",
+      "frequency": "annually",
+      "net_or_gross": null,
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Defined Benefit Pension (school district)",
+      "amount": "$10,800",
+      "frequency": "annually",
+      "net_or_gross": null,
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Social Security (combined)",
+      "amount": "$18,000",
+      "frequency": "annually",
+      "net_or_gross": null,
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Household income consists of James’s State University pension of $14,400 p.a., Eleanor’s defined benefit pension of $10,800 p.a., and combined Social Security benefits of $18,000 p.a.; no earned income.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes & insurance",
+        "amount": "$4,200",
+        "frequency": "annually",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities & maintenance",
+        "amount": "$350",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": null,
+      "value": "$14,400",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit",
+      "provider": null,
+      "value": "$10,800",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": null,
+      "value": "$6,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Traditional IRA",
+      "provider": null,
+      "value": "$18,200"
+    }
+  ],
+  "savings_and_investments_notes": "Modest liquid savings; no significant taxable investment portfolio.",
+  "health_client_1": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Managed hypertension; otherwise mobile and independent.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Eleanor Holloway (wife)"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy; occasional arthritis symptoms.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "James R. Holloway (husband)"
+  },
+  "objectives": "Maintain a secure monthly budget from existing pensions and Social Security; avoid taking on new debt; ensure affairs are in order for estate purposes; explore low-risk ways to modestly increase emergency cash reserve. Clients express concern about market volatility and rising healthcare costs."
+}

@@ -1,0 +1,189 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Helen",
+    "middle_names": "A.",
+    "last_name": "Chamberlain",
+    "known_as": "Helen",
+    "pronouns": "",
+    "date_of_birth": "16 April 1959",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": "helen dot chamberlain at gmail (to be confirmed)"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Alan",
+    "middle_names": "J.",
+    "last_name": "Reeves",
+    "known_as": "Alan",
+    "pronouns": "",
+    "date_of_birth": "3 September 1958",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": "alan dot reeves at hotmail (to be confirmed)"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "BN2",
+    "house_name_or_number": "12",
+    "street_name": "Marine Parade",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Brighton",
+    "county": "",
+    "country": "",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed part-time",
+    "desired_retirement_age": "",
+    "occupation": "Marketing and communications consultant",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Receives about £1,800 net per month and completes self-assessment."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Receiving local government/local authority defined benefit pension in payment."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Self-employed consulting income",
+      "amount": "£1,800",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Local government pension",
+      "amount": "£1,900",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "State Pension",
+      "amount": "£560",
+      "frequency": "weekly",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "They said pensions and State Pension cover day-to-day living costs; they are not currently drawing income from ISAs or Helen's SIPP.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£150",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities (gas and electric)",
+        "amount": "£120",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Building and contents insurance",
+        "amount": "£35",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "Aviva",
+      "value": "£48,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit",
+      "provider": "Local authority pension scheme",
+      "value": "£220,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Helen's Aviva SIPP has not been accessed for income. Alan's defined benefit pension is already in payment and they believe it includes spouse/survivor benefits; their preference is to keep this pension intact rather than transfer unless there is a compelling reason.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Halifax",
+      "value": "£25,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and Shares ISAs",
+      "provider": "",
+      "value": "£8,200"
+    }
+  ],
+  "savings_and_investments_notes": "Halifax Cash ISA acts as their emergency fund and is flexible with no withdrawal penalty. Stocks and shares ISA holdings are described as a mix of funds and some individual holdings; platform/provider not confirmed. They are open to consolidation or switching if fees/rates are better.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No serious ongoing conditions; attends annual check-ups.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No immediate need",
+    "long_term_care_explanation": "No current concern about long-term care.",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; assets pass to each other first and then to some charities. They have a solicitor for wills.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Generally fine",
+    "state_of_health_explanation": "High blood pressure managed with medication; otherwise mobile and active.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No immediate need",
+    "long_term_care_explanation": "No current concern about long-term care.",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; assets pass to each other first and then to some charities. They have a solicitor for wills.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Maintain steady retirement income; protect Alan's defined benefit/local authority pension and spouse benefits; keep estate planning simple; seek modest tax-efficient growth with low volatility/capital protection; consider consolidation/simplification of ISAs and Helen's SIPP if fees are lower and paperwork is easier; keep or review Halifax Cash ISA depending on rates; put LPAs in place; coordinate with their solicitor; arrange annual reviews and likely a home meeting in April/May next year to review options."
+}

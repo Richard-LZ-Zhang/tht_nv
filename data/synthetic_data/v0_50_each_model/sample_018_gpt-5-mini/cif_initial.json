@@ -1,0 +1,194 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Laura",
+    "middle_names": "E.",
+    "last_name": "Kendrick",
+    "known_as": "Laura",
+    "pronouns": "she/her",
+    "date_of_birth": "1988-07-12",
+    "place_of_birth": "Manchester",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "07712 345678",
+    "email_address": "laura.kendrick@example.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "M21 8TR",
+    "house_name_or_number": "14",
+    "street_name": "Cromwell Avenue",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Manchester",
+    "county": "Greater Manchester",
+    "country": "United Kingdom",
+    "move_in_date": "2019-06-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Oliver Kendrick",
+      "date_of_birth": "2014-03-22",
+      "dependent_until": "2032-07-01"
+    },
+    {
+      "name": "Maya Kendrick",
+      "date_of_birth": "2017-11-05",
+      "dependent_until": "2035-11-05"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "AB123456C",
+    "employment_status": "Employed",
+    "desired_retirement_age": "60",
+    "occupation": "Police Sergeant",
+    "employer": "Greater Manchester Police",
+    "employment_started": "2010-05-15",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Frontline policing role, standard shift pattern."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Gross salary (police pay)",
+      "amount": "£38,400",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Net pay (take-home)",
+      "amount": "£2,450",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Child Benefit",
+      "amount": "£1,920",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Salary includes locality allowance. No second earner in household.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£270",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage repayment",
+        "amount": "£820",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax and utilities",
+        "amount": "£320",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension (defined contribution)",
+      "provider": "Aviva Workplace Pension",
+      "value": "£24,600",
+      "policy_number": "WP-439201"
+    }
+  ],
+  "pensions_notes": "Auto-enrolment contributions via employer; additional voluntary contributions occasional.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings (instant access)",
+      "provider": "Lloyds Bank",
+      "value": "£6,200"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "£4,800"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency fund held in cash; modest ISA investments for medium-term goals.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place, names guardian for children.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Provide stable finances for children, build emergency fund to cover 3–6 months' expenses, and increase pension contributions gradually to improve retirement outlook."
+}

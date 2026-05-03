@@ -1,0 +1,229 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Julian",
+    "middle_names": "Peter",
+    "last_name": "Harrington",
+    "known_as": "Jules",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Helen",
+    "middle_names": "Anne",
+    "last_name": "Harrington",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "Arundel Gardens",
+    "address_line_3": "London",
+    "address_line_4": null,
+    "town_city": "London",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "2018",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former creative director / marketing consultant",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate taxpayer",
+    "notes": "Also had a tiny old pension, not material."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former publishing operations manager",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate taxpayer",
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "£1,020",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "£860",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Defined benefit pension",
+      "amount": "£2,950",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Investment income (dividends and bond interest)",
+      "amount": "£1,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Investment income does not include rental income.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "House and rental property maintenance",
+        "amount": null,
+        "frequency": "As and when",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Travel / holidays",
+        "amount": null,
+        "frequency": "As required",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": null,
+      "value": "£400,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Final salary pension",
+      "provider": "BBC",
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SIPP",
+      "provider": null,
+      "value": "£250,000",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Drawdown arrangement",
+      "provider": null,
+      "value": "£650,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Values are approximate. Joint defined benefit/drawdown arrangement has survivor benefits built in.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General investment account",
+      "provider": null,
+      "value": "£175,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium bonds",
+      "provider": "NS&I",
+      "value": "£25,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Rental property equity / buy-to-lets",
+      "provider": null,
+      "value": "£750,000"
+    }
+  ],
+  "savings_and_investments_notes": "Combined cash ISA and stocks and shares ISA estimated at about £280,000. Property exposure includes one rental property plus two additional jointly held buy-to-lets. Rental properties are mostly paid down, but exact debt balances not known.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills reviewed in 2022.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is attorney for the other; adult children are replacement attorneys."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills reviewed in 2022.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is attorney for the other; adult children are replacement attorneys."
+  },
+  "objectives": "Maintain low-volatility income, keep liquidity for travel and property maintenance, avoid being forced to sell investments in a market downturn, and preserve flexibility."
+}

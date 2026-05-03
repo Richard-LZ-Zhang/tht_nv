@@ -1,0 +1,193 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": "Thomas",
+    "last_name": "Mercer",
+    "known_as": "Dan",
+    "pronouns": null,
+    "date_of_birth": "3 May 1966",
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned mortgage-free",
+    "postcode": null,
+    "house_name_or_number": "14",
+    "street_name": "East 72nd Street",
+    "address_line_3": "Apartment 9B",
+    "address_line_4": null,
+    "town_city": "New York",
+    "county": "New York",
+    "country": "USA",
+    "move_in_date": null,
+    "previous_addresses": "Second condo in Palm Beach; vacation property in Nantucket."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "67",
+    "occupation": "Corporate and M&A attorney",
+    "employer": "Partnership / law firm",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Partnership draw of $42,500 gross per month; board and consulting fees of $48,000 gross per year. Based in New York."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Partnership draw",
+      "amount": "$42,500",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Board and consulting fees",
+      "amount": "$48,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "No rental income. Portfolio distributions mentioned as investment-related rather than employment income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Mortgage on Palm Beach condo",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property carrying costs",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": null,
+      "value": "$1,200,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": null,
+      "value": "$850,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit cash balance plan",
+      "provider": "Firm administrator",
+      "value": "$900,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "No other pension pots mentioned. Not currently drawing benefits.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable portfolio",
+      "provider": null,
+      "value": "$3,500,000-$4,000,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Municipal bond portfolio",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash reserves / near-cash",
+      "provider": null,
+      "value": "$500,000-$600,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Private equity fund interest",
+      "provider": null,
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Taxable account also includes diversified U.S. and international equities and muni funds. No crypto or foreign assets mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues reported; walks a lot. Appendix removed years ago.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care need, but wants to plan for possible future care.",
+    "will_exists": "Yes",
+    "information_about_will": "Will updated in 2022.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Laura Mercer is named as durable power of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve lifestyle, charitable giving, tax efficiency, property structure review, and liquidity for future care. Also wants to maintain structured charitable giving in retirement and potentially use donor-advised funds."
+}

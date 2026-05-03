@@ -1,0 +1,181 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "James",
+    "middle_names": "R.",
+    "last_name": "Holloway",
+    "known_as": "Jim",
+    "pronouns": "he/him",
+    "date_of_birth": "1956-08-14",
+    "place_of_birth": "Boston, MA",
+    "nationality": "US",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "(617) 555-0123",
+    "mobile_phone": "(617) 555-0456",
+    "email_address": "james.holloway@email.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Eleanor",
+    "middle_names": "",
+    "last_name": "Holloway",
+    "known_as": "Ellie",
+    "pronouns": "she/her",
+    "date_of_birth": "1953-05-22",
+    "place_of_birth": "Providence, RI",
+    "nationality": "US",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "(617) 555-0123",
+    "mobile_phone": "(617) 555-0789",
+    "email_address": "eleanor.holloway@email.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "02118",
+    "house_name_or_number": "24",
+    "street_name": "Maple Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Boston",
+    "county": "Suffolk",
+    "country": "United States",
+    "move_in_date": "1995-07-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Retired (formerly Professor of History)",
+    "desired_retirement_age": "65",
+    "occupation": "Professor Emeritus (History)",
+    "employer": "Northeast State University (retired)",
+    "employment_started": "1987-09-01",
+    "highest_rate_of_tax_paid": "22%",
+    "notes": "Retired from full-time academic role in 2021; occasionally gives guest lectures."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "63",
+    "occupation": "Retired (former school administrator)",
+    "employer": "City School District (retired)",
+    "employment_started": "1980-01-15",
+    "highest_rate_of_tax_paid": "22%",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State University Pension",
+      "amount": "$14,400",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Defined Benefit Pension (school district)",
+      "amount": "$10,800",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Social Security (combined)",
+      "amount": "$18,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Household lives on modest combined pensions and Social Security. No earned income.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes & insurance",
+        "amount": "$4,200",
+        "frequency": "annually",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities & maintenance",
+        "amount": "$350",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit (State University)",
+      "provider": "State University Pension Plan",
+      "value": "$14,400",
+      "policy_number": "SU-DB-1987"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit (School District)",
+      "provider": "City School District Retirement",
+      "value": "$10,800",
+      "policy_number": "CSD-DB-1979"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": "Community Bank",
+      "value": "$6,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Traditional IRA",
+      "provider": "National Brokerage",
+      "value": "$18,200"
+    }
+  ],
+  "savings_and_investments_notes": "Limited liquid savings; no taxable investment portfolio of note.",
+  "health_client_1": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Managed hypertension; otherwise mobile and independent.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place, attorney on file.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Eleanor Holloway (wife)"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy; occasional arthritis symptoms.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will created with same attorney as spouse.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "James R. Holloway (husband)"
+  },
+  "objectives": "Maintain a secure monthly budget on existing pension and Social Security income, avoid taking on debt, and ensure affairs are in order for estate. Explore low-risk options to modestly increase emergency cash reserve."
+}

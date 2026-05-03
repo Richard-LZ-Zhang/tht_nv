@@ -1,0 +1,221 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Julian",
+    "middle_names": "Peter",
+    "last_name": "Harrington",
+    "known_as": "Jules",
+    "pronouns": "",
+    "date_of_birth": "1957-04-18",
+    "place_of_birth": "London",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07 9123 4567",
+    "email_address": "julian.harrington@example.co.uk"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Helen",
+    "middle_names": "Anne",
+    "last_name": "Harrington",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1964-09-02",
+    "place_of_birth": "Bristol",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07 9988 2211",
+    "email_address": "helen.harrington@example.co.uk"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "W8 5TT",
+    "house_name_or_number": "14",
+    "street_name": "Arundel Gardens",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "2018-06-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 12 34 56 C",
+    "employment_status": "Retired",
+    "desired_retirement_age": "66",
+    "occupation": "Former Creative Director / Marketing Consultant",
+    "employer": "Retired - previously self-employed and agency-based",
+    "employment_started": "1982-09-01",
+    "highest_rate_of_tax_paid": "45%",
+    "notes": "Retired from media and brand consultancy work; occasional paid advisory projects only."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 65 43 21 D",
+    "employment_status": "Retired",
+    "desired_retirement_age": "60",
+    "occupation": "Former Publishing Operations Manager",
+    "employer": "Retired",
+    "employment_started": "1986-01-06",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "No longer working."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£1,020",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "State Pension",
+      "amount": "£860",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Defined benefit pension income",
+      "amount": "£2,950",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Investment income",
+      "amount": "£1,200",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Investment income includes dividends and bond interest paid into a joint account.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£420",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Property maintenance and servicing",
+        "amount": "£900",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "Schroders Personal Wealth",
+      "value": "£420,000",
+      "policy_number": "SIP-448192"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Final salary pension",
+      "provider": "BBC Pension Scheme",
+      "value": "£610,000",
+      "policy_number": "DB-771204"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SIPP",
+      "provider": "Hargreaves Lansdown",
+      "value": "£285,000",
+      "policy_number": "HL-559120"
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Self-invested drawdown",
+      "provider": "AJ Bell",
+      "value": "£340,000",
+      "policy_number": "DRW-881044"
+    }
+  ],
+  "pensions_notes": "Both clients are drawing income from pensions; some benefits remain uncrystallised.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Virgin Money",
+      "value": "£160,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks & shares ISA",
+      "provider": "Interactive Investor",
+      "value": "£485,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General investment account",
+      "provider": "Rathbones",
+      "value": "£820,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Rental property equity",
+      "provider": "",
+      "value": "£1,350,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": "NS&I",
+      "value": "£50,000"
+    }
+  ],
+  "savings_and_investments_notes": "The couple hold two additional buy-to-let properties via joint ownership; values reflected in equity figure above. Portfolio is diversified across funds, blue-chip equities and cash.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally fit and active; mild osteoarthritis in the knees.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place, reviewed in 2022.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Both clients have appointed each other as attorneys, with adult daughter as replacement attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good overall health; manages cholesterol with lifestyle and medication.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place, reviewed in 2022.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Both clients have appointed each other as attorneys, with adult son as replacement attorney."
+  },
+  "objectives": "Maintain retirement income with low volatility, keep enough liquid assets for travel and home upkeep, and plan efficiently for passing wealth to their adult children and grandchildren while reviewing property and pension arrangements."
+}

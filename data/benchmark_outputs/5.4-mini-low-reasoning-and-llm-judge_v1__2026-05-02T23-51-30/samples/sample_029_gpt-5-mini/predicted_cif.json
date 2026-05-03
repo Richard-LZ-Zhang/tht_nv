@@ -1,0 +1,195 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Ethan",
+    "middle_names": null,
+    "last_name": "Marsh",
+    "known_as": "Ethan",
+    "pronouns": null,
+    "date_of_birth": "1988-05-14",
+    "place_of_birth": "Chicago",
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": "312-555-0147",
+    "email_address": "ethan.marsh@gmail.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned with mortgage",
+    "postcode": "60611",
+    "house_name_or_number": "Unit 14B, 1200 N Dearborn St",
+    "street_name": "N Dearborn St",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Chicago",
+    "county": null,
+    "country": "USA",
+    "move_in_date": "2019-07",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "65",
+    "occupation": "Senior associate, corporate law / corporate transactions and compliance",
+    "employer": "Barton & Reed LLP",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "24%",
+    "notes": "Planning to work toward partnership; employer 401(k) through Fidelity with pre-tax contributions and match."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$180,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "$25,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Expected"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "$3,200",
+      "frequency": "Annual",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "No other regular income mentioned.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Mortgage payment",
+        "amount": "$2,150",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "HOA and property tax",
+        "amount": "$475",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$145,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "$48,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Schwab",
+      "value": "$22,300",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client is open to consolidating the Schwab traditional IRA to Fidelity; wants more international exposure and lower-cost funds.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage",
+      "provider": null,
+      "value": "$65,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings account",
+      "provider": null,
+      "value": "$18,400"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "HSA",
+      "provider": null,
+      "value": "$6,200"
+    }
+  ],
+  "savings_and_investments_notes": "Taxable brokerage is mostly ETFs with a few individual names; client is considering gradual additional contributions and tax-loss harvesting. Wants emergency fund increased, mainly held in HYSA.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Annual physical normal; no chronic conditions reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Maintain current lifestyle in retirement, target about $80,000 to $100,000 per year in today's dollars, increase taxable investments, improve international diversification, build emergency fund to three to six months, save for a second home/rental property in five to seven years with about 20% down, and explore potential IRA consolidation and future tax-efficient strategies."
+}

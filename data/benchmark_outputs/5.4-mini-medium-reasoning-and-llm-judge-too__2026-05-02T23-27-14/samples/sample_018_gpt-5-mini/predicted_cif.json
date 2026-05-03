@@ -1,0 +1,194 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Laura",
+    "middle_names": null,
+    "last_name": "Kendrick",
+    "known_as": "Laura",
+    "pronouns": null,
+    "date_of_birth": "12 July 1988",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "M20",
+    "house_name_or_number": "14",
+    "street_name": "Cromwell Avenue",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Manchester",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Oliver",
+      "date_of_birth": "22 March 2014",
+      "dependent_until": null
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": "5 November 2017",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "AB123456C",
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Police sergeant",
+    "employer": "Greater Manchester Police",
+    "employment_started": "2010",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Frontline role. Occasional overtime. Occasional AVCs paid via payroll. Police pension scheme exists separately from the Aviva workplace DC pot."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Police salary",
+      "amount": "£38,400",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Police pay",
+      "amount": "£2,450",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child benefit",
+      "amount": "£1,920",
+      "frequency": "Annual",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Overtime is variable and not guaranteed. Child benefit is received for both children.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£270",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage",
+        "amount": "£820",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax and utilities",
+        "amount": "£320",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution pension",
+      "provider": "Aviva",
+      "value": "£24,600",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Default lifestyle / mixed fund approach. Occasional AVCs through payroll. Police pension scheme mentioned as separate, but no valuation given.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings / instant access account",
+      "provider": null,
+      "value": "£6,200"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "£4,800"
+    }
+  ],
+  "savings_and_investments_notes": "Cash savings are held as an emergency fund. ISA is invested in a mix of funds and trackers; client is concerned about market volatility and prefers lower-risk funds rather than moving fully to cash.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No concerns mentioned.",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place; names sister Claire as guardian for the children.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Provide stable finances for the children, build emergency savings to three to six months of expenses, gradually increase pension contributions, reduce anxiety about ISA market volatility, and consider life cover and lasting power of attorney planning."
+}

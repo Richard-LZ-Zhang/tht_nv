@@ -1,0 +1,227 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Claire",
+    "middle_names": "E",
+    "last_name": "Harrison",
+    "known_as": "Claire",
+    "pronouns": null,
+    "date_of_birth": "18 March 1975",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": "R",
+    "last_name": "Brooks",
+    "known_as": "Dan",
+    "pronouns": null,
+    "date_of_birth": "2 November 1973",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned with mortgage",
+    "postcode": null,
+    "house_name_or_number": "18",
+    "street_name": "Ravenscourt Avenue",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "London",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "2010",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Emily",
+      "date_of_birth": "2010",
+      "dependent_until": null
+    },
+    {
+      "name": "Oliver",
+      "date_of_birth": "2013",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed full time",
+    "desired_retirement_age": "65-66",
+    "occupation": "Head of Community Programmes",
+    "employer": "GreenFuture Charity",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate marginally / mostly basic rate",
+    "notes": "Works at GreenFuture Charity; still contributing to workplace pension via employer."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "65-66",
+    "occupation": "Creative director",
+    "employer": "Freelance / self-employed",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Usually basic rate, some years higher depending on projects",
+    "notes": "Freelance creative director; variable income."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£58,500",
+      "frequency": "yearly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Self-employed income",
+      "amount": "£48,000",
+      "frequency": "yearly",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    },
+    {
+      "owner": "joint",
+      "name": "Holiday-let income",
+      "amount": "£6,000",
+      "frequency": "yearly",
+      "net_or_gross": "net",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "Holiday-let income is declared and after agency fees; safe estimate is £6,000 net with some seasonal variability.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car loan",
+        "amount": "£420",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "2 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "£1,750",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "18 years remaining"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax and utilities",
+        "amount": "£450",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "SocialImpact",
+      "value": "£220,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "Horizon SIPP",
+      "value": "£95,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace pension",
+      "provider": "CreativeWorks",
+      "value": "£120,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SIPP",
+      "provider": "Metro SIPP",
+      "value": "£60,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "No DB pensions, annuities, or known protected tax-free cash/rights mentioned.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash emergency savings",
+      "provider": "Instant access savings",
+      "value": "£30,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": null,
+      "value": "£180,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": null,
+      "value": "£25,000"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "General investment account",
+      "provider": null,
+      "value": "£45,000"
+    }
+  ],
+  "savings_and_investments_notes": "Client 1 also expressed preference for ethical/ESG-aware funds; both want low-cost platform options, no crypto/high leverage, and some income-focused investing alongside growth.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Both have wills with the same solicitor.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fit overall",
+    "state_of_health_explanation": "Occasional back strain, nothing chronic or serious.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Both have wills with the same solicitor.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve capital and maintain lifestyle in retirement; fund children’s university fees; explore tax-efficient pension consolidation and reduce complexity/charges; increase passive income; prefer some capital protection with growth; review and potentially improve ESG/sustainable investing; check state pension forecasts; review life cover and consider power of attorney; leave something to the children and possibly a small charity bequest."
+}

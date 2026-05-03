@@ -1,0 +1,225 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": "Dan",
+    "pronouns": null,
+    "date_of_birth": "18 April 1996",
+    "place_of_birth": "Manchester",
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Sophie",
+    "middle_names": "Emma",
+    "last_name": "Hughes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "2 September 1994",
+    "place_of_birth": "Bristol",
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Mortgage",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "Holland Park Avenue",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "London",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "2022",
+    "previous_addresses": "Clapham rental; Manchester flat"
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Full time",
+    "desired_retirement_age": null,
+    "occupation": "Operations Director",
+    "employer": "Boutique hotel group",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Has annual bonus; salary sacrifice into workplace pension."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Full time",
+    "desired_retirement_age": null,
+    "occupation": "Head of Partnerships",
+    "employer": "Charity sector",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Salary sacrifice into workplace pension."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£98,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "£18,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Average"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£74,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from two buy-to-lets",
+      "amount": "£2,900",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Two buy-to-lets held personally; rental income is generally stable and feeds the SIPP along with bonuses.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage repayments",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Residential mortgage",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": null,
+      "value": "£146,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace pension",
+      "provider": null,
+      "value": "£112,500",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP",
+      "provider": null,
+      "value": "£238,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Both clients use salary sacrifice. The joint SIPP is funded irregularly from bonuses and rental income. There may be one small old pension not yet consolidated.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "ISA",
+      "provider": "Vanguard",
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "GIA",
+      "provider": "Fidelity",
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Barclays",
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Buy-to-let property equity",
+      "provider": null,
+      "value": "£620,000"
+    }
+  ],
+  "savings_and_investments_notes": "Joint assets mainly; exact ISA, GIA, and cash values were not provided.",
+  "health_client_1": {
+    "current_state_of_health": "Good health",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills done in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each other named as attorneys."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good health",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills done in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each other named as attorneys."
+  },
+  "objectives": "Tax efficiency, pension review, estate planning, protection, and balancing a possible future property purchase with retirement goals."
+}

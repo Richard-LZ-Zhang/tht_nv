@@ -1,0 +1,230 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Emily",
+    "middle_names": "Rose",
+    "last_name": "Carter",
+    "known_as": "Emily",
+    "pronouns": null,
+    "date_of_birth": "1994-06-15",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Samuel",
+    "middle_names": "David",
+    "last_name": "Khan",
+    "known_as": "Sam",
+    "pronouns": null,
+    "date_of_birth": "1996-11-02",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "owned_with_mortgage",
+    "postcode": null,
+    "house_name_or_number": "14",
+    "street_name": "Kensington Park Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "London",
+    "county": null,
+    "country": null,
+    "move_in_date": "2019",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed - business owner",
+    "desired_retirement_age": null,
+    "occupation": "Owner / Director",
+    "employer": "Carter Hospitality Ltd",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": null,
+    "occupation": "Director of Fundraising",
+    "employer": "GreenFuture Trust",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary (director's PAYE)",
+      "amount": "£120,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Dividends / owner distributions",
+      "amount": "£150,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£48,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income (2 buy-to-let)",
+      "amount": "£36,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Main mortgage repayment",
+        "amount": "£3,500",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": null
+      },
+      {
+        "owner": "client1",
+        "name": "Business loan - equipment",
+        "amount": "£1,200",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Household bills & council tax",
+        "amount": "£1,200",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution (SIPP)",
+      "provider": null,
+      "value": "£420,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": null,
+      "value": "£95,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined contribution (workplace)",
+      "provider": null,
+      "value": "£78,000",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Former final salary transfer (preserved)",
+      "provider": null,
+      "value": "£310,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Investment portfolio (managed)",
+      "provider": null,
+      "value": "£850,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings (instant access)",
+      "provider": null,
+      "value": "£120,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Buy-to-let property - 1",
+      "provider": null,
+      "value": "£720,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Buy-to-let property - 2",
+      "provider": null,
+      "value": "£495,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stake in hospitality business (shares)",
+      "provider": null,
+      "value": "£650,000"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; includes business succession provisions.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; reviewing for tax planning.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve capital; optimise tax on dividends and rental income; estate planning to pass properties and business stake to the next generation; consolidate pensions for simpler retirement planning; review investment allocations and wills in light of recent market volatility."
+}

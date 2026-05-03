@@ -1,0 +1,209 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Michael",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Fiona",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Private tenant",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Olivia",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Daniel",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired",
+    "employer": "Leeds City Council",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired from a long career with Leeds City Council. Receives a state pension and a local government pension."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Part-time self-employed",
+    "desired_retirement_age": "",
+    "occupation": "Freelance marketing consultant",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Income is tight and can vary from month to month."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Local government pension",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Freelance marketing income",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Client 2 income is tight and can vary from month to month.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Credit card repayment",
+        "amount": "",
+        "frequency": "",
+        "priority": "High",
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "",
+        "frequency": "",
+        "priority": "High",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "",
+        "frequency": "",
+        "priority": "High",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utility bills",
+        "amount": "",
+        "frequency": "",
+        "priority": "High",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": "",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Personal pension",
+      "provider": "Aviva",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client 1 has a defined benefit pension already in payment. Client 2 has a smaller personal pension with Aviva that is not expected to contribute much to retirement income.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Emergency savings",
+      "provider": "Barclays",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "Modest emergency savings only; little spare cash beyond these savings.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Managing mild arthritis in his knees.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse appointed as attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse appointed as attorney."
+  },
+  "objectives": "Keep household finances on track, protect the children until they are independent, review pension and benefit options, and build a small buffer for unexpected costs."
+}

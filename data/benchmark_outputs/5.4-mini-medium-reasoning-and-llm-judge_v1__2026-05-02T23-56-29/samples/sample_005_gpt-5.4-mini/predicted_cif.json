@@ -1,0 +1,238 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": "James",
+    "last_name": "Hughes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Sophie",
+    "middle_names": "Claire",
+    "last_name": "Hughes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "owner occupied",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Wimbledon",
+    "county": "London",
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Amelia",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Oliver",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "60-something",
+    "occupation": "Director of Fundraising and Partnerships",
+    "employer": "Children First Trust",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Receives occasional bonus; defined contribution workplace pension with Legal & General; death in service likely in place; employer pension matching mentioned but exact level unknown."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Self-employed",
+    "desired_retirement_age": null,
+    "occupation": "Brand Strategy Consultant",
+    "employer": "Self-employed",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Consultancy income is variable; no employees; regular contributions to AJ Bell SIPP and occasional top-ups; no employer pension match."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£82,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Consultancy income",
+      "amount": "£54,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Child benefit",
+      "amount": null,
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Daniel’s salary is £82,000 gross per year. Sophie’s consultancy income is around £54,000 gross per year and variable. Child benefit is received monthly.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": null,
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "£2,450",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": null,
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": null,
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Broadband",
+        "amount": null,
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Private school fees",
+        "amount": null,
+        "frequency": "termly",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution workplace pension",
+      "provider": "Legal & General",
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SIPP",
+      "provider": "AJ Bell",
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Previous employer pension",
+      "provider": "Aviva",
+      "value": null,
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Daniel has one workplace defined contribution pension with Legal & General. Sophie has an AJ Bell SIPP with regular contributions and occasional top-ups, plus an older Aviva pension from a previous employer that is mostly left untouched.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "client2",
+      "investment_type": "General investment account",
+      "provider": null,
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Joint cash ISA and joint stocks and shares ISA. Sophie also has a general investment account in her sole name.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care needs mentioned.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place; last updated a few years ago.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Powers of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care needs mentioned.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place; last updated a few years ago.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Powers of attorney in place."
+  },
+  "objectives": "Retirement readiness; make pensions and ISAs work more tax-efficiently; keep enough accessible cash for the children’s school fees, university costs, and emergencies; avoid unnecessary market-volatility panic."
+}

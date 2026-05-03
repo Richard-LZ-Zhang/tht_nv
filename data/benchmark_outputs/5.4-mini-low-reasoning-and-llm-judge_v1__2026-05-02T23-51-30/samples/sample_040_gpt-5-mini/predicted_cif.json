@@ -1,0 +1,223 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Alicia",
+    "middle_names": null,
+    "last_name": "Ramirez",
+    "known_as": "Alicia",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "alicia.ramirez@gmail.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": null,
+    "last_name": "Ramirez",
+    "known_as": "Daniel",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "daniel.ramirez@yahoo.com"
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": "Near North Park",
+    "address_line_4": null,
+    "town_city": "San Diego",
+    "county": null,
+    "country": null,
+    "move_in_date": "2021",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Mateo Ramirez",
+      "date_of_birth": "2012",
+      "dependent_until": null
+    },
+    {
+      "name": "Isabel Ramirez",
+      "date_of_birth": "2016",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed full time",
+    "desired_retirement_age": "67",
+    "occupation": "Senior marketing producer",
+    "employer": "BrightLine Creative Agency",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Net pay about $3,800 per month. Small employer match mentioned, around 3%."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former art director; now occasional freelance design work",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receives Social Security of about $1,200 net per month and irregular freelance income averaging about $300 per month."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment income",
+      "amount": "$3,800",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Social Security",
+      "amount": "$1,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Freelance work",
+      "amount": "$300",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Average / irregular"
+    }
+  ],
+  "incomes_notes": "Household take-home income discussed as roughly $5,300 per month including Alicia's pay, Daniel's Social Security, and Daniel's irregular freelance work.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$320",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Until November 2026"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$1,850",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and internet",
+        "amount": "$240",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Renters insurance",
+        "amount": "$15",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Approximate"
+      },
+      {
+        "owner": "joint",
+        "name": "Auto insurance",
+        "amount": "$80",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Approximate"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$12,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Traditional IRA",
+      "provider": "Fidelity",
+      "value": "$18,200",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Alicia mentioned a possible old small pension/401(k) that was rolled into the current Vanguard plan. Daniel mentioned a small employer pension that was cashed out years ago, with nothing left there.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account / emergency fund",
+      "provider": null,
+      "value": "$2,400"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "401(k) contributions",
+      "provider": "Vanguard / BrightLine plan",
+      "value": null
+    },
+    {
+      "owner": "client2",
+      "investment_type": "IRA contributions",
+      "provider": "Fidelity",
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Joint emergency savings held as accessible liquid funds. Alicia currently contributes little to the 401(k), and Daniel is not contributing to the IRA.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major conditions reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will yet.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Has high blood pressure and takes medication; otherwise mobile and independent.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Primary goals are to stabilise cash flow, build an emergency fund to at least $5,000 over the next 3 to 4 years, and plan a modest retirement drawdown for Alicia at age 67. They also want to consider college costs for the children, keep options open for a lower-cost rental if needed, and review budget, investment allocation, employer match, and estate planning (wills and power of attorney)."
+}

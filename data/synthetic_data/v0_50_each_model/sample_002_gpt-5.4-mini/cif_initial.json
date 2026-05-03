@@ -1,0 +1,236 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Emily",
+    "middle_names": "Rose",
+    "last_name": "Henderson",
+    "known_as": "Em",
+    "pronouns": "she/her",
+    "date_of_birth": "1986-04-17",
+    "place_of_birth": "Boston, MA",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(617) 555-0138",
+    "email_address": "emily.henderson@example.com"
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "Alan",
+    "last_name": "Henderson",
+    "known_as": "",
+    "pronouns": "he/him",
+    "date_of_birth": "1977-09-02",
+    "place_of_birth": "Chicago, IL",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(312) 555-0184",
+    "email_address": "david.henderson@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned with mortgage",
+    "postcode": "02130",
+    "house_name_or_number": "18",
+    "street_name": "Arborview Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Boston",
+    "county": "Suffolk County",
+    "country": "US",
+    "move_in_date": "2018-08-15",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Sofia Henderson",
+      "date_of_birth": "2012-06-24",
+      "dependent_until": "2030-06-01"
+    },
+    {
+      "name": "Noah Henderson",
+      "date_of_birth": "2015-11-08",
+      "dependent_until": "2033-06-01"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Development Director",
+    "employer": "Harbor Youth Alliance",
+    "employment_started": "2016-03-21",
+    "highest_rate_of_tax_paid": "32% federal bracket",
+    "notes": "Leads major donor fundraising and strategic partnerships."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Partner, Commercial Litigation",
+    "employer": "Morrison & Pike LLP",
+    "employment_started": "2011-10-03",
+    "highest_rate_of_tax_paid": "32% federal bracket",
+    "notes": "Variable bonus based on billable hours and firm profitability."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$145,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Base salary",
+      "amount": "$210,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Annual bonus",
+      "amount": "$35,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "Household income is supplemented by occasional partner distribution and year-end nonprofit performance bonus.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage payment",
+        "amount": "$4,250",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$620",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes",
+        "amount": "$1,150",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance",
+        "amount": "$175",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and internet",
+        "amount": "$420",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401k",
+      "provider": "Fidelity",
+      "value": "$318,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401k",
+      "provider": "Vanguard",
+      "value": "$462,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Traditional IRA",
+      "provider": "Schwab",
+      "value": "$126,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both clients contribute enough to receive employer match; client 2 also has a prior rollover IRA.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account",
+      "provider": "Ally Bank",
+      "value": "$86,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Fidelity",
+      "value": "$214,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 college savings",
+      "provider": "Vanguard",
+      "value": "$74,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "Fidelity",
+      "value": "$58,000"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency cash is kept separate from long-term investing; college funding is already underway for both children.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will completed in 2021; should be reviewed after recent home purchase.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse named as attorney-in-fact for the other."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will drafted with estate attorney in 2022.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse named as attorney-in-fact for the other."
+  },
+  "objectives": "Review retirement readiness, improve tax efficiency across 401(k), IRA and brokerage assets, and confirm college funding strategy for both children. They also want to ensure adequate protection for the family and update estate planning after the home purchase."
+}

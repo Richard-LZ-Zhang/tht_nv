@@ -1,0 +1,201 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Robert",
+    "middle_names": null,
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "US",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": "617-555-0123",
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Angela",
+    "middle_names": null,
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "US",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": "617-555-0456",
+    "email_address": "angela.henderson@gmail.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned with a mortgage",
+    "postcode": "02116",
+    "house_name_or_number": "42",
+    "street_name": "Commonwealth Avenue",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Boston",
+    "county": null,
+    "country": "US",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Emily Henderson",
+      "date_of_birth": null,
+      "dependent_until": "June 30, 2026"
+    },
+    {
+      "name": "James Henderson",
+      "date_of_birth": null,
+      "dependent_until": "June 30, 2034"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Semi-retired",
+    "desired_retirement_age": "65",
+    "occupation": "Former bank executive / consultant",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receives a company pension of $28,500 per year and does consulting work, which was about $7,200 last year and is variable."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed full time",
+    "desired_retirement_age": "67",
+    "occupation": "Process engineer",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Contributes to an employer 401(k) and receives some employer match. Provider uncertain, possibly Vanguard."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Company pension",
+      "amount": "$28,500",
+      "frequency": "Annually",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Consulting income",
+      "amount": "$7,200",
+      "frequency": "Annually",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$85,000",
+      "frequency": "Annually",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "$6,000",
+      "frequency": "Annually",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "$1,250",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax and insurance",
+        "amount": "$650",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit company pension",
+      "provider": null,
+      "value": "$28,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": null,
+      "value": "$62,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": null,
+      "value": "$18,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage account",
+      "provider": null,
+      "value": "$34,250"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally in good health.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will exists; spouse first and then the children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Angela has power of attorney for Robert, and Robert has power of attorney for Angela."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally in good health.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will exists; spouse first and then the children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Angela has power of attorney for Robert, and Robert has power of attorney for Angela."
+  },
+  "objectives": "Top up retirement income, preserve capital, and keep the plan simple. Pay off the mortgage in about 10 years if possible, while maintaining liquidity for emergencies and Emily's college costs. Fund the children's education, especially Emily's near-term college expenses. Reduce downside risk in the brokerage account with a cautious-to-moderate allocation, prefer diversified funds/ETFs, and avoid tobacco/high-carbon investments if possible."
+}

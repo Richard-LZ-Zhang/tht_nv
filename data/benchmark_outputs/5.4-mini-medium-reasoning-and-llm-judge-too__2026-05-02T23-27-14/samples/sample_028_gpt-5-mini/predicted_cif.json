@@ -1,0 +1,204 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Alicia",
+    "middle_names": null,
+    "last_name": "Martinez",
+    "known_as": "Alicia",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": "United States",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": "210-555-0134",
+    "email_address": "aliciam210@gmail.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "78207",
+    "house_name_or_number": "412",
+    "street_name": "W Commerce St",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "San Antonio",
+    "county": null,
+    "country": "United States",
+    "move_in_date": "2023-09-01",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Mateo",
+      "date_of_birth": "2019",
+      "dependent_until": null
+    },
+    {
+      "name": "Luna",
+      "date_of_birth": "2016",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Full time",
+    "desired_retirement_age": null,
+    "occupation": "Military Police Specialist",
+    "employer": "Texas Army National Guard",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Weekend drill every month, sometimes extra days or training. Baseline pay is about $3,600 net per month, with additional variable drill pay not relied on."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base pay",
+      "amount": "$3,600",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "BAH",
+      "amount": "$950",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child-related benefits",
+      "amount": "$350",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Estimated"
+    }
+  ],
+  "incomes_notes": "Variable drill pay and extra duty/training can add a few hundred dollars in some months, but this is not counted as baseline income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car loan",
+        "amount": "$320",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,200",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities (electricity and internet)",
+        "amount": "$220",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Childcare",
+        "amount": "$400",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "$400",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Estimated"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "TSP",
+      "provider": "Thrift Savings Plan",
+      "value": "$6,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client contributes a small amount each payday, approximately 3%; matching contributions were mentioned but not confirmed.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings",
+      "provider": "Southwest Community Federal Credit Union",
+      "value": "$1,200"
+    }
+  ],
+  "savings_and_investments_notes": "Client also has no Roth IRA or brokerage account.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Mild seasonal asthma controlled with an inhaler as needed.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will currently in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build an $8,000 emergency fund over 12-18 months using automation; reduce/clear high-interest debt, especially the credit card balance; arrange 20-year term life cover of around $150k-$200k to protect the children; set up renter's insurance; consider moving closer to sister/daycare if rent rises; and get help with a simple will/legal assistance."
+}

@@ -1,0 +1,216 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Daniel",
+    "middle_names": "James",
+    "last_name": "Harrington",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Claire",
+    "middle_names": "Elizabeth",
+    "last_name": "Harrington",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Huddersfield",
+    "county": "",
+    "country": "United Kingdom",
+    "move_in_date": "2016",
+    "previous_addresses": "Previously lived on the Leeds side before moving to Huddersfield."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United Kingdom",
+    "resident_for_tax": "United Kingdom",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "60-62 (flexible)",
+    "occupation": "Operations Director",
+    "employer": "Bramwell Precision Engineering Ltd",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Additional rate",
+    "notes": "Salary £132,000 gross plus variable annual bonus around £24,000 gross. Still contributing to current workplace pension via salary sacrifice. Has employer death-in-service cover; amount unknown."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United Kingdom",
+    "resident_for_tax": "United Kingdom",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "Before state pension age (flexible)",
+    "occupation": "Head of Housing Strategy",
+    "employer": "West Yorkshire Combined Authority",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Salary £88,500 gross. Member of West Yorkshire Pension Fund defined benefit scheme. Has employer death-in-service cover; amount unknown."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment salary",
+      "amount": "£132,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Employment bonus",
+      "amount": "£24,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Employment salary",
+      "amount": "£88,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "£2,150",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Both clients indicated they appear to be on track for full or near-full State Pension, but no exact figures were provided.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£640",
+        "frequency": "Monthly",
+        "priority": "Committed",
+        "timeframe": "12 months remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage",
+        "amount": "£1,250",
+        "frequency": "Monthly",
+        "priority": "Committed",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "Fidelity",
+      "value": "£845,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Legal & General",
+      "value": "£312,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Deferred pension",
+      "provider": "",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": "West Yorkshire Pension Fund",
+      "value": "£525,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Daniel also has a small deferred pension from an old employer; exact provider and value unknown. Claire's West Yorkshire Pension Fund pension is not yet in payment and has normal survivor benefits. Neither client is currently drawing pension benefits. Both want guidance on tax-efficient drawdown, sequencing withdrawals, and potential passing of unused pension wealth to children. Pension beneficiary nominations may need review.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "ISA",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General investment holdings",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Premium Bonds",
+      "provider": "",
+      "value": "£20,000"
+    }
+  ],
+  "savings_and_investments_notes": "Joint ISAs, joint general investment holdings, and joint cash savings were confirmed, but exact values were not provided. Clients described a strong cash position, broadly into six figures when totalled. Two buy-to-let properties are also held personally/jointly: York roughly £350,000-£370,000 and Northumberland roughly £280,000; both currently tenanted and mostly agent-managed. One interest-only buy-to-let mortgage is in place. Home in Huddersfield is owned outright.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally good health; nothing major.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills completed in 2021; straightforward, leaving everything to spouse first and then to the children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Claire Harrington (spouse); each spouse has named the other."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally good health with only normal aches and pains; nothing major.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills completed in 2021; straightforward, leaving everything to spouse first and then to the children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Daniel Harrington (spouse); each spouse has named the other."
+  },
+  "objectives": "Review retirement planning and pension drawdown options as a household; improve tax efficiency in retirement; assess inheritance tax exposure across home, rental properties, cash, investments, and pensions; consider estate planning and whether/when to gift assets; preserve sufficient liquidity and flexibility; avoid overpaying tax while not underspending in retirement; simplify arrangements where possible and avoid leaving a complicated estate for the children."
+}

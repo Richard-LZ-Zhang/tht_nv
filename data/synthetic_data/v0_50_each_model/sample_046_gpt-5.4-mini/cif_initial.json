@@ -1,0 +1,204 @@
+{
+  "client_1": {
+    "title": "Dr.",
+    "first_name": "Emily",
+    "middle_names": "Jane",
+    "last_name": "Carter",
+    "known_as": "Emily",
+    "pronouns": "she/her",
+    "date_of_birth": "1987-04-18",
+    "place_of_birth": "Madison, Wisconsin",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(608) 555-0138",
+    "email_address": "emily.carter@example.com"
+  },
+  "client_2": {
+    "title": "Mr.",
+    "first_name": "Michael",
+    "middle_names": "Andrew",
+    "last_name": "Carter",
+    "known_as": "Mike",
+    "pronouns": "he/him",
+    "date_of_birth": "1976-09-02",
+    "place_of_birth": "Columbus, Ohio",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(614) 555-0174",
+    "email_address": "michael.carter@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Own with mortgage",
+    "postcode": "53705",
+    "house_name_or_number": "214",
+    "street_name": "Maple Grove Drive",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Madison",
+    "county": "Dane County",
+    "country": "US",
+    "move_in_date": "2018-06-15",
+    "previous_addresses": "Rented apartment in Columbus, OH before relocating to Madison."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Associate Professor of Education",
+    "employer": "University of Wisconsin–Madison",
+    "employment_started": "2016-08-22",
+    "highest_rate_of_tax_paid": "22% federal tax bracket",
+    "notes": "Tenured track faculty member; also earns occasional seminar honoraria."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Logistics Operations Manager",
+    "employer": "Midwest Freight Logistics, Inc.",
+    "employment_started": "2014-03-10",
+    "highest_rate_of_tax_paid": "22% federal tax bracket",
+    "notes": "Oversees regional dispatch and warehouse coordination."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$6,800",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Base salary",
+      "amount": "$7,250",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Teaching / seminar honoraria",
+      "amount": "$3,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "variable"
+    }
+  ],
+  "incomes_notes": "Both salaries are paid via direct deposit. Bonus income is occasional and not relied upon for budgeting.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$465",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "remaining 3 years"
+      },
+      {
+        "owner": "joint",
+        "name": "Credit card minimum payments",
+        "amount": "$180",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage payment",
+        "amount": "$2,150",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Property taxes and homeowners insurance",
+        "amount": "$410",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "403(b)",
+      "provider": "TIAA",
+      "value": "$118,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$142,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both clients contribute through payroll. Employer match is included in the balances above.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account",
+      "provider": "Ally Bank",
+      "value": "$24,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "$18,300"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Brokerage account",
+      "provider": "Charles Schwab",
+      "value": "$9,800"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency fund held in cash savings; investing is conservative and focused on retirement.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No significant ongoing conditions.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place with spouse named as primary beneficiary.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse is named for both financial and healthcare decisions."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy; seasonal allergies only.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will drafted with spouse as primary beneficiary.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse is named as primary agent."
+  },
+  "objectives": "They want to review retirement readiness, improve the efficiency of their workplace retirement contributions, and make sure their savings are aligned with a target retirement age in the mid-to-late 60s. They also want guidance on protecting the family’s finances and keeping an appropriate emergency reserve."
+}

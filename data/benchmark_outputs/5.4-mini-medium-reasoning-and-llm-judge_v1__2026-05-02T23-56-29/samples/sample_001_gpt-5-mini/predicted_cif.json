@@ -1,0 +1,227 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Clara",
+    "middle_names": "Evelyn",
+    "last_name": "Harrington",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1993-06-14",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": "James",
+    "last_name": "Brooks",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1986-11-02",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Jointly owned",
+    "postcode": "SW3 4BX",
+    "house_name_or_number": "12",
+    "street_name": "Cromwell Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "London",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": null,
+    "occupation": "Senior associate solicitor",
+    "employer": "Langley & Co",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "45%",
+    "notes": "On the partner track. Basic salary £110,000 plus estimated discretionary bonus around £25,000. Has share options/restricted shares vesting over time."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Self-employed",
+    "desired_retirement_age": null,
+    "occupation": "Operations director",
+    "employer": "Coastline Hospitality Ltd",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Self-employed, taking director's drawings/profits from the business. Roughly £85,000 a year drawings. Uses an accountant for personal and business returns."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£110,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Discretionary bonus",
+      "amount": "£25,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Director's drawings / business income",
+      "amount": "£85,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Buy-to-let rental income",
+      "amount": "£48,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends",
+      "amount": "£12,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage payment 1",
+        "amount": "£1,200",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage payment 2",
+        "amount": "£950",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Main mortgage",
+        "amount": "£2,400",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax and utilities",
+        "amount": "£620",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace DC pension",
+      "provider": null,
+      "value": "£280,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SIPP",
+      "provider": null,
+      "value": "£160,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Deferred pension",
+      "provider": "Aviva",
+      "value": "£120,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": null,
+      "value": "£180,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "ISAs and general investment portfolios",
+      "provider": null,
+      "value": "£620,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Private equity / VC stakes",
+      "provider": null,
+      "value": "£95,000"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions mentioned; routine screening.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care planning in place yet.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place; updated around three years ago.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No LPAs currently; considering appointing each other and possibly a sibling as successor."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions mentioned.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care planning in place yet.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place; updated around three years ago.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No LPAs currently; considering appointing each other and possibly a sibling as successor."
+  },
+  "objectives": "Preserve and grow wealth for retirement; optimise tax across pensions and property; consider buying another buy-to-let in 3 to 5 years; estate planning and IHT planning; pension tax relief and carry-forward modelling; medium-risk approach with caution around volatility and drawdowns; consider ESG tilt, LPAs, and charitable giving/legacy planning."
+}

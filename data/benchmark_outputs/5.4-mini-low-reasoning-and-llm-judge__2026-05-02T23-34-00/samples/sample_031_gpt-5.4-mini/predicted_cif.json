@@ -1,0 +1,193 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": null,
+    "last_name": "Harris",
+    "known_as": "Dave",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Laura",
+    "middle_names": null,
+    "last_name": "Harris",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": "Ohio",
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": "214",
+    "street_name": "S High St",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Columbus",
+    "county": null,
+    "country": "United States",
+    "move_in_date": "June 2019",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Ethan",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Full time employed",
+    "desired_retirement_age": null,
+    "occupation": "Facilities Coordinator",
+    "employer": "State of Ohio Department of Transportation",
+    "employment_started": "Around 6 years ago",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Salaried; no regular bonus or side income; minimum pension contribution for employer match."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Full time employed",
+    "desired_retirement_age": null,
+    "occupation": "Paralegal",
+    "employer": "Miller & Shore Legal Services",
+    "employment_started": "Around 8 years ago",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Salaried; no regular bonus or side income; minimum pension contribution for employer match."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£3,650",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£4,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "No other regular income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "£385",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "£1,650",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and internet",
+        "amount": "£310",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Through work / provider unknown",
+      "value": "£18,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Through work / provider unknown",
+      "value": "£24,300",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Both contributing at minimum to get employer match; no other pensions or IRA arrangements mentioned.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Unknown",
+      "value": "£2,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Emergency fund",
+      "provider": "Unknown",
+      "value": "£1,100"
+    }
+  ],
+  "savings_and_investments_notes": "No other investments, brokerage accounts, stocks, crypto, or property investments mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will; Laura is primary beneficiary.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": null,
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build a larger emergency cash buffer while keeping everyday bills manageable. Also wants help with budgeting/cash flow and deciding where to keep spare cash once the emergency fund is built."
+}

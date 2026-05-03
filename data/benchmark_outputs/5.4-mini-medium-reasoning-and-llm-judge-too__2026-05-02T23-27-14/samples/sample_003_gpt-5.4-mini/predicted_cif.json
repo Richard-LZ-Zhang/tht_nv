@@ -1,0 +1,252 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Alicia",
+    "middle_names": "Marie",
+    "last_name": "Bennett",
+    "known_as": "Ali",
+    "pronouns": "she/her",
+    "date_of_birth": "1991",
+    "place_of_birth": "Seattle",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": null,
+    "marital_status": "Divorced",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned",
+    "postcode": null,
+    "house_name_or_number": "742",
+    "street_name": "E Roy Street",
+    "address_line_3": "Apt 1204",
+    "address_line_4": null,
+    "town_city": "Seattle",
+    "county": null,
+    "country": "USA",
+    "move_in_date": "2022",
+    "previous_addresses": "Ballard; Capitol Hill"
+  },
+  "dependants": [
+    {
+      "name": "Noah",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "62-63",
+    "occupation": "Chief Development Officer",
+    "employer": "Harbor Futures Foundation",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Base salary $210,000 gross annually; average bonus about $35,000 gross annually; paid biweekly; no stock compensation; current 401(k) contribution through payroll with employer match."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$210,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "$35,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends",
+      "amount": "",
+      "frequency": "irregular",
+      "net_or_gross": "",
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Investment income",
+      "amount": "",
+      "frequency": "irregular",
+      "net_or_gross": "",
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Family trust distribution",
+      "amount": "",
+      "frequency": "annual",
+      "net_or_gross": "",
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Dividends and investment income are mixed between joint and personal holdings; trust distribution is annual and from a family trust.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Primary mortgage",
+        "amount": "$4,250",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "client1",
+        "name": "Vacation condo mortgage",
+        "amount": "$1,650",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax",
+        "amount": "",
+        "frequency": "",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Insurance",
+        "amount": "",
+        "frequency": "",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "HOA dues",
+        "amount": "",
+        "frequency": "",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401k",
+      "provider": "Fidelity",
+      "value": "",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "403b",
+      "provider": "TIAA",
+      "value": "",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "No policy numbers to hand. Fidelity 401(k) is the current payroll contribution plan; TIAA 403(b) is an old employer plan; Vanguard traditional IRA was consolidated from prior accounts/rollovers.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage",
+      "provider": "Schwab",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "Fidelity",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 plans",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Property equity",
+      "provider": "",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "Largest assets are the brokerage, retirement accounts, joint 529s, and property equity. Some cash savings were mentioned but not major.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care needs reported.",
+    "will_exists": "Yes",
+    "information_about_will": "Updated will in place; names guardians for the children and a revocable trust is set up.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Sister Lauren Bennett is named under power of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Protect the children first, improve cashflow and tax efficiency across the properties and investments, and keep retirement planning on track for a comfortable early-sixties retirement. Also wants to simplify the property tax/admin burden and help fund the children’s future, including college."
+}

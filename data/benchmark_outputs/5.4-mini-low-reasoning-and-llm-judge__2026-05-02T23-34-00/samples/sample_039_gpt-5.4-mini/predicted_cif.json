@@ -1,0 +1,213 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Ethan",
+    "middle_names": null,
+    "last_name": "Walker",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Sofia",
+    "middle_names": null,
+    "last_name": "Walker",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owns with mortgage",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Denver",
+    "county": null,
+    "country": "United States",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Lucas",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Mia",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "62",
+    "occupation": "Director of Operations",
+    "employer": "Front Range Logistics Group",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receives annual bonus and RSUs. Bonus around $28,000 per year; salary $14,500 gross monthly."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "63",
+    "occupation": "Regional Store Manager",
+    "employer": "Mesa Market & Home",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Salary $7,800 gross monthly. No regular bonus counted."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$14,500",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Monthly"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "$28,000",
+      "frequency": "Yearly",
+      "net_or_gross": "Gross",
+      "timeframe": "Yearly"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$7,800",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Monthly"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from duplex",
+      "amount": "$3,600",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Monthly"
+    }
+  ],
+  "incomes_notes": "Bonus is described as fairly steady. Rental income is gross from the duplex and net varies with expenses and repairs.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Main home mortgage",
+        "amount": "$4,250",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Duplex mortgage",
+        "amount": "$2,150",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Front Range Logistics Group",
+      "value": "$680,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": null,
+      "value": "$140,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Mesa Market & Home",
+      "value": "$230,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Both clients said they have no other pensions or defined benefit schemes. Ethan also mentioned employer match/profit share may exist, but details to be verified later.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage account",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings / emergency fund",
+      "provider": null,
+      "value": "$50,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "RSUs in employer stock",
+      "provider": "Front Range Logistics Group",
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Joint brokerage is taxable and broadly invested. Cash savings are mostly joint and held in high-yield accounts. Ethan's RSUs vest quarterly; they usually sell most on vest.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No current issues or chronic conditions mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will exists but needs review after duplex purchase.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "POAs in place; details not specified."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No current issues or chronic conditions mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will exists; may need review/updates.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "POA in place; details not specified."
+  },
+  "objectives": "Protect the family lifestyle and children if something happens to either client; ensure mortgages are covered; review wills, guardianship and powers of attorney after the duplex purchase; improve tax efficiency around pensions, brokerage, RSUs and rental property; consider life cover and income protection; maintain current lifestyle and potentially retire earlier if possible."
+}

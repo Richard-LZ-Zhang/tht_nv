@@ -1,0 +1,210 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Jessica",
+    "middle_names": null,
+    "last_name": "Martinez",
+    "known_as": "Jess",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "USA",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Divorced",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "San Antonio",
+    "county": null,
+    "country": "USA",
+    "move_in_date": null,
+    "previous_addresses": "Moved to the same area after the divorce; stays in the same area close to the children."
+  },
+  "dependants": [
+    {
+      "name": "Lily",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Ethan",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": null,
+    "employment_status": "Full-time",
+    "desired_retirement_age": "Around 60",
+    "occupation": "Police officer",
+    "employer": "San Antonio Police Department",
+    "employment_started": "2018",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Rotating shifts with variable overtime; overtime and income fluctuate month to month."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$3,850",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Overtime",
+      "amount": "$450",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Average"
+    },
+    {
+      "owner": "client1",
+      "name": "Child support",
+      "amount": "$300",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Income is salary plus variable overtime plus monthly child support. No alimony or other regular income mentioned.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "$400",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Credit card minimum payments",
+        "amount": "$200+",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,500",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "$250-$280",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "$600+",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Parking fee",
+        "amount": "$0+",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [],
+  "pensions_notes": "No pensions mentioned outside the 401(k).",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": "Ally Bank",
+      "value": "$1,850"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "401(k)",
+      "provider": null,
+      "value": "$12,400"
+    }
+  ],
+  "savings_and_investments_notes": "Ally savings is the emergency fund. 401(k) is through work; provider not recalled. Contributions are made only when finances allow. No other investments mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major medical issues.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will currently in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No power of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build a larger emergency fund, reduce credit card debt, and start a small, flexible education savings plan for Lily and Ethan without adding too much monthly pressure."
+}

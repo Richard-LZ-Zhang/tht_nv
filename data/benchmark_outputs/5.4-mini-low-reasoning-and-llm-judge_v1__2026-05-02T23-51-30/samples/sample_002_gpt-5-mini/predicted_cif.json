@@ -1,0 +1,221 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Alyssa",
+    "middle_names": "Marie",
+    "last_name": "Garcia",
+    "known_as": "Aly",
+    "pronouns": null,
+    "date_of_birth": "June 12, 1987",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Thomas",
+    "middle_names": "E.",
+    "last_name": "Marshall",
+    "known_as": "Tom",
+    "pronouns": null,
+    "date_of_birth": "November 3, 1977",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Own with mortgage",
+    "postcode": "02139",
+    "house_name_or_number": "42",
+    "street_name": "Union Street",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Cambridge",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Mateo",
+      "date_of_birth": "2014",
+      "dependent_until": null
+    },
+    {
+      "name": "Isla",
+      "date_of_birth": "2018",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": "65-67",
+    "occupation": "Director of Programs",
+    "employer": "HopeWorks Foundation",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Salary about $78,500 gross annually."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": "65-67",
+    "occupation": "Partner",
+    "employer": "Marshall & Cole",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Income about $210,000 gross annually including variable bonuses."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment income",
+      "amount": "£78,500",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Employment income",
+      "amount": "£210,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from vacation condo",
+      "amount": "£9,600",
+      "frequency": "annual",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Tom's salary is approximate and includes variable bonuses.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage payment",
+        "amount": "£2,650",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Auto lease",
+        "amount": "£420",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax and insurance",
+        "amount": "£950",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "£84,200",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Fidelity",
+      "value": "£26,400",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Charles Schwab",
+      "value": "£310,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "£72,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client 2 also mentioned a Vanguard 529 for college and a joint taxable brokerage account; these are recorded under savings and investments.",
+  "savings_and_investments": [
+    {
+      "owner": "client2",
+      "investment_type": "529 college savings plan",
+      "provider": "Vanguard",
+      "value": "£31,200"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Fidelity",
+      "value": "£142,300"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings / emergency fund",
+      "provider": "Ally",
+      "value": "£36,800"
+    }
+  ],
+  "savings_and_investments_notes": "Taxable brokerage contains ETFs and is held jointly. Emergency fund is intended to be kept intact. 529 is for both children, though held in Tom's name.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No ongoing issues reported.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Wills in place; client 1's sister named as guardian.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Seasonal allergies only.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Retire around age 65 to 67; modest travel budget of about $8k-$12k per year in retirement; fully fund the children's education; keep around six months of household expenses in reserve; review and possibly rebalance investments due to market volatility; create a safety bucket from taxable assets; run retirement and Social Security projections; review college funding scenarios and tax-aware rebalancing."
+}

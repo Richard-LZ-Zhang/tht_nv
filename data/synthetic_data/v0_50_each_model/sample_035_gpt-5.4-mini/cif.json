@@ -1,0 +1,188 @@
+{
+  "client_1": {
+    "title": "Mrs",
+    "first_name": "Helen",
+    "middle_names": "",
+    "last_name": "Ashcroft",
+    "known_as": "Helen",
+    "pronouns": "",
+    "date_of_birth": "1964-08-19",
+    "place_of_birth": "Leeds",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Ashcroft",
+    "known_as": "David",
+    "pronouns": "",
+    "date_of_birth": "1956-03-02",
+    "place_of_birth": "Manchester",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "24",
+    "street_name": "Cedar Drive",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Former regional store manager",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Stepped down from her role in 2024 after a long career in retail."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Former operations supervisor",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired after a long career in retail."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "£11,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "£10,800",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Occupational pensions",
+      "amount": "£34,200",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Savings interest",
+      "amount": "£2,400",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Additional investment income is received from ISAs.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax and utilities",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution pension",
+      "provider": "",
+      "value": "£285,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": "",
+      "value": "£18,900 a year",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP",
+      "provider": "",
+      "value": "£126,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Retirement provision is comfortable and income-focused.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash and Stocks & Shares ISAs",
+      "provider": "",
+      "value": "£242,600"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": "",
+      "value": "£25,000"
+    }
+  ],
+  "savings_and_investments_notes": "Investments are managed conservatively with a focus on income and capital preservation.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Mild arthritis in her hands.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills are in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Reciprocal powers of attorney are in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Manages blood pressure with medication.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills are in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Reciprocal powers of attorney are in place."
+  },
+  "objectives": "Preserve retirement capital, maintain reliable income for the next 10 to 15 years, and review inheritance planning for their two adult children."
+}

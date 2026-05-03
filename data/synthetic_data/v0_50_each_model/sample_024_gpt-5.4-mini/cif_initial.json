@@ -1,0 +1,224 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "A.",
+    "last_name": "Carter",
+    "known_as": "Dan",
+    "pronouns": "he/him",
+    "date_of_birth": "1966-04-18",
+    "place_of_birth": "Seattle, WA",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(206) 555-0148",
+    "email_address": "daniel.carter@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Elena",
+    "middle_names": "M.",
+    "last_name": "Carter",
+    "known_as": "",
+    "pronouns": "she/her",
+    "date_of_birth": "1975-09-02",
+    "place_of_birth": "Portland, OR",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(206) 555-0192",
+    "email_address": "elena.carter@example.org"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "98112",
+    "house_name_or_number": "2418",
+    "street_name": "E Prospect St",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Seattle",
+    "county": "King County",
+    "country": "USA",
+    "move_in_date": "2014-08-15",
+    "previous_addresses": "Previously rented in Bellevue, WA."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "65",
+    "occupation": "VP of Product Engineering",
+    "employer": "CloudHarbor Software Inc.",
+    "employment_started": "2018-03-12",
+    "highest_rate_of_tax_paid": "Federal 32% bracket",
+    "notes": "Works hybrid; stock compensation forms a meaningful part of annual pay."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "62",
+    "occupation": "Director of Community Partnerships",
+    "employer": "Northwest Youth Alliance",
+    "employment_started": "2016-06-20",
+    "highest_rate_of_tax_paid": "Federal 24% bracket",
+    "notes": "Leads grant-funded programs and donor relations for a regional nonprofit."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$18,750",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "$42,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    },
+    {
+      "owner": "client2",
+      "name": "Base salary",
+      "amount": "$8,900",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividend income",
+      "amount": "$1,250",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "Client 1 also receives restricted stock units annually; client 2 contributes to a 403(b).",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Home equity line of credit",
+        "amount": "$1,050",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes",
+        "amount": "$1,480",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Home maintenance reserve",
+        "amount": "$600",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$1,240,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Rollover IRA",
+      "provider": "Vanguard",
+      "value": "$680,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "403(b)",
+      "provider": "TIAA",
+      "value": "$410,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Traditional IRA",
+      "provider": "Charles Schwab",
+      "value": "$210,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both clients maximize annual retirement contributions; client 1 has a diversified equity-heavy allocation.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Morgan Stanley",
+      "value": "$520,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings",
+      "provider": "Ally Bank",
+      "value": "$185,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "ESPP / company stock",
+      "provider": "CloudHarbor Software Inc.",
+      "value": "$310,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "US Treasury ladder",
+      "provider": "TreasuryDirect",
+      "value": "$160,000"
+    }
+  ],
+  "savings_and_investments_notes": "Cash holdings are intentionally kept higher than average ahead of a planned home renovation and future retirement transition.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major conditions; regular exercise and annual checkups.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Updated will and beneficiary nominations completed in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse is named as primary financial and healthcare attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy; mild seasonal allergies.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will reviewed with attorney in 2024.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse is named as primary financial and healthcare attorney."
+  },
+  "objectives": "Retire comfortably within the next 7 to 10 years, review investment risk after a strong run in tech equities, and improve tax efficiency across retirement and taxable accounts."
+}

@@ -1,0 +1,217 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Ethan",
+    "middle_names": "James",
+    "last_name": "Whitaker",
+    "known_as": "Ethan",
+    "pronouns": "he/him",
+    "date_of_birth": "1991-08-14",
+    "place_of_birth": "Boston, MA",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(617) 555-0148",
+    "email_address": "ethan.whitaker@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Claire",
+    "middle_names": "Elise",
+    "last_name": "Whitaker",
+    "known_as": "Claire",
+    "pronouns": "she/her",
+    "date_of_birth": "1993-03-22",
+    "place_of_birth": "Seattle, WA",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(202) 555-0196",
+    "email_address": "claire.whitaker@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "20007",
+    "house_name_or_number": "1842",
+    "street_name": "36th Street NW",
+    "address_line_3": "Georgetown",
+    "address_line_4": "",
+    "town_city": "Washington",
+    "county": "DC",
+    "country": "US",
+    "move_in_date": "2022-09-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "60",
+    "occupation": "Partner, M&A attorney",
+    "employer": "Harrington & Vale LLP",
+    "employment_started": "2018-06-11",
+    "highest_rate_of_tax_paid": "37% Federal",
+    "notes": "Licensed attorney; compensation includes base salary and annual bonus."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "62",
+    "occupation": "Policy advisor",
+    "employer": "U.S. Department of Commerce",
+    "employment_started": "2019-04-08",
+    "highest_rate_of_tax_paid": "24% Federal",
+    "notes": "Works in a federal policy role with pension eligibility through the government system."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$320,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "$110,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$145,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Household income is supplemented by investment income from a concentrated equity portfolio and residential rental properties.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Investment property mortgage",
+        "amount": "$3,850",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Student loan repayment",
+        "amount": "$900",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Primary residence property taxes and insurance",
+        "amount": "$2,150",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Condo HOA fees",
+        "amount": "$640",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$740,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Federal employee retirement plan",
+      "provider": "U.S. Government",
+      "value": "$210,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Traditional IRA",
+      "provider": "Fidelity",
+      "value": "$185,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client 1 also has deferred compensation tied to partnership earnings; client 2 remains in a defined-benefit style government retirement arrangement.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Charles Schwab",
+      "value": "$1,250,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Restricted stock units",
+      "provider": "Employer plan",
+      "value": "$480,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 college savings",
+      "provider": "Fidelity",
+      "value": "$0"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Capital One",
+      "value": "$220,000"
+    }
+  ],
+  "savings_and_investments_notes": "Portfolio includes US large-cap equities, municipal bond funds, and a small allocation to private credit funds. The couple also owns two residential properties in addition to the primary home.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Updated will and revocable trust completed in 2024.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is named as primary agent for financial and healthcare powers of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will reviewed alongside spouse's estate plan in 2024.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is named as primary agent for financial and healthcare powers of attorney."
+  },
+  "objectives": "Review the couple’s estate planning, tax efficiency, and retirement positioning. They want to protect their current lifestyle, manage investment concentration risk, and plan for an eventual move to a lower-tax state while keeping the rental portfolio efficient."
+}

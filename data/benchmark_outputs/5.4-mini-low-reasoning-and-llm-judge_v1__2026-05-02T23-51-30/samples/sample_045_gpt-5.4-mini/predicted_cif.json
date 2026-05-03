@@ -1,0 +1,171 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": "Dave",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "UK",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Susan",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": "Susan",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "UK",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "Crescent Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Leeds",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "1998",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former marketing consultant; occasional freelance brand work",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Does occasional freelance consulting/brand work on an irregular basis."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former local government administrator",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "£930",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "£780",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Freelance brand work / consulting",
+      "amount": "£450",
+      "frequency": "Irregular",
+      "net_or_gross": null,
+      "timeframe": "Average monthly"
+    }
+  ],
+  "incomes_notes": "Income is mainly pensions, plus David's occasional freelance work averaging around £450 a month.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": []
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution",
+      "provider": "Aviva",
+      "value": "£148,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Deferred workplace pension",
+      "provider": null,
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit",
+      "provider": "West Yorkshire Pension Fund",
+      "value": "£1,120 a month",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "David also mentioned a small deferred workplace pension, provider and details to be confirmed.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": null,
+      "value": "£28,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": "Barclays",
+      "value": "£12,000"
+    }
+  ],
+  "savings_and_investments_notes": "Cash savings are intended to remain accessible for home maintenance, travel and emergencies. No other investments were reported.",
+  "health_client_1": {
+    "current_state_of_health": "Generally good",
+    "state_of_health_explanation": "Mild knee osteoarthritis; aches if on feet too long.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Generally good",
+    "state_of_health_explanation": "Controlled blood pressure; takes tablets.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Review retirement income and pension withdrawal options tax-efficiently, while keeping cash accessible for maintenance, travel and emergencies. Clients have a cautious, low-risk attitude and want to avoid unnecessary tax or investment risk."
+}

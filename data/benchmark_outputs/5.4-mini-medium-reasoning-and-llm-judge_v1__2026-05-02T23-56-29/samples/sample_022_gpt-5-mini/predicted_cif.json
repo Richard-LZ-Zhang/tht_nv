@@ -1,0 +1,208 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Richard",
+    "middle_names": null,
+    "last_name": "Morrison",
+    "known_as": "Rick",
+    "pronouns": null,
+    "date_of_birth": "1958",
+    "place_of_birth": null,
+    "nationality": "United States",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Evelyn",
+    "middle_names": null,
+    "last_name": "Morrison",
+    "known_as": "Eve",
+    "pronouns": null,
+    "date_of_birth": "1959",
+    "place_of_birth": null,
+    "nationality": "United States",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owns with mortgage",
+    "postcode": null,
+    "house_name_or_number": "412",
+    "street_name": "Maplewood Ave",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Cleveland",
+    "county": null,
+    "country": "United States",
+    "move_in_date": "1998",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former bank branch manager",
+    "employer": "Bank",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Left the bank in 2020."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former administrative assistant",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired earlier."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Social Security",
+      "amount": "$1,450",
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Social Security",
+      "amount": "$1,150",
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Workplace pension",
+      "amount": "$6,000",
+      "frequency": "yearly",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "$650",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax and insurance",
+        "amount": "$300",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Phone and internet",
+        "amount": "$100",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Gas and electric",
+        "amount": "$200",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Car insurance",
+        "amount": "$80",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Household essentials and other monthly spending",
+        "amount": "$1,200-$1,500",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "joint",
+      "plan_type": "Workplace pension",
+      "provider": null,
+      "value": "$6,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution pension pot",
+      "provider": null,
+      "value": "$24,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "DC pot may be with Nationwide but provider not confirmed; client has not started drawdown and prefers to leave it intact unless needed.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": null,
+      "value": "$3,200"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Controlled hypertension",
+    "state_of_health_explanation": "On medication.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mutual wills; everything to each other, then to the children if the survivor passes.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Evelyn is Rick's attorney and Rick is Evelyn's attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Osteoarthritis",
+    "state_of_health_explanation": "Managed condition; uses a cane for longer walks.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mutual wills; everything to each other, then to the children if the survivor passes.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Evelyn is Rick's attorney and Rick is Evelyn's attorney."
+  },
+  "objectives": "Maintain a stable monthly budget, avoid new long-term debt, keep a small emergency buffer for unexpected repairs or medical costs, and preserve the DC pot largely intact while staying liquid and low risk."
+}

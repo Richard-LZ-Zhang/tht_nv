@@ -1,0 +1,185 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Sophie",
+    "middle_names": null,
+    "last_name": "Marshall",
+    "known_as": "Sophie",
+    "pronouns": "she/her",
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": "Female",
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "sophie.marshall@brightlayer.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Mortgage",
+    "postcode": null,
+    "house_name_or_number": "12",
+    "street_name": "Clifton Hill",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Bristol",
+    "county": "Avon",
+    "country": "UK",
+    "move_in_date": "2016",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Oliver Marshall",
+      "date_of_birth": "2013-09-02",
+      "dependent_until": null
+    },
+    {
+      "name": "Maya Marshall",
+      "date_of_birth": "2016-03-21",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Employed full time",
+    "desired_retirement_age": null,
+    "occupation": "Senior Software Engineer",
+    "employer": "BrightLayer Software Ltd",
+    "employment_started": "2016-02",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Hybrid working pattern, remote three days a week. Annual gross salary £58,500. Average annual bonus about £4,200. Eligible for company stock options. Current pension contributions appear to be 5% employee and 5% employer, to be verified."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£58,500",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "£4,200",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "Main income is salary from BrightLayer Software Ltd. No freelance or other regular earned income mentioned. Eligible for stock options; vesting may provide irregular future value but no guaranteed income.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage payment",
+        "amount": "£1,150",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£160",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and broadband",
+        "amount": "£220",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution pension",
+      "provider": "Aviva / BrightLayer",
+      "value": "£42,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Main pension is a workplace defined contribution scheme via Aviva. Client reports no other pensions, no personal pension, and no SIPP. Client wants to increase contributions gradually and review fund choices for low-cost passive options.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£9,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "General investment account",
+      "provider": "Hargreaves Lansdown",
+      "value": "£6,800"
+    }
+  ],
+  "savings_and_investments_notes": "Nationwide cash ISA is preferred for emergency cash. Hargreaves Lansdown GIA is invested mostly in trackers/global tracker, some tech ETF and a little active funds. Client prefers simple, low-cost, low-carbon/ESG-tilted investments if possible and would like to keep accounts simple.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Basic will updated in 2020; leaves assets to the children. Sister named as guardian and executor.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build an emergency fund of about £12k-£15k; increase pension contributions gradually by around 2%; save for the children’s education (around £10k each); keep investments simple and low cost; consider low-carbon/ESG-tilted funds if suitable; review mortgage overpayment options with small regular overpayments such as £50-£100 per month; manage market volatility with a sensible cash buffer and conservative/growth split; keep the number of funds and accounts minimal."
+}

@@ -1,0 +1,172 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Emily",
+    "middle_names": "Rose",
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "Alan",
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned with mortgage",
+    "postcode": null,
+    "house_name_or_number": "18",
+    "street_name": "Arborview Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Boston",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Sofia",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Noah",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Development Director",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Partner in Commercial Litigation",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$145,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$210,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Average annual bonus",
+      "amount": "$35,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "Household income also includes occasional partner distributions and a year-end nonprofit bonus.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": []
+  },
+  "pensions": [],
+  "pensions_notes": "Both clients contribute enough to receive employer matches.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Joint brokerage account",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Emergency cash reserve",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 college plans",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": null,
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "College funding is already in place for both children. The couple is mindful of cash flow and market volatility given the scale of their investment assets.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Review retirement readiness, improve tax efficiency, confirm the children’s education funding, and update protection and estate planning after the home purchase."
+}

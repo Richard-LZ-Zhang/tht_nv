@@ -1,0 +1,188 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Hannah",
+    "middle_names": "Emily",
+    "last_name": "Marshall",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owner with a mortgage",
+    "postcode": "W1T 4TJ",
+    "house_name_or_number": "12",
+    "street_name": "Fitzroy Street",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "London",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Mid-sixties",
+    "occupation": "Senior Marketing Manager, Creative & Content",
+    "employer": "BrightWave Creative Ltd",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher-rate taxpayer sometimes",
+    "notes": "Works freelance on evenings/weekends; files self-assessment tax return; employer pension contribution estimated around 3% but not confirmed; workplace pension contributions appear to be on payroll, not salary sacrifice."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£62,000",
+      "frequency": "Yearly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Freelance income",
+      "amount": "£6,500",
+      "frequency": "Yearly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Freelance income is irregular and declared via self-assessment.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£320",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage payment",
+        "amount": "£1,250",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax and utilities",
+        "amount": "£280",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Aviva",
+      "value": "£28,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "Hargreaves Lansdown",
+      "value": "£42,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client pays about 5% into workplace pension and employer may contribute about 3%, but exact percentages need confirmation. Client also contributes irregularly to SIPP, about £200 to £300 monthly sometimes.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Fidelity",
+      "value": "£38,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "General Investment Account",
+      "provider": "AJ Bell",
+      "value": "£24,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Easy access savings",
+      "provider": "Nationwide",
+      "value": "£12,000"
+    }
+  ],
+  "savings_and_investments_notes": "Client may consider opening a LISA; prefers ethical/ESG-tilted investments. AJ Bell account holds direct equities and dividends are reinvested. Fidelity account is mainly funds. Existing total savings/investments discussed as about £145,000 including pensions.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Healthy; no ongoing medical conditions.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "Would like help arranging a simple will.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "None"
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Grow retirement savings tax-efficiently through SIPP and ISAs, build passive income, and buy a larger flat in about five years. Wants to manage market volatility, possibly increase pension contributions, keep emergency cash separate, explore LISA scenarios, and model deposit projection and retirement outcomes with ESG-tilted portfolios. Also wants support with will and power of attorney recommendations."
+}

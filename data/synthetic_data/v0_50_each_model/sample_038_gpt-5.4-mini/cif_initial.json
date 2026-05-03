@@ -1,0 +1,217 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Dan",
+    "pronouns": "",
+    "date_of_birth": "1991-06-18",
+    "place_of_birth": "Birmingham",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07718 452963",
+    "email_address": "daniel.hughes@example.co.uk"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Sophie",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1983-11-02",
+    "place_of_birth": "Leicester",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07946 381740",
+    "email_address": "sophie.hughes@example.co.uk"
+  },
+  "current_address": {
+    "ownership_status": "Mortgage",
+    "postcode": "CV4 8LB",
+    "house_name_or_number": "14",
+    "street_name": "Maple Close",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Coventry",
+    "county": "West Midlands",
+    "country": "UK",
+    "move_in_date": "2019-04-12",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Emily Hughes",
+      "date_of_birth": "2014-08-09",
+      "dependent_until": "2032-07-31"
+    },
+    {
+      "name": "Oliver Hughes",
+      "date_of_birth": "2017-03-21",
+      "dependent_until": "2035-07-31"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 12 34 56 C",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Production Engineer",
+    "employer": "Jaguar Land Rover",
+    "employment_started": "2018-09-03",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Works on process improvement and tooling reliability."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 65 43 21 D",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "66",
+    "occupation": "Quality Assurance Technician",
+    "employer": "Rolls-Royce",
+    "employment_started": "2012-05-14",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Shift-based role in manufacturing quality control."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Net salary",
+      "amount": "£3,250",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Net salary",
+      "amount": "£2,450",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Child Benefit",
+      "amount": "£150",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Both clients are in stable employment with predictable monthly income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£285",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Credit card minimum payment",
+        "amount": "£95",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage payment",
+        "amount": "£1,180",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£205",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Buildings and contents insurance",
+        "amount": "£32",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution",
+      "provider": "Aviva",
+      "value": "£34,800",
+      "policy_number": "AV-7742918"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace defined contribution",
+      "provider": "Legal & General",
+      "value": "£28,500",
+      "policy_number": "LG-5582041"
+    }
+  ],
+  "pensions_notes": "Both clients contribute via auto-enrolment and have maintained small but regular pension pots.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£9,600"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Easy-access savings account",
+      "provider": "Barclays",
+      "value": "£6,400"
+    }
+  ],
+  "savings_and_investments_notes": "Modest emergency fund and a small ISA for medium-term family expenses.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic mirror wills in place through a local solicitor.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic mirror wills in place through a local solicitor.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Review pensions and protection for the family, and ensure there is enough life cover to protect the mortgage and children if anything happens to either client. They would also like help planning for school and holiday costs while keeping a sensible emergency fund."
+}

@@ -1,0 +1,230 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Ava",
+    "middle_names": "L.",
+    "last_name": "Reynolds",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1992",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "ava.reynolds@gmail.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Mateo",
+    "middle_names": null,
+    "last_name": "Garcia",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1994",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "mateo.garcia@hotmail.com"
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "98109",
+    "house_name_or_number": "438",
+    "street_name": "Fairview Ave N",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Seattle",
+    "county": null,
+    "country": "USA",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Lucas",
+      "date_of_birth": "2018",
+      "dependent_until": null
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": "2021",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": null,
+    "occupation": "Senior Marketing Manager",
+    "employer": "Northlight Media Group",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Gross base salary is $125,000. Average performance bonus is about $18,000. Sometimes channels part of the bonus into retirement or a Roth account."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": null,
+    "occupation": "Lead Carpenter",
+    "employer": "Seaport Construction",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Gross base salary is $72,000. Seasonal overtime increases income some years. Captures employer 401(k) match."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$125,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Performance bonus",
+      "amount": "$18,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Average"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$72,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Overtime",
+      "amount": null,
+      "frequency": "Seasonal",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Airbnb spare room income",
+      "amount": "$6,000",
+      "frequency": "Annually",
+      "net_or_gross": "Net",
+      "timeframe": "Average"
+    }
+  ],
+  "incomes_notes": "Household gross income is approximately $125,000 + $72,000 before bonus and overtime. Airbnb income from renting a spare room averages about $6,000 net per year after fees.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car loan",
+        "amount": "$580",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "3 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage payment",
+        "amount": "$2,450",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Property taxes and insurance",
+        "amount": "$5,400",
+        "frequency": "Annually",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$78,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Fidelity",
+      "value": "$24,300",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "T. Rowe Price",
+      "value": "$36,200",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Vanguard Brokerage",
+      "value": "$92,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings emergency fund",
+      "provider": "Ally",
+      "value": "$28,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Vested RSUs",
+      "provider": "Northlight Equity Plan",
+      "value": "$34,000"
+    }
+  ],
+  "savings_and_investments_notes": "Taxable brokerage is mostly ETFs with some individual stocks. RSUs are vested and can be sold. Emergency fund is held in a liquid high-yield savings account.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will set up in 2022 and confirmed as up to date.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": null,
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Grow savings for the children’s education, plan for a vacation home in about 7 to 10 years, keep an emergency fund around 3 to 6 months of expenses, and create a tax-aware investment plan that reduces stress around market volatility and down payment timing."
+}

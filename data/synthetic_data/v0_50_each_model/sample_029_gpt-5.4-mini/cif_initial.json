@@ -1,0 +1,203 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Emily",
+    "middle_names": "Rose",
+    "last_name": "Hart",
+    "known_as": "Emily",
+    "pronouns": "she/her",
+    "date_of_birth": "1986-04-17",
+    "place_of_birth": "Chicago, Illinois",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "(312) 555-0148",
+    "email_address": "emily.hart@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renter",
+    "postcode": "60611",
+    "house_name_or_number": "Apartment 14B",
+    "street_name": "E Ontario St",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "Cook County",
+    "country": "USA",
+    "move_in_date": "2021-08-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Associate Attorney",
+    "employer": "Keller & Finch LLP",
+    "employment_started": "2016-09-12",
+    "highest_rate_of_tax_paid": "Federal 32% bracket",
+    "notes": "Works in commercial litigation. Eligible for annual bonus and 401(k) match."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$18,750",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "$32,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "typical"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "$450",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "estimated"
+    }
+  ],
+  "incomes_notes": "Income reflects a partner-track legal role and a modest taxable investment portfolio.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Student loan",
+        "amount": "$780",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$3,250",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and internet",
+        "amount": "$310",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$186,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "$74,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Charles Schwab",
+      "value": "$41,200",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Contributions are made monthly through payroll to the 401(k); IRAs are funded annually.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings",
+      "provider": "Ally Bank",
+      "value": "$38,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Fidelity",
+      "value": "$96,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings",
+      "provider": "Marcus by Goldman Sachs",
+      "value": "$24,000"
+    }
+  ],
+  "savings_and_investments_notes": "Client has a comfortable liquid reserve and a diversified long-term investment portfolio.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No known chronic conditions; exercises regularly and reports no current concerns.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will completed in 2023 and stored with attorney.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Health care proxy and durable power of attorney named to a sibling."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Wants to confirm retirement readiness, optimize 401(k) and IRA contributions, and build a plan for buying a home within the next 2-3 years."
+}

@@ -1,0 +1,227 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Claire",
+    "middle_names": "E.",
+    "last_name": "Harrison",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "18 March 1975",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Daniel",
+    "middle_names": "R.",
+    "last_name": "Brooks",
+    "known_as": "Dan",
+    "pronouns": "",
+    "date_of_birth": "2 November 1973",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned with mortgage",
+    "postcode": "",
+    "house_name_or_number": "18",
+    "street_name": "Ravenscourt Avenue",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "",
+    "move_in_date": "2010",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Emily",
+      "date_of_birth": "2010",
+      "dependent_until": ""
+    },
+    {
+      "name": "Oliver",
+      "date_of_birth": "2013",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Employed full time",
+    "desired_retirement_age": "65",
+    "occupation": "Head of Community Programmes",
+    "employer": "GreenFuture Charity",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher rate marginally",
+    "notes": "Salary £58,500 gross per year. Still contributing to active workplace pension via employer. Prefers ESG-aware investments, especially for pension."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "65-66",
+    "occupation": "Creative Director",
+    "employer": "Freelance / self-employed",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Usually basic rate; some years higher depending on projects",
+    "notes": "Average income about £48,000 gross per year. Freelance income varies year to year."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment income",
+      "amount": "£58,500",
+      "frequency": "Yearly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Self-employed income",
+      "amount": "£48,000",
+      "frequency": "Yearly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Holiday-let income",
+      "amount": "£6,000",
+      "frequency": "Yearly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Holiday-let income is variable and can be higher in strong seasons (sometimes around £7,000), but £6,000 net yearly was agreed as the conservative estimate. Income is declared for tax.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car loan",
+        "amount": "£420",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "2 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "£1,750",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "18 years remaining"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax and utilities",
+        "amount": "£450",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension (DC)",
+      "provider": "SocialImpact",
+      "value": "£220,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "Horizon SIPP",
+      "value": "£95,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace pension",
+      "provider": "CreativeWorks",
+      "value": "£120,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SIPP",
+      "provider": "Metro SIPP",
+      "value": "£60,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "No DB pensions and no annuities. Policy numbers not available on call. Claire's SocialImpact workplace pension is active and currently contributed to via work. Claire's Horizon SIPP is a personal SIPP funded from old employer transfers. Dan's CreativeWorks scheme is not currently being paid into regularly; Metro SIPP receives occasional self-employed contributions. Clients are interested in consolidation if it reduces charges/complexity without losing valuable guarantees, protected benefits, or employer-related benefits. Total pensions discussed approximately £495,000 combined.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Instant access savings",
+      "provider": "",
+      "value": "£30,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "",
+      "value": "£180,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": "£25,000"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "General investment account",
+      "provider": "",
+      "value": "£45,000"
+    }
+  ],
+  "savings_and_investments_notes": "Clients describe £30,000 as emergency savings covering roughly 3-4 months of expenses. Combined liquid investments excluding pensions are approximately £280,000. Preferences include straightforward funds, possible property exposure via REITs, no crypto or high leverage, and ESG-aware/sustainable options where possible. They want a mix of growth and income, with interest in increasing passive income through dividends or stable income funds.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Has a will in place with the same solicitor as client 2.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Otherwise fit",
+    "state_of_health_explanation": "Occasional back strain; nothing chronic or serious.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Has a will in place with the same solicitor as client 1.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Preserve capital and maintain lifestyle in retirement; fund children's university costs for Emily and Oliver (rough target £30,000-£40,000 each, with Emily the nearer-term need); explore tax-efficient pension consolidation to reduce charges and administration while checking for any lost guarantees/benefits; increase passive income through more reliable income-focused investments and/or improved holiday-let returns; remain tax efficient; simplify arrangements; manage market-volatility concerns with some capital protection but still growth. Overall risk preference discussed as cautious to balanced / moderate. Also interested in retirement income modelling, state pension forecasts, ESG-aware investment options, review of life cover, advice on putting powers of attorney in place, and leaving some legacy to children and possibly a small charitable gift."
+}

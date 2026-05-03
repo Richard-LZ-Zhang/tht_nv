@@ -1,0 +1,217 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "James",
+    "last_name": "Harrington",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1991-04-18",
+    "place_of_birth": "London",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07956 248731",
+    "email_address": "daniel.harrington@example.co.uk"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Sophie",
+    "middle_names": "Louise",
+    "last_name": "Harrington",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1986-09-03",
+    "place_of_birth": "Manchester",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07741 905664",
+    "email_address": "sophie.harrington@example.co.uk"
+  },
+  "current_address": {
+    "ownership_status": "Owned mortgage-free",
+    "postcode": "SW6 4PH",
+    "house_name_or_number": "24",
+    "street_name": "Ellerby Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "2019-08-12",
+    "previous_addresses": "Former rental in Islington; prior flat in Clapham"
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "AB123456C",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "60",
+    "occupation": "Senior Associate Solicitor",
+    "employer": "Mason & Vale LLP",
+    "employment_started": "2017-10-02",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Specialises in corporate and commercial work."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ654321D",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "58",
+    "occupation": "Operations Manager",
+    "employer": "Harbour House Hotels Ltd",
+    "employment_started": "2020-03-16",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Hospitality sector; manages a boutique hotel portfolio."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£145,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£68,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends",
+      "amount": "£12,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "£2,950",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Rental income relates to a London flat held in joint names.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage",
+        "amount": "£1,480",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£248",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Buildings and contents insurance",
+        "amount": "£92",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution workplace pension",
+      "provider": "Aviva",
+      "value": "£685,000",
+      "policy_number": "AV-492817"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined contribution workplace pension",
+      "provider": "Legal & General",
+      "value": "£238,000",
+      "policy_number": "LG-771204"
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Self-invested personal pension (SIPP)",
+      "provider": "AJ Bell",
+      "value": "£410,000",
+      "policy_number": "SIPP-330915"
+    }
+  ],
+  "pensions_notes": "Both clients also have old workplace pension pots consolidated into SIPPs.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "£325,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General investment account",
+      "provider": "Interactive Investor",
+      "value": "£540,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Barclays",
+      "value": "£180,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Second residential property",
+      "provider": "Private ownership",
+      "value": "£1,150,000"
+    }
+  ],
+  "savings_and_investments_notes": "Portfolio includes UK equities, global funds and two investment properties; figures are approximate market values.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Single will in place; reviewed in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each client has named the other as attorney for property and financial affairs."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror will in place with residual estate to spouse.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each client has named the other as attorney for health and welfare."
+  },
+  "objectives": "Review retirement planning and confirm the family’s long-term cashflow position. They would also like to improve tax efficiency across pensions, ISAs and investment properties while keeping sufficient accessible cash for future property purchases."
+}

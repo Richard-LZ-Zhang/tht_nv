@@ -1,0 +1,229 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "Alan",
+    "last_name": "Hughes",
+    "known_as": "Dave",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Laura",
+    "middle_names": "Anne",
+    "last_name": "Hughes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Own outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": "Back Bay",
+    "address_line_4": null,
+    "town_city": "Boston",
+    "county": null,
+    "country": "USA",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Emily",
+      "date_of_birth": null,
+      "dependent_until": "Several more years"
+    },
+    {
+      "name": "Benjamin",
+      "date_of_birth": null,
+      "dependent_until": "Several more years"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "65-67",
+    "occupation": "Partner, Corporate Law",
+    "employer": "Mason & Reed LLP",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Gross salary $285,000 plus a typical annual profit share of $95,000."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "65-67",
+    "occupation": "Managing Director, Private Wealth",
+    "employer": "North Shore Bank",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Gross salary $210,000 plus an average bonus of $60,000."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$285,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual profit share",
+      "amount": "$95,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "typical"
+    },
+    {
+      "owner": "client2",
+      "name": "Base salary",
+      "amount": "$210,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Annual bonus",
+      "amount": "$60,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "University tuition loan",
+        "amount": "$650",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "temporary"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes",
+        "amount": "$1,850",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Maintenance and utilities",
+        "amount": "$1,400",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": null,
+      "value": "$1.25 million",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": null,
+      "value": "$420,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": null,
+      "value": "$760,000",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Roth IRA",
+      "provider": null,
+      "value": "$180,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage account",
+      "provider": null,
+      "value": "$540,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "US savings bonds",
+      "provider": null,
+      "value": "$75,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "529 college plan",
+      "provider": null,
+      "value": "$118,000"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Power of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Power of attorney in place."
+  },
+  "objectives": "Retire comfortably between ages 65 and 67, preserve their current lifestyle, fund both children through college, and keep drawdown, tax, and protection planning on track."
+}

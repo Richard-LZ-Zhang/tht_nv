@@ -1,0 +1,201 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Laura",
+    "middle_names": "",
+    "last_name": "Kendrick",
+    "known_as": "Laura",
+    "pronouns": "",
+    "date_of_birth": "12 July 1988",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "M20",
+    "house_name_or_number": "14",
+    "street_name": "Cromwell Avenue",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Manchester",
+    "county": "",
+    "country": "",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Oliver Kendrick",
+      "date_of_birth": "22 March 2014",
+      "dependent_until": ""
+    },
+    {
+      "name": "Maya Kendrick",
+      "date_of_birth": "5 November 2017",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "AB123456C",
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Police Sergeant",
+    "employer": "Greater Manchester Police",
+    "employment_started": "2010",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Frontline role. Variable overtime once or twice a month but not guaranteed. No imminent promotion or major pay change expected."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment income",
+      "amount": "£38,400",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Employment income (take-home)",
+      "amount": "£2,450",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Child Benefit",
+      "amount": "£1,920",
+      "frequency": "annual",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Core income for modelling is salary plus child benefit. Overtime is variable and should not be relied upon; client may save some overtime when received.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£270",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage (capital and interest)",
+        "amount": "£820",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax and utilities",
+        "amount": "£320",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined Contribution workplace pension",
+      "provider": "Aviva",
+      "value": "£24,600",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Police pension scheme / defined benefit with final salary elements",
+      "provider": "Police Pension Scheme",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Aviva valuation checked last month. Contributions are mainly via auto-enrolment, with occasional payroll AVCs of around £100 when affordable. Aviva fund appears to be the default lifestyle/mixed fund. Client is considering additional pension contributions of around £50-£100 per month but is torn between increasing pension now and building emergency savings first. No other pension pots disclosed.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings / emergency fund",
+      "provider": "Instant access savings account",
+      "value": "£6,200"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "£4,800"
+    }
+  ],
+  "savings_and_investments_notes": "Cash savings are held in an instant access account. HL ISA is invested in a mix of funds, including trackers and some active funds, with mostly global exposure. Contributions to the ISA are occasional rather than monthly. Client is concerned about market volatility, prefers lower-risk positioning within the ISA rather than moving fully to cash, and leans toward low-cost trackers over higher-fee active funds. No other savings or investment accounts disclosed.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "General health good; family generally healthy with no specific issues raised.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care concerns mentioned.",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place naming sister Claire as guardian for the children; Claire is also next of kin.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Provide stable finances for the children; build emergency fund to 3-6 months of essential spending, with a preference to reach around 6 months; gradually increase pension contributions; get advice on whether to prioritise emergency savings versus extra pension contributions now; review and potentially rebalance the Hargreaves Lansdown Stocks & Shares ISA toward a more cautious/lower-risk allocation rather than moving fully to cash; receive life cover advice to protect the mortgage and children; receive information on setting up a lasting power of attorney; and have ongoing review/check-in support to reduce anxiety about market volatility."
+}

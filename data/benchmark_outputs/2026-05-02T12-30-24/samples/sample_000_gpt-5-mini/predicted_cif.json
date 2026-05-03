@@ -1,0 +1,184 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Alan",
+    "middle_names": null,
+    "last_name": "Turner",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "15/06/1958",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Margaret",
+    "middle_names": null,
+    "last_name": "Turner",
+    "known_as": "Maggie",
+    "pronouns": null,
+    "date_of_birth": "22/03/1959",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": "12",
+    "street_name": "Victoria Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Leeds",
+    "county": null,
+    "country": null,
+    "move_in_date": "1998",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "State pension and small occupational pension. Married since 1982."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "State pension only mentioned. Married since 1982."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "£790",
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "£790",
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Occupational pension",
+      "amount": "£320",
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Total household income discussed as about £1,900 per month.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£160",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and water",
+        "amount": "£210",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Groceries and household spending",
+        "amount": "£350",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "TV and broadband",
+        "amount": "£30",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution pension",
+      "provider": "Aviva",
+      "value": "£12,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Aviva pot described as standard DC, invested in a balanced fund, untouched, no known guarantees.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": null,
+      "value": "£4,800"
+    }
+  ],
+  "savings_and_investments_notes": "Small amount of cash in bank mentioned but not quantified; no other investments or stocks.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Managed hypertension; on medication; blood pressure under control; no serious events or hospital admissions in last five years.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills made some years ago with solicitor; residuary estate believed to be split equally.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Knee arthritis; uses a walking stick outdoors; trying physiotherapy; no surgeries yet.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills made some years ago with solicitor; residuary estate believed to be split equally.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Maintain day-to-day income, ensure bills are covered, preserve capital and keep investments low risk, keep an emergency buffer, leave something to adult children, consider modest income protection/cover for bills if one of them becomes ill, explore lower-risk treatment of the Aviva pension, possible whole-of-life cover for funeral costs, and possibly downsizing in the future."
+}

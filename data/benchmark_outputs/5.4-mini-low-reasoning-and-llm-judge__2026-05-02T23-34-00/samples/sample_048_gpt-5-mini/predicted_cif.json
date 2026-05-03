@@ -1,0 +1,196 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Sophie",
+    "middle_names": null,
+    "last_name": "Harris",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "15 March 1978",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "sophieharris3@gmail.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Privately rented",
+    "postcode": "BS5 7XY",
+    "house_name_or_number": "12",
+    "street_name": "Mendip Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Bristol",
+    "county": null,
+    "country": null,
+    "move_in_date": "September 2021",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Oliver Harris",
+      "date_of_birth": "02/06/2014",
+      "dependent_until": null
+    },
+    {
+      "name": "Lily Harris",
+      "date_of_birth": "20/11/2018",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "HGV driver",
+    "employer": "Swift Logistics Ltd",
+    "employment_started": "April 2015",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Take-home pay about £2,150 per month. Child benefit about £110 per month. Statutory sick pay only. No union."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Net salary",
+      "amount": "£2,150",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child benefit",
+      "amount": "£110",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Total monthly income stated by client as about £2,260.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£200",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Credit card balance",
+        "amount": "£300",
+        "frequency": "Sometimes",
+        "priority": null,
+        "timeframe": "Outstanding balance"
+      },
+      {
+        "owner": "client1",
+        "name": "Overdraft",
+        "amount": "£700",
+        "frequency": "Limit",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£950",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax and utilities",
+        "amount": "£280",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Estimate"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Aviva",
+      "value": "£8,500",
+      "policy_number": "WP-AV-08912"
+    }
+  ],
+  "pensions_notes": "Auto-enrolment workplace pension. Client unsure of fund choices and whether to transfer. No additional personal contributions.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Lloyds",
+      "value": "£1,200"
+    }
+  ],
+  "savings_and_investments_notes": "Cash ISA is in sole name and accessible without penalty. Client also mentioned preference not to lock money away completely.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally fine, occasional back ache from driving. Couple of physio sessions in the last five years.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will in place; client would like help with a basic will and guardianship planning for children.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build a small emergency fund; reduce reliance on credit/overdrafts; obtain basic protection for the children if unable to work or if she dies; stabilise the monthly budget; possibly save for occasional family breaks; consider whether moving to a cheaper rental would improve cashflow; review Aviva pension charges/fund choices and whether transfer is sensible; set up beneficiaries/guardianship planning; receive quotes by email for term life and income protection."
+}

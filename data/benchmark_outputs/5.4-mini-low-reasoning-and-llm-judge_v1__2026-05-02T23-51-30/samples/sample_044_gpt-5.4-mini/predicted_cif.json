@@ -1,0 +1,268 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": null,
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Lauren",
+    "middle_names": null,
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Cleveland Heights",
+    "county": null,
+    "country": "United States",
+    "move_in_date": "2012",
+    "previous_addresses": "No other addresses provided."
+  },
+  "dependants": [
+    {
+      "name": "Emily",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Jack",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "62 to 65",
+    "occupation": "Director of Manufacturing Engineering",
+    "employer": "Great Lakes Precision Systems",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Annual bonus; variable but typically paid."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "62 to 65",
+    "occupation": "Boutique interior designer",
+    "employer": "Own studio",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Variable income; mostly self-run with occasional contractors."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": null,
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": null,
+      "frequency": "Annual",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Self-employed business income",
+      "amount": null,
+      "frequency": "Variable",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "£18,000-£24,000",
+      "frequency": "Annual",
+      "net_or_gross": "Net",
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Dividend and interest income",
+      "amount": null,
+      "frequency": "Variable",
+      "net_or_gross": null,
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Household income includes salary, bonus, business income, rental income, dividends and interest.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage interest on lake house",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax and maintenance for primary residence",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Upkeep/maintenance for vacation home",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "General property upkeep on holdings",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401k",
+      "provider": "Fidelity",
+      "value": "£1,200,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Rollover IRA",
+      "provider": "Charles Schwab",
+      "value": "£470,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SEP IRA",
+      "provider": "Fidelity",
+      "value": "£310,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "No pensions currently in payment; no defined benefit pensions mentioned.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage portfolio",
+      "provider": null,
+      "value": "£2,500,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Municipal bond ladder",
+      "provider": null,
+      "value": "£600,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash reserves",
+      "provider": null,
+      "value": "£250,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 plans",
+      "provider": null,
+      "value": "£260,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment property 1",
+      "provider": null,
+      "value": "£350,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment property 2",
+      "provider": null,
+      "value": "£400,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment property 3",
+      "provider": null,
+      "value": "£220,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Lakefront vacation home",
+      "provider": null,
+      "value": "£775,000"
+    }
+  ],
+  "savings_and_investments_notes": "Amounts are approximate. Primary residence is owned outright but no value was given.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Updated will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse and backup named in documents."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No significant health issues disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Updated will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse and backup named in documents."
+  },
+  "objectives": "Retire comfortably around age 62 to 65, preserve lifestyle, support the children with college and some help beyond that, improve tax efficiency, organize estate planning, understand how much can be spent, and determine an appropriate balance between safer assets and growth assets."
+}

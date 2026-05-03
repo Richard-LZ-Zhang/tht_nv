@@ -1,0 +1,176 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Ethan",
+    "middle_names": "James",
+    "last_name": "Walker",
+    "known_as": "Ethan",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": "Portland, Oregon",
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": "Apt 5B",
+    "street_name": "SE Division St",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Portland",
+    "county": "Oregon",
+    "country": "USA",
+    "move_in_date": "August 2023",
+    "previous_addresses": "Moved here from another place in town; no further history provided."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Employed full time",
+    "desired_retirement_age": "67",
+    "occupation": "Mechanical engineer",
+    "employer": "Cascade Precision Manufacturing, Inc.",
+    "employment_started": "June 2021",
+    "highest_rate_of_tax_paid": "22% federal",
+    "notes": "Gross annual salary $92,000. Employer 401(k) match mentioned at about $3,200 per year. Paid biweekly."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Gross salary",
+      "amount": "$92,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Employer 401(k) match",
+      "amount": "$3,200",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "No other income, side hustle, freelance work, rent, or other regular income mentioned.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Student loan repayment",
+        "amount": "$285",
+        "frequency": "Monthly",
+        "priority": "Regular debt repayment",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,650",
+        "frequency": "Monthly",
+        "priority": "Essential housing cost",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Renter's insurance",
+        "amount": "$18",
+        "frequency": "Monthly",
+        "priority": "Protection / housing-related",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$34,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "$6,800",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client contributes 8% of salary to the Fidelity 401(k). Investment choice mostly default/target-date fund, with some total market fund exposure unsure. Client contributes to Roth IRA sporadically.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings account",
+      "provider": "Ally Bank",
+      "value": "$12,400"
+    }
+  ],
+  "savings_and_investments_notes": "Mainly emergency fund, also intended to support a first-home deposit. Client saves a few hundred after payday, not always the same amount. No other meaningful assets mentioned; crypto was sold and no joint accounts noted.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Pretty good, no major issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will currently in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No power of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build a larger emergency fund, increase retirement contributions, and save for a first home in Portland or nearby. Client wants a clearer system, automation for savings, and a balanced plan between house deposit and retirement."
+}

@@ -1,0 +1,189 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Eleanor",
+    "middle_names": "M.",
+    "last_name": "Garcia",
+    "known_as": "Eleanor",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "503 555 0172",
+    "email_address": "eleanor.garcia@gmail.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owner with a mortgage",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Portland",
+    "county": "",
+    "country": "USA",
+    "move_in_date": "2016",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Oregon resident",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "Mid-60s (flexible)",
+    "occupation": "Development Director",
+    "employer": "Northwest Community Health Foundation",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Current employer plan is a Vanguard 403(b) through payroll. Client files as single and makes quarterly estimated tax payments for consulting income with support from an accountant. Possible small annual increase/bonus."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$108,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Speaking and consulting income",
+      "amount": "$6,500",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income (taxable brokerage)",
+      "amount": "$2,400",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Client saves roughly 10–15% of income, tries to max 403(b) contributions through payroll, and contributes to Roth IRA when able. Consulting income is handled with quarterly estimated tax payments.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Mortgage payment",
+        "amount": "$2,150",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property taxes and homeowners insurance",
+        "amount": "$6,200",
+        "frequency": "Annual",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "403(b)",
+      "provider": "Vanguard",
+      "value": "$245,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$84,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Charles Schwab",
+      "value": "$68,200",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Vanguard 403(b) is the current employer plan through Northwest Community Health Foundation payroll. Fidelity 401(k) is from a previous employer and appears eligible for rollover. Client wants to keep Roth assets as Roth and prefers to keep the Roth IRA at Schwab. Client is interested in a phased quarterly rollover rather than moving everything at once due to market volatility concerns.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage",
+      "provider": "Vanguard",
+      "value": "$135,400"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings / emergency fund",
+      "provider": "Ally",
+      "value": "$28,000"
+    }
+  ],
+  "savings_and_investments_notes": "Taxable Vanguard brokerage is mostly long-term holdings with some dividend-paying stocks/funds; client has not actively used tax-loss harvesting. Emergency fund at Ally is to remain untouched except for major events. Client is open to tax-efficient ETFs, municipal bonds, ESG options, and tax-aware asset location changes, but is concerned about triggering taxable events.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "No long-term care insurance currently.",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will executed in 2019.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Maria Lopez (sister)"
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Preserve and grow retirement assets, reduce taxable drag, and consolidate accounts where sensible. Interested in sustainable/ESG investing with a social impact tilt toward healthcare access and community programs, and in philanthropy planning including possible donor-advised fund and tax-efficient gifting. Concerned about market volatility and sequence-of-returns risk, so prefers a phased quarterly rollover/timing approach rather than a lump-sum move. Wants tax-aware recommendations, including asset location, tax-efficient funds/ETFs, and modelling retirement income at roughly 70–80% of current income with Social Security included."
+}

@@ -1,0 +1,203 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Ethan",
+    "middle_names": "Michael",
+    "last_name": "Garcia",
+    "known_as": "Ethan",
+    "pronouns": "he/him",
+    "date_of_birth": "1994-07-15",
+    "place_of_birth": "San Jose, CA",
+    "nationality": "United States",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "+1 415-555-0184",
+    "email_address": "ethan.garcia@example.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned (primary residence)",
+    "postcode": "94107",
+    "house_name_or_number": "208",
+    "street_name": "7th Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Francisco",
+    "county": "San Francisco County",
+    "country": "United States",
+    "move_in_date": "2021-09-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "XXX-XX-1234",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "60",
+    "occupation": "Senior Manufacturing Engineer",
+    "employer": "AeroTech Manufacturing Inc.",
+    "employment_started": "2018-06-04",
+    "highest_rate_of_tax_paid": "37%",
+    "notes": "Leads process engineering for composite components."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$220,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income (2 investment properties)",
+      "amount": "$4,500",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend & investment income",
+      "amount": "$28,000",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Primary income from engineering salary; additional rental and investment income forming significant portion of cashflow.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Mortgage - Investment Property 1",
+        "amount": "$2,100",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Mortgage - Investment Property 2",
+        "amount": "$1,850",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Primary residence property tax & utilities",
+        "amount": "$1,150",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$250,000",
+      "policy_number": "F-401-98765"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "$85,000",
+      "policy_number": "V-RIRA-3321"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Previous employer 401(k)",
+      "provider": "Charles Schwab",
+      "value": "$120,000",
+      "policy_number": "CS-401-2233"
+    }
+  ],
+  "pensions_notes": "Aggressively invested; client intends to continue contributions and rollover where advantageous.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Brokerage - equities & ETFs",
+      "provider": "Morgan Stanley",
+      "value": "$1,200,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings",
+      "provider": "Ally Bank",
+      "value": "$150,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Trust - family",
+      "provider": "Private Trustee Services",
+      "value": "$900,000"
+    }
+  ],
+  "savings_and_investments_notes": "Diversified portfolio including US equities, international ETFs and alternative allocations.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will and beneficiary designations up to date; working with attorney for trust documents.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Mother - Maria Garcia, +1 213-555-0122"
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve and grow capital while increasing tax-efficient retirement provisions; purchase additional income-producing property within 24 months and implement estate planning to pass assets to family trust."
+}

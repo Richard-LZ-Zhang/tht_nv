@@ -1,0 +1,203 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Andrew",
+    "middle_names": "",
+    "last_name": "Hargreaves",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "15 June 1976",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Catherine",
+    "middle_names": "Louise",
+    "last_name": "Brookes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "8 February 1974",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owner occupier (also own additional rented property)",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "Mayfair",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "Greater London",
+    "country": "United Kingdom",
+    "move_in_date": "around 10 years ago",
+    "previous_addresses": "Previously lived in a suburb before moving into town."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United Kingdom",
+    "resident_for_tax": "United Kingdom",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Engineering Director",
+    "employer": "Thames Mechanical Systems Ltd",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Leads R&D and manufacturing operations. Still contributing to Aviva pension via employer contributions and salary sacrifice. Also receives LTIP/options with vesting over 3-5 years and has some related business shareholdings/directorships. Would like phased retirement and possible consultancy work after retirement."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United Kingdom",
+    "resident_for_tax": "United Kingdom",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "63",
+    "occupation": "Senior Policy Adviser",
+    "employer": "Ministry of Defence",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Active member of the Civil Service pension scheme and still accruing benefits. Would like to reduce hours/step back around retirement."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£145,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus and LTIP",
+      "amount": "£45,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "variable/ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£82,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from countryside property",
+      "amount": "£28,000",
+      "frequency": "annual",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "No other regular income. Private equity distributions are irregular; possible distribution next year of around £50,000-£100,000 but uncertain. Clients indicated current target retirement income of roughly £80,000-£100,000 net per year between them.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage on countryside property",
+        "amount": "£2,150",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing (fixed for 2 years, then variable unless remortgaged)"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Service charge on Mayfair flat",
+        "amount": "£420",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing (can vary/increase annually)"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution",
+      "provider": "Aviva",
+      "value": "£420,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Deferred final salary / defined benefit",
+      "provider": "Previous employer scheme",
+      "value": "£360,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit",
+      "provider": "Civil Service Pension",
+      "value": "£610,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Andrew is still contributing to the Aviva DC pot via employer contributions and salary sacrifice. Andrew's deferred final salary scheme normal pension age is believed to be 65. Catherine's Civil Service pension is active and still accruing. Catherine currently prefers to keep the DB pension for secure income; Andrew wants modelling on DB transfer versus retaining benefits. No previous pension lump sums taken and no protected pension status known.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "ISA and general investment account portfolio",
+      "provider": "Multiple platforms including Hargreaves Lansdown",
+      "value": "£1,250,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Private equity and venture investments",
+      "provider": "",
+      "value": "£480,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings / accessible cash",
+      "provider": "Savings accounts",
+      "value": "£150,000"
+    }
+  ],
+  "savings_and_investments_notes": "Investment portfolio held jointly across ISA and general brokerage accounts. Andrew's private equity/venture holdings are largely illiquid, with mixed liquidity windows and quarterly NAVs. Some cash was moved out of markets last year and now forms part of the £150,000 cash balance. Clients also own the Mayfair flat (current residence; rough estimate discussed at around £3-4 million, subject to valuation) and a countryside property currently rented out; they may consider downsizing/selling the Mayfair flat in future to release liquidity and simplify estate planning.",
+  "health_client_1": {
+    "current_state_of_health": "No long term health issues",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place and updated a few years ago. Believed to be fairly straightforward, possibly with some IHT clauses; to be reviewed.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Catherine is primary attorney; deputies also named."
+  },
+  "health_client_2": {
+    "current_state_of_health": "No long term health issues",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place and updated a few years ago. Believed to be fairly straightforward, possibly with some IHT clauses; to be reviewed.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Andrew is primary attorney; deputies also named."
+  },
+  "objectives": "Preserve capital while generating tax-efficient retirement income; plan for retirement at around age 65 for Andrew and 63 for Catherine, with flexibility to transition to part-time work. Review pension options, including modelling Andrew's deferred DB transfer versus retaining benefits and Catherine's DB income options. Mitigate inheritance tax and improve succession planning for children, business-related holdings and properties. Address concerns about market volatility with downside protection and appropriate asset allocation. Consider future downsizing/sale of the Mayfair flat to free liquidity and simplify estate planning. Maintain flexibility and avoid irreversible tax decisions where possible. Review LTIP vesting/tax smoothing and deployment of cash balances."
+}

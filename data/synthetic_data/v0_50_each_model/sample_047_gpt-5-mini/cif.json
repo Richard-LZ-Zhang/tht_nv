@@ -1,0 +1,223 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Alan",
+    "middle_names": null,
+    "last_name": "Whitmore",
+    "known_as": "Alan",
+    "pronouns": null,
+    "date_of_birth": "1958-04-12",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Margaret",
+    "middle_names": null,
+    "last_name": "Whitmore",
+    "known_as": "Maggie",
+    "pronouns": null,
+    "date_of_birth": "1959-09-30",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned - main residence and two buy-to-let properties",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Bournemouth",
+    "county": "Dorset",
+    "country": "UK",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Edward",
+      "date_of_birth": null,
+      "dependent_until": "2026-07-01"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired - former hotel proprietor",
+    "desired_retirement_age": null,
+    "occupation": "Former hotel proprietor",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired; retains some consultancy work for local hospitality businesses."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired - former university lecturer",
+    "desired_retirement_age": null,
+    "occupation": "Former university lecturer",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired; receives guaranteed defined benefit university pension; occasional guest lectures possible."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Hospitality pension (SIPP drawdown)",
+      "amount": "£38,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "University defined benefit pension",
+      "amount": "£46,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income (two buy-to-let properties)",
+      "amount": "£28,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Investment dividends",
+      "amount": "£12,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Multiple income streams: SIPP drawdown, defined benefit university pension, rental income from two buy-to-lets and investment dividends. Plan to manage withdrawals to remain tax efficient.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Remortgage on holiday home (interest only)",
+        "amount": "£1,250",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax & utilities (main residence)",
+        "amount": "£420",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Maintenance & insurance (properties)",
+        "amount": "£1,100",
+        "frequency": "annually",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution - SIPP",
+      "provider": null,
+      "value": "£420,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit - final salary",
+      "provider": null,
+      "value": "£620,000",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Additional personal pensions",
+      "provider": null,
+      "value": "£185,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Significant pension assets. Client2 receives a guaranteed DB pension; Client1 is in SIPP drawdown. Consideration needed for tax and estate implications of further withdrawals.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Vanguard",
+      "value": "£360,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General investment account",
+      "provider": "Fidelity",
+      "value": "£540,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": null,
+      "value": "£48,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Property assets (estimated market value)",
+      "provider": null,
+      "value": "£1,250,000"
+    }
+  ],
+  "savings_and_investments_notes": "High net worth household with diversified financial assets and multiple properties. Consider estate planning, IHT mitigation and tax-efficient withdrawal strategies.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major conditions; mobility good. Annual GP check-ups.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place; solicitor: Barnes & Co",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Joint lasting power of attorney with spouse; registered with the Office of the Public Guardian"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Managed mild hypertension; stable on medication.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place; solicitor: Barnes & Co",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Joint lasting power of attorney with spouse; registered with the Office of the Public Guardian"
+  },
+  "objectives": "Preserve capital; generate a sustainable retirement income; reduce inheritance tax exposure and formalise estate planning. Review and consider consolidation of the property portfolio and tax-efficient transfers to beneficiaries. Client concern: anxious about market volatility affecting planned withdrawals; consider strategies to protect income and capital while meeting legacy objectives."
+}

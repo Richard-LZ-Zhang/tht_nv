@@ -1,0 +1,216 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "Alan",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1963-09-14",
+    "place_of_birth": "Liverpool",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07123 456789",
+    "email_address": "david.hughes@example.co.uk"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Helen",
+    "middle_names": "Jane",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1965-02-28",
+    "place_of_birth": "Manchester",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07123 987654",
+    "email_address": "helen.hughes@example.co.uk"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "CH61 0AB",
+    "house_name_or_number": "42",
+    "street_name": "Meols Drive",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Wirral",
+    "county": "Merseyside",
+    "country": "UK",
+    "move_in_date": "2004-06-18",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 12 34 56 C",
+    "employment_status": "Retired",
+    "desired_retirement_age": "60",
+    "occupation": "Former Police Inspector",
+    "employer": "Merseyside Police",
+    "employment_started": "1985-09-02",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Retired from full-time service in 2023; now receives police pension."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 65 43 21 D",
+    "employment_status": "Retired",
+    "desired_retirement_age": "60",
+    "occupation": "Former Primary School Teacher",
+    "employer": "Liverpool City Council",
+    "employment_started": "1987-01-05",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Retired in 2022 and receives teacher's pension."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Police pension",
+      "amount": "£2,850",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Teacher pension",
+      "amount": "£1,650",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Defined contribution drawdown",
+      "amount": "£9,600",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Both clients are fully retired; income is primarily from pensions and modest investment withdrawals.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£420",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "remaining 18 months"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£238",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Buildings and contents insurance",
+        "amount": "£54",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit police pension",
+      "provider": "Merseyside Police Pension Scheme",
+      "value": "£620,000",
+      "policy_number": "PPS-448271"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit teacher pension",
+      "provider": "Teachers' Pension Scheme",
+      "value": "£410,000",
+      "policy_number": "TPS-772184"
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP",
+      "provider": "AJ Bell",
+      "value": "£185,000",
+      "policy_number": "SIPP-901144"
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Former employer AVC",
+      "provider": "Royal London",
+      "value": "£68,500",
+      "policy_number": "AVC-330812"
+    }
+  ],
+  "pensions_notes": "Planning to consolidate retirement income and review withdrawal rates over the next 12 months.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Barclays",
+      "value": "£48,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and Shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "£126,500"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Premium Bonds",
+      "provider": "NS&I",
+      "value": "£35,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General investment account",
+      "provider": "Fidelity",
+      "value": "£82,000"
+    }
+  ],
+  "savings_and_investments_notes": "Comfortable liquidity for travel and occasional help for adult children.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally fit and active; mild hypertension controlled with medication.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place, reviewed in 2021.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Lasting Power of Attorney registered for health and finance; attorneys are each other and their daughter."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good overall health; occasional knee pain from previous injury.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror will held with solicitor in Chester.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Lasting Power of Attorney registered; attorneys are each other and their son."
+  },
+  "objectives": "Ensure retirement income remains sustainable, review investment mix for lower volatility, and confirm estate planning is aligned with the couple's wishes."
+}

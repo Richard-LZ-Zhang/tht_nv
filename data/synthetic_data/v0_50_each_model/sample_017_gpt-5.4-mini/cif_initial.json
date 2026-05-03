@@ -1,0 +1,233 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Dan",
+    "pronouns": "",
+    "date_of_birth": "1996-04-18",
+    "place_of_birth": "Manchester",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07 4812 663410",
+    "email_address": "daniel.hughes@example.co.uk"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Sophie",
+    "middle_names": "Emma",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1994-09-02",
+    "place_of_birth": "Bristol",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07 5901 224877",
+    "email_address": "sophie.hughes@example.co.uk"
+  },
+  "current_address": {
+    "ownership_status": "Mortgage",
+    "postcode": "W1K 4QR",
+    "house_name_or_number": "12",
+    "street_name": "Holland Park Avenue",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "United Kingdom",
+    "move_in_date": "2022-08-15",
+    "previous_addresses": "Previously rented in Clapham, London; owned a flat in Manchester before moving to London."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 48 19 63 D",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "60",
+    "occupation": "Operations Director, boutique hotel group",
+    "employer": "Thames & Tide Hospitality Ltd",
+    "employment_started": "2021-03-01",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Regular bonus linked to occupancy and revenue targets."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 76 54 28 B",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "60",
+    "occupation": "Head of Partnerships",
+    "employer": "Bright Futures Charity",
+    "employment_started": "2020-06-08",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Works in major gifts and corporate fundraising."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£98,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Performance bonus",
+      "amount": "£18,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£74,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "£2,900",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Rental income is from two buy-to-let flats held in personal names.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage 1",
+        "amount": "£1,250",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage 2",
+        "amount": "£1,075",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Residential mortgage",
+        "amount": "£2,850",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£312",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and broadband",
+        "amount": "£420",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Aviva",
+      "value": "£146,000",
+      "policy_number": "AVH-482917"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace pension",
+      "provider": "Legal & General",
+      "value": "£112,500",
+      "policy_number": "LGA-773204"
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP",
+      "provider": "Hargreaves Lansdown",
+      "value": "£238,000",
+      "policy_number": "HL-550918"
+    }
+  ],
+  "pensions_notes": "Both clients contribute via salary sacrifice; SIPP is funded from surplus rental and bonus income.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": "Vanguard",
+      "value": "£184,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General investment account",
+      "provider": "Fidelity",
+      "value": "£265,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Barclays",
+      "value": "£96,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Buy-to-let property equity",
+      "provider": "Various",
+      "value": "£620,000"
+    }
+  ],
+  "savings_and_investments_notes": "Includes holdings across ISAs, taxable portfolios and two investment properties.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills completed in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each other are named attorneys."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills completed in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each other are named attorneys."
+  },
+  "objectives": "Review pension contributions and balance retirement planning with future property purchases. They would also like to improve tax efficiency across investments and ensure their wills, protection cover and estate planning remain up to date."
+}

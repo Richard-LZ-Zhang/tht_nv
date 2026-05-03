@@ -1,0 +1,203 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Ethan",
+    "middle_names": "Michael",
+    "last_name": "Garcia",
+    "known_as": "Ethan",
+    "pronouns": "he/him",
+    "date_of_birth": "1994-07-15",
+    "place_of_birth": "San Francisco, California",
+    "nationality": "US",
+    "gender": null,
+    "legal_sex": "male",
+    "marital_status": "single",
+    "home_phone": null,
+    "mobile_phone": "+1 415 555 0184",
+    "email_address": "ethan.garcia@example.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "owned, primary residence",
+    "postcode": null,
+    "house_name_or_number": "7th Street",
+    "street_name": "7th Street",
+    "address_line_3": "SoMa",
+    "address_line_4": null,
+    "town_city": "San Francisco",
+    "county": "California",
+    "country": "US",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US resident for tax purposes",
+    "national_insurance_number": null,
+    "employment_status": "employed",
+    "desired_retirement_age": "around 60-65",
+    "occupation": "Senior manufacturing engineer",
+    "employer": "AeroTech Manufacturing",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Salary stable; may receive occasional bonuses and RSUs."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£220,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividends and investments",
+      "amount": "£28,000",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income",
+      "amount": "£4,500",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Rental income is from two properties; amount is net after mortgage payments and typical upkeep.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Investment property mortgage 1",
+        "amount": "£2,100",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Investment property mortgage 2",
+        "amount": "£1,850",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property tax and utilities",
+        "amount": "£1,150",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "£250,000",
+      "policy_number": "F-401-98765"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "£85,000",
+      "policy_number": "V-RIRA-3321"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Charles Schwab",
+      "value": "£120,000",
+      "policy_number": "CS-401-2233"
+    }
+  ],
+  "pensions_notes": "Client is still contributing to Fidelity 401(k). Open to rollovers to simplify management and reduce fees.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Family trust",
+      "provider": "Private Trustee Services",
+      "value": "£900,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Brokerage account",
+      "provider": "Morgan Stanley",
+      "value": "£1,200,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings",
+      "provider": "Ally",
+      "value": "£150,000"
+    }
+  ],
+  "savings_and_investments_notes": "Client also mentioned small cash balance of about £10,000-£20,000 in brokerage, but most assets are invested.",
+  "health_client_1": {
+    "current_state_of_health": "good",
+    "state_of_health_explanation": null,
+    "smoker": "no",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "no",
+    "long_term_care_explanation": "No current long-term care concerns or plans.",
+    "will_exists": "yes",
+    "information_about_will": "Wills are up to date and coordinated with the trust; trust documents are in progress.",
+    "power_of_attorney": "yes",
+    "details_of_individual_with_power_of_attorney": "Mother, Maria Garcia, is power of attorney and practical executor; phone +1 213 555 0122."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Primary: preserve and grow capital. Secondary: improve tax-efficient retirement planning and complete estate planning. Tertiary: buy another rental property within 12-24 months. Also wants liquidity planning, potential rollover/consolidation, and to avoid forced sales during market volatility."
+}

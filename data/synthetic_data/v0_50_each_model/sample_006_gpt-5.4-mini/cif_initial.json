@@ -1,0 +1,231 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "James",
+    "last_name": "Harrington",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1972-04-18",
+    "place_of_birth": "Sheffield, UK",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07719 483621",
+    "email_address": "daniel.harrington@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Claire",
+    "middle_names": "Elizabeth",
+    "last_name": "Harrington",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1974-09-06",
+    "place_of_birth": "Leeds, UK",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07728 915304",
+    "email_address": "claire.harrington@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "WF14 8QT",
+    "house_name_or_number": "24",
+    "street_name": "Ainsley Park",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Huddersfield",
+    "county": "West Yorkshire",
+    "country": "UK",
+    "move_in_date": "2016-08-12",
+    "previous_addresses": "Former main residence in Harrogate; holiday apartment in Northumberland retained as a second property"
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 18 42 67 D",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "62",
+    "occupation": "Operations Director",
+    "employer": "Bramwell Precision Engineering Ltd",
+    "employment_started": "2011-03-07",
+    "highest_rate_of_tax_paid": "40% higher rate",
+    "notes": "Oversees manufacturing operations across two sites; also receives annual bonus and director's dividend distribution from shareholding."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 27 95 14 B",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "60",
+    "occupation": "Head of Housing Strategy",
+    "employer": "West Yorkshire Combined Authority",
+    "employment_started": "2008-10-01",
+    "highest_rate_of_tax_paid": "40% higher rate",
+    "notes": "Senior public-sector role with defined-benefit pension accrual and occasional overtime / committee allowance."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£132,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "£24,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£88,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "£2,150",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Rental income from two investment properties, one in York and one in Northumberland; both are let on standard ASTs.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage",
+        "amount": "£1,250",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£640",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "next 12 months"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£312",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and broadband",
+        "amount": "£285",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined Contribution SIPP",
+      "provider": "Fidelity",
+      "value": "£845,000",
+      "policy_number": "SIPP-4482179"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Legal & General",
+      "value": "£312,000",
+      "policy_number": "LG-7712046"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined Benefit pension",
+      "provider": "West Yorkshire Pension Fund",
+      "value": "£525,000",
+      "policy_number": "WYPF-992114"
+    }
+  ],
+  "pensions_notes": "Client 1 also holds a small deferred pension from an earlier engineering employer; client 2 is accruing a final-salary style public-sector pension.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "£168,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General investment account",
+      "provider": "Interactive Investor",
+      "value": "£420,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Barclays",
+      "value": "£96,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Rental property equity",
+      "provider": "",
+      "value": "£780,000"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Premium Bonds",
+      "provider": "NS&I",
+      "value": "£50,000"
+    }
+  ],
+  "savings_and_investments_notes": "Affluent household with multiple properties and a diversified portfolio focused on equity funds, index funds and cash reserves.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No significant medical issues declared; regular GP check-ups only.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills completed in 2021 with local solicitors.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse appointed the other as attorney for property and financial affairs."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy; manages mild seasonal asthma with an inhaler.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills completed in 2021 with local solicitors.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse appointed the other as attorney for property and financial affairs."
+  },
+  "objectives": "Review retirement planning and tax-efficient drawdown options, including use of pensions, ISAs and rental income. Assess inheritance tax exposure and consider estate planning to protect the family home, investment properties and surplus capital."
+}

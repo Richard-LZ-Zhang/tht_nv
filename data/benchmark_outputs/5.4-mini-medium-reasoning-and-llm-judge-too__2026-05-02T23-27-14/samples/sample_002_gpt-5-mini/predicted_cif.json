@@ -1,0 +1,221 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Alyssa",
+    "middle_names": "Marie",
+    "last_name": "Garcia",
+    "known_as": "Aly",
+    "pronouns": null,
+    "date_of_birth": "1987-06-12",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Thomas",
+    "middle_names": "E.",
+    "last_name": "Marshall",
+    "known_as": "Tom",
+    "pronouns": null,
+    "date_of_birth": "1977-11-03",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Mortgage",
+    "postcode": "02139",
+    "house_name_or_number": "42",
+    "street_name": "Union Street",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Cambridge",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Mateo",
+      "date_of_birth": "2014",
+      "dependent_until": null
+    },
+    {
+      "name": "Isla",
+      "date_of_birth": "2018",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": "65-67",
+    "occupation": "Director of Programs",
+    "employer": "HopeWorks Foundation",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Salary is approximately $78,500 gross. Recently redirected salary increase from 401(k) contributions to take-home pay temporarily."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Partner",
+    "desired_retirement_age": "65-67",
+    "occupation": "Partner",
+    "employer": "Marshall & Cole",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Income is approximately $210,000 gross including variable bonuses."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$78,500",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary and bonuses",
+      "amount": "$210,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Vacation condo rental income",
+      "amount": "$9,600",
+      "frequency": "Annually",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto lease",
+        "amount": "$420",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage payment",
+        "amount": "$2,650",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Property tax and insurance",
+        "amount": "$950",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$84,200",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Fidelity",
+      "value": "$26,400",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Charles Schwab",
+      "value": "$310,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "$72,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "client2",
+      "investment_type": "529 college savings plan",
+      "provider": "Vanguard",
+      "value": "$31,200"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Fidelity",
+      "value": "$142,300"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account",
+      "provider": "Ally",
+      "value": "$36,800"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No issues.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will includes guardianship naming Alyssa's sister as guardian for the children.",
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Seasonal allergies.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Retire around age 65 to 67; fund the children's education; maintain about six months of expenses in reserve; modest travel budget of about $8k to $12k per year in retirement; review and potentially rebalance investments due to market volatility; create a safety bucket from taxable assets; keep cash flow flexible but predictable; consider a more conservative taxable allocation and evaluate Social Security claiming at 66 vs 67."
+}

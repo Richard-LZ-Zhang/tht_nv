@@ -1,0 +1,216 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Michael",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Fiona",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Private tenant / rented",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "2016",
+    "previous_addresses": "Lived elsewhere before moving to current property in 2016; details not provided."
+  },
+  "dependants": [
+    {
+      "name": "Olivia",
+      "date_of_birth": "",
+      "dependent_until": "Until financially independent"
+    },
+    {
+      "name": "Daniel",
+      "date_of_birth": "",
+      "dependent_until": "Until financially independent"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK resident",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired; previously worked in admin/planning roles",
+    "employer": "Leeds City Council",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired from Leeds City Council after a long public sector career. No part-time work. State pension and local government pension already in payment."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK resident",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed / part-time",
+    "desired_retirement_age": "",
+    "occupation": "Freelance marketing consultant",
+    "employer": "Self-employed",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Sole trader. Income is project-based, variable and patchy; sometimes monthly retainers, sometimes one-off project payments."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": "In payment / ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Local Government Pension",
+      "amount": "",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": "In payment / ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Self-employed freelance marketing income",
+      "amount": "about £2,000 some months; sometimes £3,000",
+      "frequency": "Variable / project-based",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Michael did not provide exact pension amounts on the call. Fiona's freelance income is variable and can be tight in some months.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Credit card repayment",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "State Pension",
+      "provider": "UK State Pension",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Local Government Pension Scheme (LGPS)",
+      "provider": "Leeds City Council",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Personal Pension",
+      "provider": "Aviva",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Michael's state pension and local government pension are already in payment. Fiona has a small Aviva personal pension with little or no current contributions; value and policy number not available on the call.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Emergency savings account",
+      "provider": "Barclays",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "Both savings pots are held as joint household resources. Described as small/modest emergency savings and a small Nationwide Cash ISA; no shares or other investments.",
+  "health_client_1": {
+    "current_state_of_health": "Good overall",
+    "state_of_health_explanation": "Mild arthritis in knees; can flare with lots of walking or stairs.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse Fiona Hughes; each spouse appointed as attorney for the other."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No real health issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse Michael Hughes; each spouse appointed as attorney for the other."
+  },
+  "objectives": "Maintain household stability and keep on top of month-to-month cash flow; reduce stress from fixed household costs; build a small emergency buffer; review pension and any benefit options they may be missing; protect/support Olivia and Daniel until they are financially independent; focus on steady cash-flow planning rather than major investing."
+}

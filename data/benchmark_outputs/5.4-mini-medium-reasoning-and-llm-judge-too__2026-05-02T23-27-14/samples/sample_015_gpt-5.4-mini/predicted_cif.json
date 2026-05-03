@@ -1,0 +1,212 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Janet",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": "Janet",
+    "pronouns": null,
+    "date_of_birth": "1957",
+    "place_of_birth": "Liverpool",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Divorced",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "Stanley Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Liverpool",
+    "county": null,
+    "country": "United Kingdom",
+    "move_in_date": "September 2019",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Ella",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Thomas",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": "67",
+    "occupation": "School administrator",
+    "employer": "Liverpool City Council",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Works three days a week, monthly PAYE. No bonuses; occasional overtime. Tax code not understood by client."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£1,420",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child benefit",
+      "amount": "£156",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "No other regular income mentioned.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Catalogue payment",
+        "amount": "£25",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Credit card payment",
+        "amount": "£60",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£830",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£142",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "£200+",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Mobile phone",
+        "amount": "£30",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Broadband and TV",
+        "amount": "£50",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit workplace pension (LGPS)",
+      "provider": "Local Government Pension Scheme",
+      "value": "£38,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client believes this is the current transfer value or a similar pension figure. No other pensions known. Wants guidance on retirement income and options around age 67. Unsure about survivor benefits and nominations.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings / emergency fund",
+      "provider": "Savings account",
+      "value": "£1,250"
+    }
+  ],
+  "savings_and_investments_notes": "No ISAs, shares, premium bonds, or other investment accounts mentioned. Savings are easy-access and intended as an emergency fund.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Nothing major; tired sometimes but no diagnosed conditions mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Keep monthly bills manageable, build an emergency fund, and understand the LGPS pension and retirement options around age 67. Also wants to sort out a will and power of attorney in due course."
+}

@@ -1,0 +1,183 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": "R.",
+    "last_name": "Martinez",
+    "known_as": "Dan",
+    "pronouns": "he/him",
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "US resident and citizen",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": "mobile number on the form",
+    "email_address": "personal Gmail"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": "Apt 4B, 1202",
+    "street_name": "Island Avenue",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "San Diego",
+    "county": null,
+    "country": null,
+    "move_in_date": "September 2023",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US resident and citizen",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": null,
+    "occupation": "Mechanical engineer",
+    "employer": "Pacific Precision Manufacturing",
+    "employment_started": "June 2018",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Salary about £85,000 gross per year plus around £3,000 variable overtime/bonus last year. Paid biweekly. No equity grants. No HSA or FSA."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£85,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Overtime/bonuses",
+      "amount": "£3,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "last year / variable"
+    }
+  ],
+  "incomes_notes": "No side gigs or other income sources.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Student loan",
+        "amount": "£250",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£1,700",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and internet",
+        "amount": "£160",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Subscriptions",
+        "amount": "£30-50",
+        "frequency": "monthly",
+        "priority": "low",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "£28,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client contributes 4% currently and wants to increase contributions to capture employer match. Plan appears to be traditional pre-tax. Target-date fund around 2055. No Roth 401(k) set up yet. Wants to review match formula and fees.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings",
+      "provider": "Ally",
+      "value": "£6,200"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Brokerage account",
+      "provider": "Robinhood",
+      "value": "£4,350"
+    }
+  ],
+  "savings_and_investments_notes": "Brokerage is a mix of ETFs and a few stocks. Client may move about £1,500 from Robinhood to Ally for emergency fund. Considering Roth IRA versus traditional IRA. No HSA, IRA, crypto, or other accounts reported.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No smoking. Goes to the doctor for checkups.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "Does not currently have a will; open to a template and plans to have a basic will.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "Does not currently have a power of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build a 3-6 month emergency fund target around £9,000, increase 401(k) contributions to capture full employer match, save for a home down payment in about five years, compare 20% vs 10% down payment scenarios, review Roth IRA vs traditional IRA, consider disability insurance top-up options, and prepare will/POA resources."
+}

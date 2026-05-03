@@ -1,0 +1,236 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "A.",
+    "last_name": "Mendoza",
+    "known_as": "Dave",
+    "pronouns": "he/him",
+    "date_of_birth": "1976-05-14",
+    "place_of_birth": "Houston, TX",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "M",
+    "marital_status": "Married",
+    "home_phone": "(713) 555-2143",
+    "mobile_phone": "(713) 555-0198",
+    "email_address": "david.mendoza@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Laura",
+    "middle_names": "",
+    "last_name": "Mendoza",
+    "known_as": "Laura",
+    "pronouns": "she/her",
+    "date_of_birth": "1973-11-02",
+    "place_of_birth": "San Antonio, TX",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "F",
+    "marital_status": "Married",
+    "home_phone": "(713) 555-2143",
+    "mobile_phone": "(713) 555-6620",
+    "email_address": "laura.mendoza@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Own - primary residence",
+    "postcode": "77002",
+    "house_name_or_number": "1204",
+    "street_name": "Market Street",
+    "address_line_3": "River Oaks",
+    "address_line_4": "",
+    "town_city": "Houston",
+    "county": "Harris County",
+    "country": "US",
+    "move_in_date": "2012-08-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Sofia Mendoza",
+      "date_of_birth": "2010-09-18",
+      "dependent_until": "2028-05-31"
+    },
+    {
+      "name": "Lucas Mendoza",
+      "date_of_birth": "2014-03-22",
+      "dependent_until": "2032-05-31"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Manufacturing Engineer",
+    "employer": "AeroFab Components, Inc.",
+    "employment_started": "2005-06-01",
+    "highest_rate_of_tax_paid": "37%",
+    "notes": "Leads production engineering for composite turbine components."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed / Business owner",
+    "desired_retirement_age": "67",
+    "occupation": "Owner, Specialty Construction Services LLC",
+    "employer": "Specialty Construction Services LLC",
+    "employment_started": "2001-04-15",
+    "highest_rate_of_tax_paid": "37%",
+    "notes": "Runs a small commercial construction subcontracting business with 18 employees."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary - AeroFab Components",
+      "amount": "$185,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Business Draw / Net Profit",
+      "amount": "$160,000",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income - investment property",
+      "amount": "$3,200",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Dividend income (investments)",
+      "amount": "$28,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Primary earnings from engineering salary and business profits. Additional passive income from rentals and dividends.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage - primary residence",
+        "amount": "$3,450",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Mortgage - investment condo",
+        "amount": "$1,150",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes (primary)",
+        "amount": "$14,200",
+        "frequency": "annually",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance (all properties)",
+        "amount": "$6,000",
+        "frequency": "annually",
+        "priority": "Medium",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "AeroFab Retirement Plan (Vanguard funds)",
+      "value": "$820,000",
+      "policy_number": "AF-401K-1987"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SEP-IRA",
+      "provider": "Fidelity",
+      "value": "$420,000",
+      "policy_number": "SCS-SEP-4402"
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Defined benefit / Pension accrual",
+      "provider": "AeroFab Pension Scheme (DB)",
+      "value": "$560,000",
+      "policy_number": "AF-DB-0091"
+    }
+  ],
+  "pensions_notes": "Significant workplace retirement balances and private SEP-IRA for business owner.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage account (equities & bonds)",
+      "provider": "Charles Schwab",
+      "value": "$1,150,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Vanguard taxable account (index funds)",
+      "provider": "Vanguard",
+      "value": "$720,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment property - condo (market value)",
+      "provider": "Real estate",
+      "value": "$420,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash reserves / money market",
+      "provider": "J.P. Morgan Savings",
+      "value": "$160,000"
+    }
+  ],
+  "savings_and_investments_notes": "Multiple investment accounts and two properties (primary and one rental). Asset allocation currently ~60% equities, 25% fixed income, 15% cash/alternatives.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions; annual physical normal.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place naming spouse as executor; trusts set up for children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Laura Mendoza (durable) appointed"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues; managed seasonal asthma as needed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place; guardianship provisions for children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "David Mendoza (durable) appointed"
+  },
+  "objectives": "Preserve capital and reduce tax drag on investment income, plan for retirement at ages 65–67 with an income floor of $140,000 annually, expand rental portfolio selectively, and establish education trusts for children."
+}

@@ -1,0 +1,175 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Daniel",
+    "middle_names": "R.",
+    "last_name": "Martinez",
+    "known_as": "Dan",
+    "pronouns": "he/him",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "United States",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "1202",
+    "street_name": "Island Avenue",
+    "address_line_3": "Apt 4B",
+    "address_line_4": "",
+    "town_city": "San Diego",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "September 2023",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "",
+    "occupation": "Mechanical Engineer",
+    "employer": "Pacific Precision Manufacturing",
+    "employment_started": "June 2018",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Paid biweekly. Standard tax filer. No stock options or RSUs. No planned job change currently."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$85,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Overtime/Bonus",
+      "amount": "$3,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Variable"
+    }
+  ],
+  "incomes_notes": "Primary employment income only. Salary is paid biweekly. Overtime/bonus is ad hoc and variable; client does not want to rely on it for the house plan. No side gigs, rental income, or other income sources.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Federal student loan",
+        "amount": "$250",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,700",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and internet",
+        "amount": "$160",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Average monthly"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$28,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Approximate current value. Client contributes 4% currently. Employer match believed to be up to 5%, but exact formula is unclear. Account is mostly invested in a 2055 target-date fund and appears to be traditional pre-tax. Client wants to increase contributions to capture full employer match and prefers not to use retirement funds for a home purchase.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings account",
+      "provider": "Ally",
+      "value": "$6,200"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Brokerage account",
+      "provider": "Robinhood",
+      "value": "$4,350"
+    }
+  ],
+  "savings_and_investments_notes": "No HSA, IRA, crypto, or overseas accounts. Robinhood holdings are mostly ETFs with a few stocks; client uses it partly for long-term investing and some light trading. Client is considering moving about $1,500 from Robinhood to Ally to strengthen the emergency fund. Prefers conservative/low-volatility saving for the home down payment.",
+  "health_client_1": {
+    "current_state_of_health": "Good health",
+    "state_of_health_explanation": "Non-smoker and attends routine checkups.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "Client would like a simple will; said parents would likely inherit but nothing has been formalized.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build an emergency fund to cover 3-6 months of expenses, with an initial target of about $9,000. Increase 401(k) contributions to capture the full employer match. Save for a condo/home down payment over about 5 years due to concern over rising rent; client mentioned a target property range of roughly $350,000-$450,000, ideally with 20% down but is open to 10% as more realistic. Wants analysis of Roth IRA versus traditional/pre-tax retirement saving. Prefers lower-volatility assets for house savings and wants modelling for rent increases and affordability."
+}

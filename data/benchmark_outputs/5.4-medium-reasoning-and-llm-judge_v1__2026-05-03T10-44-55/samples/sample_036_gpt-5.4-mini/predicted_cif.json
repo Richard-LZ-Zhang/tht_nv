@@ -1,0 +1,186 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Jennifer",
+    "middle_names": "Anne",
+    "last_name": "Harris",
+    "known_as": "Jenny",
+    "pronouns": "",
+    "date_of_birth": "1977-03-10",
+    "place_of_birth": "United States",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Divorced",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Columbus",
+    "county": "Ohio",
+    "country": "United States",
+    "move_in_date": "2021-06",
+    "previous_addresses": "Previously lived in a different part of Columbus, Ohio."
+  },
+  "dependants": [
+    {
+      "name": "Ethan",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Mia",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "",
+    "occupation": "Quality Control Engineer",
+    "employer": "MidWest Auto Components, Inc.",
+    "employment_started": "2019",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Day shift. Occasional overtime. Variable annual bonus not guaranteed."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$6,250",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Child support",
+      "amount": "$450",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Client also receives an occasional annual bonus from employment, but amount is variable and not guaranteed.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "$385",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "Approximately 2 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,650",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and internet",
+        "amount": "$300-$350",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "Varies by season; higher in winter"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$48,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Current workplace 401(k) through MidWest Auto Components, Inc. Client contributes 6% of salary; employer matches 3%. Invested in a target-date fund. Client mentioned a possible small old workplace pension from a warehouse job, provider and value unknown.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": "",
+      "value": "$12,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "$8,300"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency savings are easy-access cash and are mentally earmarked partly for a future house deposit. Roth IRA contributions are ad hoc rather than monthly and appear to be invested in a target-date fund.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally good health. No ongoing conditions, no major issues, and no regular medication disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No known long-term care needs.",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will put in place after divorce. Names client's sister as first guardian for the children and brother as alternate.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Main objectives are affordable family protection for the children, reviewing protection in case of death or illness affecting income, making sure retirement remains on track, and building a house deposit to buy a starter home in around 3 to 5 years for greater stability for the children."
+}

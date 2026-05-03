@@ -1,0 +1,211 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Dan",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "58",
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Elena",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "50",
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Seattle",
+    "county": null,
+    "country": "United States",
+    "move_in_date": "2014",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "7 to 10 years",
+    "occupation": "VP of Product Engineering",
+    "employer": "CloudHarbor Software Inc.",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "32% federal",
+    "notes": "Salary about $320,000; annual bonus around $80,000; restricted stock around $120,000 per year. Contributes beyond the 401(k) match and aims to max it."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "7 to 10 years",
+    "occupation": "Director of Community Partnerships",
+    "employer": "Regional nonprofit",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "32% federal household bracket",
+    "notes": "Salary about $115,000 to $118,000. Contributes to a 403(b), around 10% or a little more, up to the match."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$320,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "$80,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Restricted stock",
+      "amount": "$120,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$115,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Household is married filing jointly. Household target retirement spending discussed at around $180,000 to $200,000 per year before big trips.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "HELOC",
+        "amount": "$60,000",
+        "frequency": "Outstanding balance",
+        "priority": "High",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes",
+        "amount": "$18,000",
+        "frequency": "Annual",
+        "priority": "High",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [],
+  "pensions_notes": "No pensions mentioned; both clients said they only have defined contribution plans.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$680,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Rollover IRA",
+      "provider": "Vanguard",
+      "value": "$340,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Company stock",
+      "provider": "CloudHarbor Software Inc.",
+      "value": "$160,000"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "403(b)",
+      "provider": "TIAA",
+      "value": "$225,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Traditional IRA",
+      "provider": "Schwab",
+      "value": "$180,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage",
+      "provider": "Vanguard",
+      "value": "$550,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": "Bank of America",
+      "value": "$75,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Treasury ladder",
+      "provider": "TreasuryDirect",
+      "value": "$210,000"
+    }
+  ],
+  "savings_and_investments_notes": "Home is owned outright and valued at roughly $2.2 million. Joint taxable brokerage includes index funds, some cash sweep, and some legacy positions. Treasury ladder is around $205,000 to $210,000. Company stock is concentrated in CloudHarbor shares with blackout sale windows. No Roth money of significance mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Updated will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is named as primary financial and healthcare attorney for the other."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Updated will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is named as primary financial and healthcare attorney for the other."
+  },
+  "objectives": "Preserve and grow assets while remaining flexible for a planned home renovation. Reduce tech concentration, improve tax efficiency, and support gradual retirement in about 7 to 10 years. Keep renovation funding separate from retirement assets and model the cash flow and timeline."
+}

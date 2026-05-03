@@ -1,0 +1,194 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Laura",
+    "middle_names": null,
+    "last_name": "Hendrix",
+    "known_as": "Laura",
+    "pronouns": "she/her",
+    "date_of_birth": "1976",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "laura.hendrix@midwestcomponents.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "Maplewood Drive",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Akron",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Ethan",
+      "date_of_birth": "2012",
+      "dependent_until": null
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": "2015",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Senior manufacturing engineer",
+    "employer": "Midwest Components Inc.",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Possibly 24% marginal rate, unsure",
+    "notes": "Biweekly payroll. Employer matches 401(k) contributions up to 6%. Client contributes 6% and wants to increase to 8% then 10%."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$82,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Overtime and bonuses",
+      "amount": "$4,200",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car loan",
+        "amount": "$350",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "About 2 years left"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage",
+        "amount": "$1,600",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Property taxes and insurance",
+        "amount": "$320",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Childcare / after-school costs",
+        "amount": "$400",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": null,
+      "value": "$45,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client believes the provider may be Fidelity and may be in a target date fund, possibly 2040. Employer matches up to 6%; client currently contributes 6%.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": null,
+      "value": "$8,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Brokerage account",
+      "provider": "Online broker",
+      "value": "$6,200"
+    }
+  ],
+  "savings_and_investments_notes": "Client wants to keep about $1,000 as a small buffer in brokerage and otherwise keep emergency savings mostly in cash.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will yet.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build an emergency fund equal to about 6 months of essential expenses, targeting around $25,000 over the next 12 to 18 months. Increase 401(k) contributions from 6% to 8% now, then to 10% later if cash flow allows. Start 529 plans for Ethan and Maya at $100 per month each. Consider term life insurance, wills and guardianship planning, and maintain a low-cost, passive investment approach."
+}

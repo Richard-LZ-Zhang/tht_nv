@@ -1,0 +1,14 @@
+{
+  "sample_id": "sample_002",
+  "seed": "scenario-v1:2",
+  "scenario": {
+    "country": "US",
+    "household": "couple_no_dependants",
+    "client_1_age_bracket": "55-64",
+    "wealth_tier": "modest (tight monthly budget; little savings)",
+    "client_1_occupation_sector": "finance / banking",
+    "client_2_age_bracket": "45-54",
+    "client_2_occupation_sector": "transport / logistics"
+  },
+  "style_example_source": "synthetic_transcript1"
+}

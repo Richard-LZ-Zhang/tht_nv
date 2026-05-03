@@ -1,0 +1,192 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Charles",
+    "middle_names": "A.",
+    "last_name": "Dunbar",
+    "known_as": "Charlie",
+    "pronouns": "he/him",
+    "date_of_birth": "1965-04-18",
+    "place_of_birth": "Cleveland, OH",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "M",
+    "marital_status": "Married",
+    "home_phone": "(216) 555-0182",
+    "mobile_phone": "(216) 555-0133",
+    "email_address": "charlie.dunbar@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Maria",
+    "middle_names": "",
+    "last_name": "Dunbar",
+    "known_as": "Maria",
+    "pronouns": "she/her",
+    "date_of_birth": "1963-11-02",
+    "place_of_birth": "Akron, OH",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "F",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(216) 555-0147",
+    "email_address": "maria.dunbar@example.org"
+  },
+  "current_address": {
+    "ownership_status": "Renter",
+    "postcode": "44114",
+    "house_name_or_number": "142",
+    "street_name": "Maplewood Ave",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Cleveland",
+    "county": "Cuyahoga County",
+    "country": "USA",
+    "move_in_date": "2018-07-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "SSN: 444-12-7890",
+    "employment_status": "Employed - part time",
+    "desired_retirement_age": "67",
+    "occupation": "Store Supervisor",
+    "employer": "Cornerstone Grocery Co.",
+    "employment_started": "2009-06-15",
+    "highest_rate_of_tax_paid": "22%",
+    "notes": "Works variable shifts; reduced hours in winter months."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "SSN: 333-45-6789",
+    "employment_status": "Employed - full time",
+    "desired_retirement_age": "66",
+    "occupation": "Program Coordinator",
+    "employer": "Hope Horizon Community Services (non-profit)",
+    "employment_started": "2012-09-03",
+    "highest_rate_of_tax_paid": "12%",
+    "notes": "Works in local charity office; modest salary and occasional grant-funded overtime."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Wages - Cornerstone Grocery",
+      "amount": "$1,800",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Salary - Hope Horizon",
+      "amount": "$2,100",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Social Security (estimated)",
+      "amount": "$450",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Household relies on wages and small Social Security income; limited buffer for unexpected expenses.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$320",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "client2",
+        "name": "Credit card minimums",
+        "amount": "$120",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$1,050",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities (electric, water, gas)",
+        "amount": "$220",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k) - employer plan (small)",
+      "provider": "Cornerstone Retirement Plan",
+      "value": "$8,200",
+      "policy_number": "CRP-10987"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "403(b) - employer plan (small)",
+      "provider": "Hope Horizon Retirement",
+      "value": "$12,500",
+      "policy_number": "HH-403b-224"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Emergency savings (bank account)",
+      "provider": "Local Credit Union",
+      "value": "$1,600"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Generally fair",
+    "state_of_health_explanation": "Managed high blood pressure; regular medication.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major conditions recorded.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Stabilise monthly budget, reduce credit-card debt and build a small emergency fund to cover 3 months of expenses. Explore options to maximize modest employer retirement contributions before retirement."
+}

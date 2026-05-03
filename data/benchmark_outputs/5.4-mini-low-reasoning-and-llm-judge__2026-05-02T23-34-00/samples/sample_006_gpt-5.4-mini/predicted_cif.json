@@ -1,0 +1,232 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": "James",
+    "last_name": "Harrington",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Claire",
+    "middle_names": "Elizabeth",
+    "last_name": "Harrington",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Huddersfield",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "2016",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Child 1",
+      "date_of_birth": null,
+      "dependent_until": "Adult / independent"
+    },
+    {
+      "name": "Child 2",
+      "date_of_birth": null,
+      "dependent_until": "Adult / independent"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "60-62 (not fixed)",
+    "occupation": "Operations Director",
+    "employer": "Bramwell Precision Engineering Ltd",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate / additional rate likely with bonus",
+    "notes": "Salary £132,000 gross plus average bonus around £24,000 gross. Has death-in-service cover through employer."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "Before state pension age / not fixed",
+    "occupation": "Head of Housing Strategy",
+    "employer": "West Yorkshire Combined Authority",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Salary £88,500 gross. Has workplace death-in-service cover."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£132,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "£24,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Average / typical"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£88,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "£2,150",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Rental income comes from two tenanted properties in York and Northumberland, owned personally and managed mostly through an agent.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage",
+        "amount": "£1,250",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£640",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "About 12 months remaining"
+      }
+    ],
+    "housing_expenses": []
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "Fidelity",
+      "value": "£845,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Legal & General",
+      "value": "£312,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Deferred pension",
+      "provider": null,
+      "value": "Small / unknown",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": "West Yorkshire Pension Fund",
+      "value": "£525,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Daniel is still contributing to the Legal & General workplace pension via salary sacrifice. Claire's DB pension is deferred and not yet in payment.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Joint ISA",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General investment holdings",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": null,
+      "value": "Strong / six-figure amount"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Premium Bonds",
+      "provider": null,
+      "value": "£20,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Joint savings accounts / bank accounts",
+      "provider": null,
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Joint cash position described as decent and roughly six figures. Claire holds Premium Bonds in her own name.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror will from 2021, leaving everything to spouse first then children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each other named as attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues mentioned, only normal aches and pains.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror will from 2021, leaving everything to spouse first then children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each other named as attorney."
+  },
+  "objectives": "Retirement drawdown planning, use pensions tax efficiently, manage inheritance tax exposure, estate planning, consider gifting, and decide how to structure assets between pension, cash, investments, and property."
+}

@@ -1,0 +1,273 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Ethan",
+    "middle_names": "J",
+    "last_name": "Marquez",
+    "known_as": "Ethan",
+    "pronouns": "he/him",
+    "date_of_birth": "1992-08-17",
+    "place_of_birth": "Houston, TX",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+1 713-555-4821",
+    "email_address": "ethan.marquez@example.com"
+  },
+  "client_2": {
+    "title": "Ms",
+    "first_name": "Alyssa",
+    "middle_names": "",
+    "last_name": "Chen",
+    "known_as": "Aly",
+    "pronouns": "she/her",
+    "date_of_birth": "1994-03-02",
+    "place_of_birth": "San Jose, CA",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+1 415-555-3197",
+    "email_address": "aly.chen@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned (primary) and investment properties",
+    "postcode": "94107",
+    "house_name_or_number": "1214",
+    "street_name": "Marina Boulevard",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Francisco",
+    "county": "San Francisco County",
+    "country": "USA",
+    "move_in_date": "2019-06-15",
+    "previous_addresses": "2016-2019: 88 Willow St, Oakland, CA 94607"
+  },
+  "dependants": [
+    {
+      "name": "Liam Marquez",
+      "date_of_birth": "2018-11-04",
+      "dependent_until": "2036-06-01"
+    },
+    {
+      "name": "Maya Marquez",
+      "date_of_birth": "2021-05-22",
+      "dependent_until": "2039-06-01"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "60",
+    "occupation": "Head of Logistics and Distribution",
+    "employer": "NorthStar Freight Solutions",
+    "employment_started": "2017-09-04",
+    "highest_rate_of_tax_paid": "37%",
+    "notes": "Oversees national distribution network; significant annual bonus component."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Regional Operations Manager - Hospitality",
+    "employer": "Coastline Hospitality Group",
+    "employment_started": "2016-04-11",
+    "highest_rate_of_tax_paid": "24%",
+    "notes": "Manages multiple boutique hotels across the West Coast; receives profit-share."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary (base)",
+      "amount": "$220,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus & long-term incentive",
+      "amount": "$85,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Salary (base)",
+      "amount": "$82,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Profit share / commissions",
+      "amount": "$18,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income (2 properties)",
+      "amount": "$72,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends & interest",
+      "amount": "$24,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage - Primary residence",
+        "amount": "$3,950",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Mortgage - Investment property #1",
+        "amount": "$2,100",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Mortgage - Investment property #2",
+        "amount": "$1,750",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes (annual, prorated monthly)",
+        "amount": "$1,200",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance",
+        "amount": "$150",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$420,000",
+      "policy_number": "VN-LL-19384"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Pension - Deferred compensation",
+      "provider": "NorthStar Pension Trust",
+      "value": "$265,000",
+      "policy_number": "NST-DC-5521"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$138,000",
+      "policy_number": "FD-80721"
+    },
+    {
+      "owner": "joint",
+      "plan_type": "IRA (Roth / Traditional mix)",
+      "provider": "Schwab",
+      "value": "$95,000",
+      "policy_number": "SCH-IR-0093"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage - US equities & ETFs",
+      "provider": "Schwab Wealth",
+      "value": "$1,150,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings - emergency/operational",
+      "provider": "Ally Bank",
+      "value": "$120,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment property - Condo (San Jose)",
+      "provider": "Direct Real Estate",
+      "value": "$780,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment property - 4-bed house (Oakland)",
+      "provider": "Direct Real Estate",
+      "value": "$640,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Private equity stake (logistics tech)",
+      "provider": "Angel / PE",
+      "value": "$350,000"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place; reviewing for estate planning",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Alyssa Chen (spouse)"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Joint will with spouse; includes guardianship for children",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Ethan Marquez (spouse)"
+  },
+  "objectives": "Preserve and grow investment portfolio; increase rental portfolio by acquiring one additional multi-family property within 24 months. Plan tax-efficient succession and education funding for two children; target retirement funding to maintain current lifestyle at age 60."
+}

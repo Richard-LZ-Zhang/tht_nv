@@ -1,0 +1,204 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Alicia",
+    "middle_names": "",
+    "last_name": "Martinez",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "210-555-0134",
+    "email_address": "aliciam210@gmail.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "78207",
+    "house_name_or_number": "412",
+    "street_name": "W Commerce St",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Antonio",
+    "county": "",
+    "country": "USA",
+    "move_in_date": "2023-09-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Mateo",
+      "date_of_birth": "2019",
+      "dependent_until": ""
+    },
+    {
+      "name": "Luna",
+      "date_of_birth": "2016",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes - US resident",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "",
+    "occupation": "Military police specialist",
+    "employer": "Texas Army National Guard",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Works full time with monthly weekend drill; sometimes extra duty or training days."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Net base pay",
+      "amount": "$3,600",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Basic Allowance for Housing (BAH)",
+      "amount": "$950",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Child-related benefits",
+      "amount": "$350",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Estimated / ongoing"
+    }
+  ],
+  "incomes_notes": "Occasional extra drill pay of a couple hundred dollars in some months if there is extra duty or training, but client does not rely on it. Child-related benefits figure is an estimate and may vary.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "$320",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,200",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities (electricity and internet)",
+        "amount": "$220",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Childcare",
+        "amount": "$400",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "$400",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Approximate / ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Thrift Savings Plan (TSP)",
+      "provider": "TSP",
+      "value": "$6,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client is currently contributing a small amount, around 3% each payday. Possible matching contributions are unclear and need checking.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings account",
+      "provider": "Southwest Community FCU",
+      "value": "$1,200"
+    }
+  ],
+  "savings_and_investments_notes": "No Roth IRA, brokerage account, or other savings/investments mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Mild seasonal asthma controlled with an inhaler; used only as needed, around once or twice a month in pollen season.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "No will currently in place. Client would want her sister to be guardian of the children and is interested in military legal assistance/simple will support.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build a three-month emergency fund based on essential expenses, targeting about $7,600 to $8,000; reduce higher-interest debt including a small credit card balance; obtain basic protection through term life insurance and renter's insurance; consider moving to a larger rental closer to sister/daycare/support network within about six months if rent increases; explore basic estate planning including a will naming sister as guardian."
+}

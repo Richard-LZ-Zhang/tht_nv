@@ -1,0 +1,200 @@
+{
+  "client_1": {
+    "title": "Mrs",
+    "first_name": "Margaret",
+    "middle_names": null,
+    "last_name": "Wilson",
+    "known_as": "Maggie",
+    "pronouns": null,
+    "date_of_birth": "1955",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": null,
+    "last_name": "Wilson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1953",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Leeds",
+    "county": null,
+    "country": null,
+    "move_in_date": "2001",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Local authority administrator",
+    "employer": "Local authority / council",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired in 2020."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Maintenance supervisor",
+    "employer": "Housing side / local employer",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired in 2018."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "£950",
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Local Government Pension Scheme (LGPS) pension",
+      "amount": "£100",
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "£950",
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Amounts are approximate. Both pensions are the main income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Credit card minimum payment",
+        "amount": "£180",
+        "frequency": "Monthly",
+        "priority": "Minimum payment",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities (gas/electric/water/broadband)",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Mortgage payment",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Buildings and contents insurance",
+        "amount": null,
+        "frequency": "Annual",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": "Local Government Pension Scheme / former local authority",
+      "value": "£68,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined contribution",
+      "provider": null,
+      "value": "£14,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "David's provider was uncertain and to be confirmed. No annuities or other pensions mentioned.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Instant access cash savings",
+      "provider": "Building society or bank",
+      "value": "£3,000"
+    }
+  ],
+  "savings_and_investments_notes": "Small joint emergency savings pot. No ISAs, shares, premium bonds, or other investments mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Arthritis in hands and knees; generally manageable.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Lasting power of attorney in place; family/one of the children involved."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Mild high blood pressure, controlled with medication.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Lasting power of attorney in place; family/one of the children involved."
+  },
+  "objectives": "Review cash flow and see whether pension income and small savings can be organised more tax efficiently and sustainably, while prioritising safety and income stability. They want reassurance about meeting day-to-day costs and whether the small DC pension should be left alone or used more efficiently."
+}

@@ -1,0 +1,193 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Harris",
+    "known_as": "Dave",
+    "pronouns": "",
+    "date_of_birth": "1974-08-19",
+    "place_of_birth": "Ohio",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(614) 555-0184",
+    "email_address": "david.harris@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Laura",
+    "middle_names": "",
+    "last_name": "Harris",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1966-03-07",
+    "place_of_birth": "Illinois",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(614) 555-0192",
+    "email_address": "laura.harris@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "43215",
+    "house_name_or_number": "214",
+    "street_name": "S High St",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Columbus",
+    "county": "Franklin County",
+    "country": "United States",
+    "move_in_date": "2019-06-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Ethan Harris",
+      "date_of_birth": "2010-11-23",
+      "dependent_until": "2028-06-01"
+    },
+    {
+      "name": "Maya Harris",
+      "date_of_birth": "2013-04-14",
+      "dependent_until": "2031-06-01"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Facilities Coordinator",
+    "employer": "State of Ohio Department of Transportation",
+    "employment_started": "2016-09-12",
+    "highest_rate_of_tax_paid": "22% federal bracket",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "66",
+    "occupation": "Paralegal",
+    "employer": "Miller & Shore Legal Services",
+    "employment_started": "2012-05-21",
+    "highest_rate_of_tax_paid": "12% federal bracket",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Net salary",
+      "amount": "$3,650",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Net salary",
+      "amount": "$4,200",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "No other regular income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$385",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$1,650",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and internet",
+        "amount": "$310",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Ohio Deferred Compensation",
+      "value": "$18,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Employer plan",
+      "value": "$24,300",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Contributions are kept at the minimum needed to capture the employer match.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": "Credit union",
+      "value": "$2,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Emergency fund",
+      "provider": "Local bank",
+      "value": "$1,100"
+    }
+  ],
+  "savings_and_investments_notes": "Little spare cash after rent, childcare and transport costs.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will naming spouse as primary beneficiary.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Get a clearer view of monthly cash flow and find a way to reduce pressure from bills and debt. Build a small emergency savings buffer and review retirement contributions without stretching the budget too far."
+}

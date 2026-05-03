@@ -1,0 +1,853 @@
+{
+  "transcript_turns": [
+    {
+      "speaker": "advisor",
+      "text": "Hi David, hello, can you hear me okay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes yes, I can hear you. Morning.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good morning, I'm Tom Rhodes from Meridian Financial, thank you for coming on the call. Um, before we start — you said you prefer David, is that right?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, David's fine. Thank you. David Harrison.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. And your full name, sorry, just for my notes, is that David Andrew Harrison?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That's right, David Andrew Harrison.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. And you are — you told us you're widowed, is that still the case?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, widowed. My wife passed a few years back.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, thank you. And your date of birth, I have 12th of October 1958 — is that correct?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah that's right, 12 October 1958.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Brilliant. And you live at 12 St. James's Gate in London, SW1V 3QQ — owned outright, correct?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, owned outright. Flat, leasehold, but yes it's mine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, leasehold flat owned outright, great. Um, before we go into the numbers, any reason you wanted this review now? I mean, what, what's prompted you?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I suppose the usual, you know, want to make sure I'm not going to run out of money, um, and to check the SIPP drawdown, yeah, and make sure the kids get things tax-efficiently when, when the time comes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, so preservation of capital and sustainable income and estate planning, yes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Exactly. Preserve capital, generate income so I can travel a bit and, and keep the lifestyle I've got.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Excellent. Two children, right?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, two adult children. Emma and— no hang on — Michael. Emma and Michael, yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Emma and Michael, okay fine. Are they UK based?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, both in the UK. Emma in Bristol, Michael up north, Leeds I think.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Right okay. I'm going to run through the assets, just to make sure my notes match yours and, um, ask a few clarifying things. Sound okay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Fine by me.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. You mentioned a civil service pension — you have a DWP pension — I've got a value here of six hundred and fifty thousand pounds, CS dash one nine eight five one two three four — does that ring a bell?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, yes that's the one. It's the DWP pension, about six-fifty thousand, that number sounds like the reference yeah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, and you also have a final salary pension from your previous local government role — LGPS — value three hundred and ten thousand, policy LGPS dash seven seven two one nine?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes that's the local government scheme, three-ten thousand, yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. So between those two you've got guaranteed defined benefit income, which is helpful. You also have a SIPP in drawdown with AJ Bell — value two hundred and twenty thousand, policy SIPP dash four five eight seven one two?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "AJ Bell, yes. About two-twenty. SIPP 458712, yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. And then investable — you've got a Stocks & Shares ISA with Hargreaves Lansdown — about one eighty-five thousand?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "One eighty-five, yes, with Hargreaves. That's right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And a GIA, Interactive Investor, about one-twenty thousand?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Interactive Investor, yes one-twenty, that's right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And a Cash ISA with Nationwide, forty-five thousand?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep, Nationwide cash ISA, about forty-five K.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Brilliant. So that gives us SIPP two-twenty, ISA one-eighty-five, GIA one-twenty, cash ISA forty-five, plus the DB pots. Does that all sound right?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes. And I get the state pension as well, don't forget that, which helps.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Absolutely, state pension too. You also mentioned dividend income from your portfolio — is that from the S&S ISA and the GIA?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mainly from the ISA and the GIA, yes. Dividends help a bit each year.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Do you have a sense of how much dividend income you get annually? Rough figure is fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Hmm, I think, um, maybe around four to five thousand pounds a year? Could be more some years, but say four K.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay so about four thousand in dividends, noted. And your pension incomes from the defined benefit schemes — do you receive them annually? Are they paid monthly? Just how does that come in?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "The CS pension is paid monthly into my account, same with the LGPS. They are monthly, yeah, not one lump sum.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And roughly the combined annual income from those two, plus state pension — do you know a ballpark? If not that's fine we can ask for payslips.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Errr, combined it's substantial so — I, I can't remember the exact numbers off the top of my head, but it's enough to cover most of my bills. Maybe around thirty to thirty five thousand a year between the DBs and state? I'm not sure.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay so maybe in the low thirties, that's fine. We'll pull the specific amounts later. Your plan is to take modest drawdown from the AJ Bell SIPP — do you have an amount in mind that you take now or plan to take?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "At the moment I'm taking, um, about twelve thousand a year from the SIPP, I think. Roughly. It's modest, yes that sounds right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Twelve K a year, okay. Is that flexible or is that what you plan to keep doing?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "It's flexible, I could take more or less. Mostly I take it to pay for travel and extras, things like that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay good. And what's your typical annual housing costs — council tax and service charge for the flat — any idea of the total?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Council tax, service charge, building insurance, I'd say maybe six, six and a half thousand a year? Something around that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Six to six and a half K for housing related costs, okay noted. Do you have any other regular outgoings, like care, loans, that sort of thing?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No loans. No mortgage. No, not really. Just day-to-day living and those housing charges.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay good. Healthwise you mentioned knee arthritis previously — is that still the case?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, occasional arthritis in the knees, I get it cold weather, but otherwise I'm fit. No major illnesses, no smoking.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good to hear. And you have a will in place from 2019 with a solicitor as executor, correct?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, will dated 2019, solicitor named as executor, that's right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Do you have a lasting power of attorney set up?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, I haven't got a power of attorney. I kept meaning to do it and I didn't. So no.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay that's something we can chat about. It's often sensible to sort that out. Right, um, back to investments — your risk preference is low to medium, you said?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, low to medium. I don't want big swings. I need some growth but I hate seeing big drops in a year.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, so capital preservation with some income generation. Perfect. Are you comfortable with some equities for income, or would you prefer to move more into cash and bonds?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Some equities, yes. But not all equities. Maybe a tilt towards income funds, but again not too risky.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Makes sense. You mentioned travel — any particular plans over the next year or two that we should budget for?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I'd like to go to Italy next spring, and maybe a couple of short trips in the year, nothing too extravagant. So maybe five to eight thousand a year extra for travel?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay so travel budget five to eight K a year, added on top of regular spending — noted. You said you live alone in the flat — any dependants financially?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No dependants, both children are independent adults.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Let's talk about estate planning briefly — do you want assets passed equally to the two children?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, equally. That's my intention.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And any specific bequests or charities in the will?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No not really. I left a small amount to a local charity years ago, but nothing major.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. Okay. Tax-wise, are your children beneficiaries who pay inheritance tax currently, I mean, do you have an estimate of the value of your estate for IHT purposes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I figure it's fairly large, between pensions and investments it will be significant. I haven't done the exact arithmetic. I know pensions can be tricky with IHT depending on who holds them.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yes, pensions, especially defined benefit and SIPP, have different rules. We'll look at strategies to pass assets tax-efficiently and check the will wording. Okay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That would be good. I don't want the children to get taxed heavily on it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Understood. Quick tangent, if you don't mind — do you follow any clubs or local groups, I always ask because sometimes there are memberships that affect spending.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Um, I go to a local gardening club sometimes, and I'm on the committee at the community centre. Nothing major.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Nice, gardening club, good. Sorry, that was a bit off-topic. Right, back to the SIPP drawdown — you said around twelve thousand a year — is that taken as regular monthly withdrawals or ad-hoc?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "It's regular monthly withdrawals set up, yes, so about a thousand a month.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay a thousand a month, fine. Do you take the tax-free lump sum from the SIPP when you first moved into drawdown? Did you take any of the 25 percent tax-free?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, I took the tax-free lump sum years ago, I think about fifty-five K? Or maybe it was slightly less. I can't remember exactly, but yes I took the tax-free bit.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay so you did take the 25 percent, around fifty-something K, we'll confirm the exact figure. That affects the remaining SIPP value, which we've got as two-twenty thousand now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, that's what's left invested there.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. You said your dividend income was about four thousand — do you reinvest or take it as cash?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mostly it comes into the account as cash and I use it to top up spending. Sometimes I reinvest a bit but usually it's spending money.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. On the S&S ISA and GIA do you have any specific holdings we should know about — for example, high dividend stocks or individual equities?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "A mix, mainly funds and a few individual dividend blue chips. Nothing too concentrated, I don't think.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay funds plus some blue chips. Good. You said you prefer low to medium risk — would you be okay if we suggested moving some cash into short-dated gilts or bond funds to smooth income?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, that sounds sensible. I'm not opposed to bonds.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. Moving on, do you use an accountant for tax returns or does everything come through PAYE and pensions?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No accountant. Everything's straightforward, pensions are paid and I don't have a separate tax return as far as I recall.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, simple tax position, good. Have you taken any formal advice previously on drawdown and estate planning or is this the first detailed review?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I had a chat with someone years ago when I first started drawdown, but it's been a while so I'd like a proper review.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Alright. We'll also check whether your will still reflects current values and whether a power of attorney would be prudent. Quick question — any other named beneficiaries on any of the accounts right now?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I think the SIPP has my estate as beneficiary but I'm not sure. The ISA I can change. I haven't updated them in a while.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay we'll request the nomination forms and check. Another practical question — do you have online access to AJ Bell, HL and Interactive Investor so you can log in if we need to look at statements?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes I do have online access for all of them, I can share statements if needed.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good, that'll speed things up. On the DB pensions, do you have annual benefit statements?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes I get the DB statements each year in the post. I kept some of them, but I can request recent ones if you need them.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. We'll ask for the latest for accuracy. You said you wanted to preserve capital — do you have a target to leave to each child, like a figure, or just generally to pass the estate tax-efficiently?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No specific figure. Just as much as possible equally split. I don't want to get into the weeds with exact numbers right now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Understood. One more question on timing — do you expect any major life events in the next five years? Moving, large purchases, care needs?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, I don't plan to move. I might downsize eventually, but not in the near term. No care planned either.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Anything else worrying you about markets or your money? I know you said you don't like big drops, but any particular concerns?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I'm a bit worried about inflation and rising costs, that could eat into my spending power. Also, I'm concerned about leaving things tax-efficiently, like I said.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Inflation and IHT, got it. We'll look at income-generating assets that keep pace with inflation and also at legacy planning. On the SIPP withdrawals, taking twelve K a year is reasonable given your DB income, but we should model longevity risk.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, please. I don't want to run out of money in my eighties.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, longevity modelling will be part of the plan. Okay, um, one small admin thing — do you have your National Insurance number handy or is that something you'd prefer to find and send later?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I don't have it memorised, I can send it later if you need it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "That's fine. We'll only need it for DWP checks if necessary. Now, about the SIPP provider AJ Bell — are you happy with them or open to consolidating elsewhere?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I'm generally happy with AJ Bell, but if there's a clear benefit in consolidating or moving, I'm open to it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, flexible. Same with the ISAs — Hargreaves and Interactive Investor — okay to keep or consolidate?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I'd rather not keep things too scattered, but I also don't want to incur unnecessary charges moving things around.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Absolutely, we'll factor in costs. On fees, are you currently paying platform fees on these accounts — do you have a sense?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes HL charges, II charges, AJ Bell charges, but I can't quote the exact percentage. It's another thing to check.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "We'll pull platform fee schedules and total ongoing costs. Quick pause — how's the weather by you? I see London full of drizzle today.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Oh yes, it's drizzly. Typical. I had the heating on this morning for the knees.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Ah the knees. Gardening club still meeting in the rain?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We moved one meeting indoors, yes. The hedges survive without me in rain, luckily.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Right, back to the plan. We'll produce a written proposal with options for: one, keep the status quo but optimise income and cashflow; two, modest reallocation to reduce volatility; three, estate planning actions like power of attorney and IHT mitigation. Does that align with what you want?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, that sounds good. I'd like to see the options laid out, please.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. I'll need to request statements and DB pension details. Is it okay if we contact the pension providers and platforms on your behalf to get up-to-date valuation and income figures?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, please do. You can contact them, give them permission. I'll sign whatever you need.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Excellent. I'll send you a consent form and a list of documents we need — recent statements, DB annual statements, and anything about the will. Also if you could confirm the SIPP withdrawal figure via a statement that would be helpful.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I'll dig those out. I have some paper statements and online copies. I'll email them across.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. A couple more tiny questions — is there any property other than your flat? Any buy-to-let, holiday home?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, just the flat, nothing else.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Any outstanding gifts or ongoing support to the kids financially?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, they manage their own things. I sometimes help with odd bits but nothing regular.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Alright. So next steps — I'll produce a fact-find summary and a proposal. Would you like a face-to-face to go through it, or are you happy with a phone or video follow-up?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "A phone call would be fine. Or video if that's easier for you. I'm okay either way.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, let's pencil in a follow-up in two weeks' time after I've had the statements. Does two weeks suit?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Two weeks is fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. I'll also include options on whether to keep the SIPP in drawdown as is, increase the drawdown slightly to cover travel if you want, or reduce drawdown to preserve capital. Which of those would you like modelled first?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Model all three please. I'd like to see the impact of modestly increasing withdrawals for travel and also the conservative route.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Will do. On the tax-free lump sum you mentioned earlier — if we can confirm the exact amount you took from the SIPP originally that helps with modelling, would you check that and send it?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes I'll check. I'm pretty certain it was around fifty-five thousand but I'll confirm.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. And you said the will is 2019 with a solicitor as executor — do you have the solicitor's contact details or should we ask you for them later?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I can find their contact and send it later, yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. One more thing — do you have any specific preferences around which child should be residuary beneficiary in case you wanted unequal split later? No need to decide now, just checking.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, it's equal. I don't favour one over the other.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, equal split noted. When we prepare the proposal we'll include an IHT estimate and possible mitigations like gifting, trusts or pension nominations. Does that sound okay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, yes please include that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Quick clarification — you mentioned monthly DB pension payments and monthly SIPP withdrawals. Are all payments into the same bank account?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes they all go into my current account at NatWest.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "NatWest current account, great. Would you be happy for us to show figures net of tax or gross in the proposals?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Net of tax would be more helpful to understand actual cashflow.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay we will present net cashflow. Another point — any hopes around leaving the flat to the kids or would you prefer it sold and proceeds split?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I think they'd sell it, both would prefer a cash inheritance rather than the property, but we can discuss when the time comes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, we'll note that they'd probably sell and split proceeds. On the DB pensions do you have survivor benefits for a potential spouse or dependants? I know you're widowed but sometimes there's a spouse's pension in the scheme.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, since my wife passed the survivor bit is irrelevant, but the schemes do offer spousal benefits originally, yes. There's no spouse now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Understood. Right — I'll prepare illustrations showing projected portfolio values, withdrawal scenarios and IHT estimates. Any other priorities for the proposal?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, that's pretty much it. Just keep it conservative and simple if possible.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "We will. One last admin check — contact details. Do you want us to use this email address on file or shall I confirm the best contact details later?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I didn't give an email on the form, sorry. It's david.harrison at — oh hang on, I shouldn't say that out loud on a call. I'll send it in an email to you after the call.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "No problem, you can email me later. I'll include my contact details in the follow-up. Before we finish, any questions for me now?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Only that, um, will you charge for the fact-find and proposals or is that part of advice?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good question. The fact-find and initial proposal are complimentary, but if you choose to proceed to implement our recommendations there will be an advice fee and platform charges. I'll set that out clearly in the paperwork.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Okay that's fair.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Right, that's everything I need for now. I'll send the consent forms and list of documents, and we'll speak in two weeks after I've reviewed the statements. Sound good?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Sounds good. Thank you very much, Tom.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "You're welcome David. Take care, and I hope the knees behave. Speak soon.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Thanks, goodbye.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Goodbye.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Oh — one tiny thing, sorry, before you go, can you confirm the postcode one more time, SW1V 3QQ?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes that's right, SW1V 3QQ.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Lovely, thank you.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No problem.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay now goodbye for real.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Goodbye.",
+      "timestamp": null
+    }
+  ],
+  "speakers": [
+    "advisor",
+    "client1"
+  ]
+}

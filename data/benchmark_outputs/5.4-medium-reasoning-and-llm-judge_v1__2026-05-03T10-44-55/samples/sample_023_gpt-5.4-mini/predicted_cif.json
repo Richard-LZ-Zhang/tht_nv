@@ -1,0 +1,220 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Angela",
+    "middle_names": "",
+    "last_name": "Brooks",
+    "known_as": "Angie",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Divorced",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "S High St",
+    "address_line_3": "",
+    "address_line_4": "Ohio",
+    "town_city": "Columbus",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Liam",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "65",
+    "occupation": "Registered Nurse",
+    "employer": "OhioHealth Riverside Methodist Hospital",
+    "employment_started": "Approximately 5-6 years ago",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Works rotating day and night shifts. Age 50. Sleep impacted by shift pattern."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment income - nursing salary",
+      "amount": "$5,200",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Child support",
+      "amount": "$450",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Occasional overtime may occur but is irregular and not relied upon.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Credit card minimum payment",
+        "amount": "$110",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,620",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "$180",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Internet",
+        "amount": "$68",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Childcare / after-school care",
+        "amount": "$320",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "School costs",
+        "amount": "$100",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "$650",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Gas and parking",
+        "amount": "$120",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "OhioHealth Retirement Plan",
+      "value": "$18,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client contributes enough to obtain employer match when cash flow allows. Possible prior plan may have been rolled into current plan. Exact administrator/provider uncertain.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings / credit union savings",
+      "provider": "Local credit union",
+      "value": "$1,250"
+    }
+  ],
+  "savings_and_investments_notes": "Client also keeps a small checking buffer. No separate current IRA or other investments confirmed.",
+  "health_client_1": {
+    "current_state_of_health": "Generally good",
+    "state_of_health_explanation": "Reports stress and back pain related to nursing shifts and lifting, but no major diagnosed condition.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "No will currently in place. Client wants children provided for and informally indicated sister as first choice guardian and brother as backup.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Primary objective is to ensure Liam and Maya are financially secure if anything happens to her. Wants to put basic protection and estate planning in place, including a will, guardianship nomination, and checking work life cover and pension beneficiaries. Also wants to build emergency savings from $1,250 toward about $3,000, pay down the credit card balance steadily, and reduce paycheck-to-paycheck financial stress."
+}

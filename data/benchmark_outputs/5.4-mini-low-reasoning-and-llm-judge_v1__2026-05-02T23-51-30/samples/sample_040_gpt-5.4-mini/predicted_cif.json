@@ -1,0 +1,201 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": "Dan",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Melissa",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "N Campbell Ave",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Chicago",
+    "county": null,
+    "country": "USA",
+    "move_in_date": "2019",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Ethan",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Sophie",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": null,
+    "occupation": "Marketing manager",
+    "employer": "BrightLine Media Group",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Monthly net pay about £5,400. Occasional small bonus. 401(k) with Fidelity."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Self-employed",
+    "desired_retirement_age": null,
+    "occupation": "Freelance graphic designer",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Average gross income about £1,200 per month, variable. Separate business account. IRA with Vanguard."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£5,400",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Freelance income",
+      "amount": "£1,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Average"
+    }
+  ],
+  "incomes_notes": "Client 1 receives occasional small bonus. No regular child benefit or other income mentioned.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Credit card minimum payments",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": "Minimums",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "£42,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "IRA",
+      "provider": "Vanguard",
+      "value": "£18,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Contributions to both pensions have been inconsistent. Client 1 likely contributing enough to get employer match, but not confirmed.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Standard savings account",
+      "provider": null,
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Around £6,000 to £6,500 combined across both accounts. No brokerage, crypto, ISA, premium bonds, or other investments mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place, done a couple of years ago.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Client 2 has named Client 1 as primary power of attorney; client 1 indicated theirs is set up too."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place, done a couple of years ago.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Client 2 has named Client 1 as primary power of attorney; client 1 indicated theirs is set up too."
+  },
+  "objectives": "Tighten the budget, build a proper emergency fund, explore debt consolidation options for credit cards and possibly the car loan, and review retirement and protection gaps. Also wants a practical plan rather than a lecture."
+}

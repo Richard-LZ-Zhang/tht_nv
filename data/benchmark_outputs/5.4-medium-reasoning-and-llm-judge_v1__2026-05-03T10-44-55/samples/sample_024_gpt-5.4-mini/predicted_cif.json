@@ -1,0 +1,216 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Dan",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": "Dan",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Elena",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": "Elena",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Seattle",
+    "county": null,
+    "country": "United States",
+    "move_in_date": "2014",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": null,
+    "employment_status": "Full-time",
+    "desired_retirement_age": "In 7 to 10 years; may phase into part-time first",
+    "occupation": "VP of Product Engineering",
+    "employer": "CloudHarbor Software Inc.",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "32% federal",
+    "notes": "Age 58. Compensation includes salary, annual bonus, and restricted stock. Maxes 401(k). No after-tax/mega backdoor contributions. Concerned about concentration risk due to tech-sector job and company stock."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": null,
+    "employment_status": "Full-time",
+    "desired_retirement_age": "In 7 to 10 years; may work a little longer than Dan",
+    "occupation": "Director of Community Partnerships",
+    "employer": "Regional nonprofit",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "32% federal",
+    "notes": "Age 50. Contributes to 403(b), about 10% or slightly more, enough to receive employer match."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$320,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "$80,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Restricted stock",
+      "amount": "$120,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$115,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Clients file married filing jointly. Dan said compensation may vary with market conditions; Elena said salary may be closer to $118,000 this year after a raise. No meaningful bonus for Elena. Social Security not yet being claimed.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "HELOC",
+        "amount": "$60,000",
+        "frequency": "current balance",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes",
+        "amount": "$18,000",
+        "frequency": "annual",
+        "priority": null,
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$680,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Rollover IRA",
+      "provider": "Vanguard",
+      "value": "$340,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "403(b)",
+      "provider": "TIAA",
+      "value": "$225,000",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Traditional IRA",
+      "provider": "Schwab",
+      "value": "$180,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "No defined benefit pensions. Dan said there is little to no Roth money. Elena's 403(b) is mostly target-date plus a couple of funds; Dan's 401(k) is more self-directed with index funds, international exposure, and some bonds.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Company stock (CloudHarbor shares / RSUs and purchased stock)",
+      "provider": "CloudHarbor Software Inc.",
+      "value": "$160,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage",
+      "provider": "Vanguard",
+      "value": "$550,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": "Bank of America",
+      "value": "$75,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Treasury ladder",
+      "provider": "TreasuryDirect",
+      "value": "$210,000"
+    }
+  ],
+  "savings_and_investments_notes": "Joint taxable brokerage holds mostly index funds, some cash sweep, and some legacy positions with unrealised gains. No municipal bonds. Treasury ladder estimated around $205,000 to $210,000. Dan's company stock is concentrated in CloudHarbor and subject to blackout windows.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Updated will in place",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Elena Carter named as primary for financial and healthcare decisions"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Updated will in place",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Dan Carter named as primary for financial and healthcare decisions"
+  },
+  "objectives": "Primary goals are to plan and ring-fence funding for a home renovation estimated at roughly $250,000 to $300,000, then transition into gradual retirement in about 7 to 10 years, likely with Dan reducing work first. They want better tax efficiency, lower concentration risk in tech and CloudHarbor stock, improve diversification across accounts, and maintain flexibility/liquidity over the next 5 years. They want to preserve capital but still achieve some growth, avoid becoming house-rich and cash-poor, and understand sustainable retirement withdrawals and tax-smart drawdown planning. Indicative retirement spending target discussed was about $180,000 to $200,000 per year."
+}

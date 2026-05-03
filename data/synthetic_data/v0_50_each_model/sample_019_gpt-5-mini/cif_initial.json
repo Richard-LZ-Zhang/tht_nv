@@ -1,0 +1,186 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Sophie",
+    "middle_names": "",
+    "last_name": "Marshall",
+    "known_as": "Sophie",
+    "pronouns": "she/her",
+    "date_of_birth": "1988-04-15",
+    "place_of_birth": "Bristol, England",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "07745 882 913",
+    "email_address": "sophie.marshall@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgage",
+    "postcode": "BS8 1TH",
+    "house_name_or_number": "12",
+    "street_name": "Clifton Hill",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Bristol",
+    "county": "Avon",
+    "country": "United Kingdom",
+    "move_in_date": "2019-06-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Oliver Marshall",
+      "date_of_birth": "2013-09-02",
+      "dependent_until": "2031-09-01"
+    },
+    {
+      "name": "Maya Marshall",
+      "date_of_birth": "2016-03-21",
+      "dependent_until": "2034-03-20"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ123456C",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "67",
+    "occupation": "Senior Software Engineer",
+    "employer": "BrightLayer Software Ltd",
+    "employment_started": "2016-02-15",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Works remotely three days a week. Eligible for company bonus and stock option plan."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary (BrightLayer)",
+      "amount": "£58,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Company bonus (average)",
+      "amount": "£4,200",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Mortgage repayment",
+        "amount": "£1,150",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£160",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities & broadband",
+        "amount": "£220",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution",
+      "provider": "BrightLayer Pension Scheme (Aviva)",
+      "value": "£42,000",
+      "policy_number": "BL-AV-87921"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£9,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "General investment account",
+      "provider": "Hargreaves Lansdown",
+      "value": "£6,800"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions. Fit and active.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place leaving assets to children; updated 2020.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build an emergency fund, increase pension contributions gradually, and save for children's education. Interested in simple, low-cost investments and reviewing mortgage overpayment options."
+}

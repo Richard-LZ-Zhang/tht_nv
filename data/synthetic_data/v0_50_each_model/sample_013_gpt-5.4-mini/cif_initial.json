@@ -1,0 +1,207 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "Thomas",
+    "last_name": "Mercer",
+    "known_as": "Dan",
+    "pronouns": "he/him",
+    "date_of_birth": "1966-04-18",
+    "place_of_birth": "Boston, MA",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "(617) 555-0198",
+    "email_address": "daniel.mercer@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "10065",
+    "house_name_or_number": "14",
+    "street_name": "East 72nd Street",
+    "address_line_3": "Apartment 9B",
+    "address_line_4": "",
+    "town_city": "New York",
+    "county": "New York",
+    "country": "United States",
+    "move_in_date": "2018-09-01",
+    "previous_addresses": "Previously rented in Boston; owns a second condo in Palm Beach, FL."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "67",
+    "occupation": "Partner, corporate and M&A attorney",
+    "employer": "Mercer & Vale LLP",
+    "employment_started": "2001-06-15",
+    "highest_rate_of_tax_paid": "37% federal income tax bracket",
+    "notes": "Primarily advises private equity and founder-owned businesses. Income supplemented by partnership distributions and occasional board fees."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Partnership draw",
+      "amount": "$42,500",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Board and consulting fees",
+      "amount": "$48,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Income varies with firm profitability and transaction volume.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Investment property mortgage",
+        "amount": "$4,250",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Condo association fees",
+        "amount": "$1,850",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Property taxes and insurance",
+        "amount": "$2,100",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$1,280,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "$860,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit cash balance plan",
+      "provider": "Mercer & Vale LLP",
+      "value": "$1,150,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Benefits are intended to support a flexible retirement from age 67 onward.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Charles Schwab",
+      "value": "$2,450,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Municipal bond portfolio",
+      "provider": "BofA Private Bank",
+      "value": "$1,100,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Money market reserve",
+      "provider": "J.P. Morgan",
+      "value": "$325,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Vacation property",
+      "provider": "Nantucket, MA",
+      "value": "$2,900,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Condominium",
+      "provider": "Palm Beach, FL",
+      "value": "$1,750,000"
+    }
+  ],
+  "savings_and_investments_notes": "Holds a diversified equity and fixed-income portfolio with two investment properties.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy and active; annual check-ups are routine.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will updated in 2022; primary beneficiaries are siblings and a charitable trust.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Named sister, Laura Mercer, as durable power of attorney for finances and healthcare."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Refine retirement planning so he can step back from full-time legal work at 67 while preserving lifestyle and charitable giving. Review investment property structure, tax efficiency, and estate planning, including beneficiary nominations and liquidity for potential future care costs."
+}

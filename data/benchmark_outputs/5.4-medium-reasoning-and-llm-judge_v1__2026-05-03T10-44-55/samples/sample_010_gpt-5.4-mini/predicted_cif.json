@@ -1,0 +1,206 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Dave",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Dave",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Helen",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Private rented",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "Oakwood Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Manchester",
+    "county": "Greater Manchester",
+    "country": "England",
+    "move_in_date": "2019",
+    "previous_addresses": "Previously lived in another rented property; details not provided."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "Yes - England",
+    "national_insurance_number": "",
+    "employment_status": "Full time employed",
+    "desired_retirement_age": "67",
+    "occupation": "Senior software support analyst",
+    "employer": "Northstar Systems Ltd",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Currently age 63. Full time. Take-home pay around £2,850 per month net. Still contributing to workplace pension with Aviva."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "Yes - England",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired; formerly local government administration. Occasional bookkeeping work.",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Currently age 69. Fully retired from local government administration, with occasional bookkeeping work averaging around £220 per month."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£2,850",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Pension income",
+      "amount": "£680",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Bookkeeping income",
+      "amount": "£220",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": "Current / occasional"
+    }
+  ],
+  "incomes_notes": "No benefits or other income stated.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Credit card minimum payment",
+        "amount": "£110",
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client2",
+        "name": "Credit card minimum payment",
+        "amount": "£90",
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "£1,050",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£172",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Gas and electricity",
+        "amount": "£190-£220",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution workplace pension",
+      "provider": "Aviva",
+      "value": "£22,400",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": "Greater Manchester Pension Fund",
+      "value": "£71,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Dave is still contributing to his workplace pension. Helen is already drawing her Greater Manchester Pension Fund pension at about £680 per month.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Easy access savings account",
+      "provider": "",
+      "value": "£1,900"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Premium Bonds",
+      "provider": "",
+      "value": "£500"
+    }
+  ],
+  "savings_and_investments_notes": "Savings are joint. Clients prefer emergency savings to be held in easy-access cash rather than investments.",
+  "health_client_1": {
+    "current_state_of_health": "Generally manageable",
+    "state_of_health_explanation": "No major health issues stated. Mild back stiffness from desk work; no diagnosis and not stopping him working.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place, updated a few years ago.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Generally okay",
+    "state_of_health_explanation": "Under GP review for high blood pressure; on medication and monitored.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place, updated a few years ago.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Budget more effectively, reduce reliance on credit cards, deal with existing card debt, build a modest easy-access emergency fund, and create more breathing room before Dave retires. Dave would also like advice later on how to use his Aviva pension at retirement."
+}

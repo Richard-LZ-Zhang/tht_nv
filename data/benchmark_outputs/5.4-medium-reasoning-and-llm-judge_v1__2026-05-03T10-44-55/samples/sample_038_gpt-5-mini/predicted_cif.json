@@ -1,0 +1,209 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "James",
+    "middle_names": "Oliver",
+    "last_name": "Harper",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1994-06-12",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Sophie",
+    "middle_names": null,
+    "last_name": "Harper",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1988-11-03",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned with a mortgage",
+    "postcode": "LS8 2DF",
+    "house_name_or_number": "14",
+    "street_name": "Riverside Drive",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Leeds",
+    "county": null,
+    "country": "United Kingdom",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Olivia",
+      "date_of_birth": "2017-04-22",
+      "dependent_until": null
+    },
+    {
+      "name": "Thomas",
+      "date_of_birth": "2020-12-05",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "65",
+    "occupation": "Mechanical Design Engineer",
+    "employer": "Northern Precision Engineering Ltd",
+    "employment_started": "2017",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Workplace auto-enrolment pension only; client estimated contributions around 5% employee and 3-4% employer. No self-employment, rental income or side gigs. Stable employment; no planned job change."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "65",
+    "occupation": "Manufacturing Process Engineer",
+    "employer": "Bristol Manufacturing Co",
+    "employment_started": "2012",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Workplace auto-enrolment pension only; client estimated contributions around 5% employee and 4% employer. Possible small previous pension pot from an earlier job, provider/value unknown. No self-employment, rental income or side gigs. Stable employment; no planned job change."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£42,500",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£48,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Child Benefit",
+      "amount": "£1,900",
+      "frequency": "annual",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "No other income sources disclosed. Both clients are employed only; no rental income, self-employment or side gigs.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client2",
+        "name": "Car finance",
+        "amount": "£280",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "£1,250",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "20 years remaining; fixed rate with about 2 years left on current deal"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£160",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "£220",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Nexus Pensions",
+      "value": "£18,400",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace pension",
+      "provider": "Bristol Corporate Pensions",
+      "value": "£34,200",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Both clients currently contribute through workplace auto-enrolment only and are considering increasing contributions later. Client 2 may also have a small previous pension pot from an earlier employer, provider and value unknown.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings (easy access)",
+      "provider": null,
+      "value": "£6,500"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and Shares ISA",
+      "provider": null,
+      "value": "£9,800"
+    }
+  ],
+  "savings_and_investments_notes": "Cash savings are held in an instant/easy access account. Stocks and Shares ISA is invested in mixed funds; provider not yet confirmed. Joint ongoing ISA contributions are around £100 per month combined. Clients prefer low-cost passive funds and would like an ethical tilt if suitable. No other savings or investments disclosed.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues or claims disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care needed.",
+    "will_exists": "No",
+    "information_about_will": "No will in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No power of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues or claims disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care needed.",
+    "will_exists": "No",
+    "information_about_will": "No will in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No power of attorney in place."
+  },
+  "objectives": "Primary priority is to build an emergency cash reserve first, then start/continue saving for the children's education, then increase pension contributions when affordable. Clients want to keep around six months' outgoings in cash, discussed as roughly £21,000-£24,000, with current cash savings of £6,500 and a possible monthly contribution of about £500 combined over the next year before reviewing pension increases. They are concerned about market volatility and want to balance liquidity for short-term family costs with tax-efficient long-term retirement saving. They are comfortable with some investment risk for long-term goals but prefer liquid safe cash for short-term needs. They would like recommendations comparing prioritising emergency cash versus pension top-ups, and prefer passive low-cost investing with a broadly ethical/low-carbon tilt where possible."
+}

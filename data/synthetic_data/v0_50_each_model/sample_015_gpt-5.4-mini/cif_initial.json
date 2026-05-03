@@ -1,0 +1,188 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Janet",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1957-04-18",
+    "place_of_birth": "Liverpool",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Divorced",
+    "home_phone": "",
+    "mobile_phone": "07123 456789",
+    "email_address": "janet.hughes@example.co.uk"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "L13 8DH",
+    "house_name_or_number": "24",
+    "street_name": "Stanley Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Liverpool",
+    "county": "Merseyside",
+    "country": "UK",
+    "move_in_date": "2019-09-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Ella Hughes",
+      "date_of_birth": "2010-06-12",
+      "dependent_until": "2028-06-30"
+    },
+    {
+      "name": "Thomas Hughes",
+      "date_of_birth": "2013-11-03",
+      "dependent_until": "2031-11-30"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 12 34 56 C",
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": "67",
+    "occupation": "School administrator",
+    "employer": "Liverpool City Council",
+    "employment_started": "2021-03-15",
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Works 3 days per week while supporting two children."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Part-time salary",
+      "amount": "£1,420",
+      "frequency": "monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child Benefit",
+      "amount": "£156",
+      "frequency": "monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Budget is tight and income is used mostly for rent, bills and school costs.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Catalog/credit card payment",
+        "amount": "£65",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£825",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£148",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and broadband",
+        "amount": "£210",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": "Local Government Pension Scheme",
+      "value": "£38,000",
+      "policy_number": "LGPS-449182"
+    }
+  ],
+  "pensions_notes": "Small deferred public sector pension expected at retirement.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings",
+      "provider": "Barclays",
+      "value": "£1,250"
+    }
+  ],
+  "savings_and_investments_notes": "Limited emergency savings only.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Wants help making sure monthly bills are affordable, building a small emergency fund, and understanding retirement income options while supporting two dependant children."
+}

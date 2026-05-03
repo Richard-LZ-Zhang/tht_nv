@@ -1,0 +1,225 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Emily",
+    "middle_names": "Rose",
+    "last_name": "Henderson",
+    "known_as": "Emily",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "David",
+    "middle_names": "Alan",
+    "last_name": "Henderson",
+    "known_as": "David",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned with a mortgage",
+    "postcode": "",
+    "house_name_or_number": "18",
+    "street_name": "Arborview Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Boston",
+    "county": "",
+    "country": "",
+    "move_in_date": "Early last year",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Sofia",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Noah",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "67",
+    "occupation": "Development Director",
+    "employer": "Nonprofit",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Likes current role for now; may step down eventually."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "67",
+    "occupation": "Partner in Commercial Litigation",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Income is variable beyond base salary due to bonus and irregular partner distributions; could continue slightly beyond age 67 or taper work earlier."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$145,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Year-end nonprofit bonus",
+      "amount": "",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$210,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Bonus",
+      "amount": "$35,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Average current"
+    },
+    {
+      "owner": "client2",
+      "name": "Partner distributions",
+      "amount": "",
+      "frequency": "Irregular",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "No rental income. David's partner distributions are irregular and not fixed. Emily receives a small year-end bonus.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace retirement plan",
+      "provider": "",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace retirement plan",
+      "provider": "",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Partnership retirement arrangement",
+      "provider": "",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both clients contribute enough to obtain full employer match and usually contribute more, though not always maximum amounts. No pensions are currently in payment. Old accounts do not appear material / have largely been consolidated.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage account",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Emergency cash reserve / savings and money market",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 plan - Sofia",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 plan - Noah",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "Joint brokerage account is mostly diversified funds with a small amount in individual stocks. Emily indicated the brokerage account is roughly 'mid six figures' but did not want to guess precisely. Emergency reserve covers more than a few months of expenses. Two 529 plans are already established, one for each child, and are still being contributed to. Emily's Roth IRA is mostly invested in funds with a small cash balance possible. There may be a few small additional bank savings accounts, but nothing major.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good health all round; no major health issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care concerns mentioned.",
+    "will_exists": "Yes, but may be out of date",
+    "information_about_will": "Client believes a will exists from some time ago, but it may need updating after the home purchase.",
+    "power_of_attorney": "Unsure",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good health all round; no major health issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "Never",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care concerns mentioned.",
+    "will_exists": "Yes, but may be out of date",
+    "information_about_will": "Client believes a will exists from some time ago, but it may need updating after the home purchase.",
+    "power_of_attorney": "Unsure",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Main priorities are retirement readiness and whether they are on track for retirement around age 67; improving tax efficiency; ensuring college funding for Sofia and Noah is properly in place; reviewing and updating protection and estate planning after the home purchase, including life cover, wills and powers of attorney; assessing whether they have enough cover and cash if one spouse died; improving cash-flow management around the mortgage and household costs; and reviewing investment structure / cash levels so they are neither too conservative nor taking unnecessary market risk."
+}

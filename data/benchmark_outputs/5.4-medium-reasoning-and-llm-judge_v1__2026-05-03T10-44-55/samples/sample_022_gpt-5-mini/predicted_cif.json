@@ -1,0 +1,184 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Richard",
+    "middle_names": "",
+    "last_name": "Morrison",
+    "known_as": "Rick",
+    "pronouns": "",
+    "date_of_birth": "1958",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Evelyn",
+    "middle_names": "",
+    "last_name": "Morrison",
+    "known_as": "Eve",
+    "pronouns": "",
+    "date_of_birth": "1959",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned with mortgage",
+    "postcode": "",
+    "house_name_or_number": "412",
+    "street_name": "Maplewood Ave",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Cleveland",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "1998",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Bank branch manager",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired in 2020. Formerly worked in banking as a branch manager."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Administrative assistant",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired earlier than client 1. Former administrative assistant."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Social Security",
+      "amount": "$1,450",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Social Security",
+      "amount": "$1,150",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Workplace pension",
+      "amount": "$6,000",
+      "frequency": "Yearly",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Household income is approximately $3,100 per month including the small workplace pension. Clients stated they pay little if any federal tax overall.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "$650",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax and insurance",
+        "amount": "$300",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Groceries, utilities and other essentials",
+        "amount": "$1,200-$1,500",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "joint",
+      "plan_type": "Workplace pension",
+      "provider": "",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution pension pot",
+      "provider": "",
+      "value": "$24,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Richard has a defined contribution pension pot in his sole name worth $24,500. It is not in drawdown and no income is currently being taken from it. Provider may be Nationwide but this was not confirmed. Joint workplace pension is already in payment.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": "",
+      "value": "$3,200"
+    }
+  ],
+  "savings_and_investments_notes": "Joint savings account is held as emergency cash and both clients have access to it. Clients prefer low-risk, liquid savings and would use savings first in an emergency.",
+  "health_client_1": {
+    "current_state_of_health": "Controlled hypertension",
+    "state_of_health_explanation": "Controlled hypertension, managed with medication.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care currently in place and no current expectation of needing it.",
+    "will_exists": "Yes",
+    "information_about_will": "Mutual wills. Broadly leave everything to each other, then to the children on second death.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Evelyn Morrison is Richard Morrison's attorney; they each hold power of attorney for the other."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Osteoarthritis, managed",
+    "state_of_health_explanation": "Uses a cane more for longer walks due to osteoarthritis; concerned about possible future care costs or home modifications.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care currently in place and no current expectation of needing it.",
+    "will_exists": "Yes",
+    "information_about_will": "Mutual wills. Broadly leave everything to each other, then to the children on second death.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Richard Morrison is Evelyn Morrison's attorney; they each hold power of attorney for the other."
+  },
+  "objectives": "Maintain a stable monthly budget, avoid taking on new debt, and preserve a small but larger emergency cash buffer for unexpected costs such as roof repairs, heating issues, car breakdowns, medical bills, or minor home accessibility modifications. Clients want simple, low-risk, liquid solutions, prefer savings first, and want to keep Richard's defined contribution pension pot largely intact unless access is absolutely necessary."
+}

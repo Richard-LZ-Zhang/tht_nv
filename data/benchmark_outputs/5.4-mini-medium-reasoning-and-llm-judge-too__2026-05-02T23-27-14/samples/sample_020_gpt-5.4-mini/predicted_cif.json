@@ -1,0 +1,198 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": "Alan",
+    "last_name": "Hughes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Helen",
+    "middle_names": "Jane",
+    "last_name": "Hughes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "Meols Drive",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Wirral",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "About 21-22 years ago",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former Police Inspector",
+    "employer": "Merseyside Police",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Retired from Merseyside Police."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former primary school teacher",
+    "employer": "Education",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Retired from teaching."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Police pension",
+      "amount": "£2,850",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Teacher pension",
+      "amount": "£1,650",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "SIPP drawdown",
+      "amount": "£9,600",
+      "frequency": "Annually",
+      "net_or_gross": null,
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "The joint drawdown is taken from the AJ Bell SIPP and is paid roughly monthly but set at an annual figure.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£420",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "About 18 months left"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit police pension",
+      "provider": "Merseyside Police / Merseyside scheme",
+      "value": "£620,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit teacher pension",
+      "provider": "Teacher pension scheme",
+      "value": "£410,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "AVC",
+      "provider": "Royal London",
+      "value": "£68,500",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP / drawdown",
+      "provider": "AJ Bell",
+      "value": "£185,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA, Stocks and Shares ISA, Premium Bonds, and General Investment Account",
+      "provider": null,
+      "value": "£291,500"
+    }
+  ],
+  "savings_and_investments_notes": "Joint holdings across a cash ISA, a stocks and shares ISA, Premium Bonds and a general investment account. Premium Bonds were described as mostly joint.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "General wear and tear; knees and back mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current care needs.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place, a few years old; review may be due.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "LPAs in place for both clients; each other appointed, with one of the children as replacement."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good health; mild blood pressure mentioned but nothing major.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current care needs.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place, a few years old; review may be due.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "LPAs in place for both clients; each other appointed, with one of the children as replacement."
+  },
+  "objectives": "Maintain sustainable retirement income, reduce volatility in invested assets, preserve flexibility around drawdown, and keep estate planning aligned with wishes so the surviving spouse is secure first and children are supported later."
+}

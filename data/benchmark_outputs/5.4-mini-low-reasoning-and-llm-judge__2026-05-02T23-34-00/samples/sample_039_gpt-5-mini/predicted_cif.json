@@ -1,0 +1,240 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Ethan",
+    "middle_names": null,
+    "last_name": "Marquez",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "August 17, 1992",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Alyssa",
+    "middle_names": null,
+    "last_name": "Chen",
+    "known_as": "Aly",
+    "pronouns": null,
+    "date_of_birth": "March 2, 1994",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned / Primary residence",
+    "postcode": "94107",
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "San Francisco",
+    "county": null,
+    "country": "United States",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Liam",
+      "date_of_birth": "November 4, 2018",
+      "dependent_until": null
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": "May 22, 2021",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": "60",
+    "occupation": "Head of Logistics and Distribution",
+    "employer": "NorthStar Freight Solutions",
+    "employment_started": "A few years ago",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Base salary around £220,000 per year plus bonuses and long-term incentives of roughly £85,000 per year."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Regional Operations Manager",
+    "employer": "Coastline Hospitality Group",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Base salary around £82,000 per year plus profit share of about £18,000 per year."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment salary",
+      "amount": "£220,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus and long-term incentives",
+      "amount": "£85,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Employment salary",
+      "amount": "£82,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Profit share",
+      "amount": "£18,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from two investment properties",
+      "amount": "£72,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends and interest",
+      "amount": "£24,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage payments, taxes and insurance across primary residence and investment properties",
+        "amount": "£7,800",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401k",
+      "provider": "Vanguard",
+      "value": "£420,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Deferred compensation",
+      "provider": "NorthStar",
+      "value": "£265,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401k",
+      "provider": "Fidelity",
+      "value": "£138,000",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "IRA",
+      "provider": "Schwab",
+      "value": "£95,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client 1 also mentioned a private equity position worth about £350,000, though this is illiquid and not a pension.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage account",
+      "provider": "Schwab",
+      "value": "£1,150,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": null,
+      "value": "£120,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment property",
+      "provider": null,
+      "value": "£780,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment property",
+      "provider": null,
+      "value": "£640,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Private equity position",
+      "provider": null,
+      "value": "£350,000"
+    }
+  ],
+  "savings_and_investments_notes": "Properties are investment properties. Client 1 described the private equity holding as illiquid.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health concerns reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Wills exist.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Mutual powers of attorney are in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health concerns reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Wills exist.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Mutual powers of attorney are in place."
+  },
+  "objectives": "Preserve and grow the portfolio; buy one more multi-family property within the next 18-24 months; fund the children’s education; plan for Ethan to retire at 60; improve tax efficiency and succession/estate planning; manage liquidity and volatility around the planned property acquisition."
+}

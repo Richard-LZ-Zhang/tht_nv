@@ -1,0 +1,203 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Daniel",
+    "middle_names": "R.",
+    "last_name": "Hernandez",
+    "known_as": "Dan",
+    "pronouns": "",
+    "date_of_birth": "1976-04-12",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Margaret",
+    "middle_names": "L.",
+    "last_name": "Foster",
+    "known_as": "Maggie",
+    "pronouns": "",
+    "date_of_birth": "1968-11-03",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "",
+    "house_name_or_number": "1423",
+    "street_name": "Lakeside Drive",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Antonio",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "2015",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Isabella Hernandez",
+      "date_of_birth": "2011",
+      "dependent_until": ""
+    },
+    {
+      "name": "Lucas Hernandez",
+      "date_of_birth": "2008",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes - United States",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Early 60s (not decided)",
+    "occupation": "Elementary school teacher",
+    "employer": "San Antonio Independent School District",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Still contributing to workplace 403(b) through payroll. Likely to stay teaching for now."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes - United States",
+    "national_insurance_number": "",
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": "Not specifically planned; may be sooner than client 1",
+    "occupation": "Paralegal",
+    "employer": "Garcia & Bloom LLP",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Still contributing to workplace 401(k), but less since part-time. May pick up more hours if available."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$52,800",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$28,500",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Child tax credit",
+      "amount": "$1,200",
+      "frequency": "annual",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Clients estimated joint net take-home pay at around $5,000 per month for modelling purposes. They file taxes jointly.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan repayment",
+        "amount": "$320",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Credit card balance (interest-bearing)",
+        "amount": "$2,000",
+        "frequency": "outstanding balance",
+        "priority": "high",
+        "timeframe": "pay down quickly"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "$1,250",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance / property tax (escrow estimate)",
+        "amount": "$300",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "403(b)",
+      "provider": "Vanguard",
+      "value": "$18,400",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$12,200",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both are active workplace plans with ongoing contributions. Client 1 estimated contribution at about 5%; client 2 about 3%. Employer match exists on both plans but exact percentages are unknown. Policy/account numbers and beneficiary designations to be checked later.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Emergency savings account",
+      "provider": "",
+      "value": "$3,200"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency savings is held in a regular low-interest savings account and is liquid. Clients want instant access and discussed an emergency fund target of $6,000 to $8,000. They are considering using part of the current savings to clear the high-interest credit card and then rebuilding the fund over 6 to 12 months. No existing college savings account; considering starting a 529 with an initial target of $200 per month total.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "In pretty good health; no major issues.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care needs anticipated at present.",
+    "will_exists": "No",
+    "information_about_will": "Would like a recommendation to set up a will and guardianship arrangements.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "High blood pressure managed with medication.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care needs anticipated at present.",
+    "will_exists": "No",
+    "information_about_will": "Would like a recommendation to set up a will and guardianship arrangements.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Primary goals are to get organised financially, build the emergency fund from $3,200 toward a target of $6,000 to $8,000, pay down the high-interest $2,000 credit card balance, and start college savings for Isabella and Lucas, potentially via a 529 plan. They want to review whether retirement is on track, assess current pension contributions and employer matching, and receive recommendations on wills, powers of attorney, guardianship, life insurance review, and beneficiary checks. They are more concerned about college costs in the near term, while also wanting retirement planning reviewed."
+}

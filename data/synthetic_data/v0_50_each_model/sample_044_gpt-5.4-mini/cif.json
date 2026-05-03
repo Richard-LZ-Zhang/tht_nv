@@ -1,0 +1,246 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": null,
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Lauren",
+    "middle_names": null,
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Cleveland Heights",
+    "county": null,
+    "country": "US",
+    "move_in_date": "2012",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Emily",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Jack",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "62-65",
+    "occupation": "Director of Manufacturing Engineering",
+    "employer": "Great Lakes Precision Systems",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receives an annual bonus."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "62-65",
+    "occupation": "Owner, boutique interior design studio",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Draws variable income from her business."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Business income",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Household also receives rental income from one of three investment properties.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage interest",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property costs",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Upkeep",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": null,
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Rollover IRA",
+      "provider": null,
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SEP IRA",
+      "provider": null,
+      "value": null,
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage portfolio",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Municipal bond ladder",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash reserves",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 plans",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Lakefront vacation home",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Family residence",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Other property holdings",
+      "provider": null,
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Includes substantial assets, multiple property holdings, and a lakefront vacation home.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Updated will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Power of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Updated will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Power of attorney in place."
+  },
+  "objectives": "Retire comfortably by age 62 to 65 while preserving their lifestyle, supporting college funding, improving tax efficiency, and strengthening estate planning. David is also increasingly focused on market volatility as retirement planning becomes more immediate."
+}

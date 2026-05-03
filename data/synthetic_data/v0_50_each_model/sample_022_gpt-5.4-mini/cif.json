@@ -1,0 +1,184 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Robert",
+    "middle_names": "J",
+    "last_name": "Miller",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Linda",
+    "middle_names": "",
+    "last_name": "Miller",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Own outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "2012-06-15",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Former bank branch manager",
+    "employer": "Retired from JPMorgan Chase",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Receives Social Security and a small bank pension."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Former administrative assistant",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "No current employment income."
+  },
+  "incomes": [
+    {
+      "owner": "joint",
+      "name": "Social Security benefits",
+      "amount": "$3,450",
+      "frequency": "monthly",
+      "net_or_gross": "",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bank pension",
+      "amount": "$650",
+      "frequency": "monthly",
+      "net_or_gross": "",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Income is used to cover day-to-day living costs and medical expenses.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Credit card payment",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Insurance",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "JPMorgan Chase",
+      "value": "$145,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "",
+      "value": "$38,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Pension and retirement accounts are small and being drawn down cautiously.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "",
+      "value": "$9,800"
+    }
+  ],
+  "savings_and_investments_notes": "Cash savings are limited and kept for emergencies.",
+  "health_client_1": {
+    "current_state_of_health": "Manageable",
+    "state_of_health_explanation": "Mild hypertension.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Basic power of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Manageable",
+    "state_of_health_explanation": "Arthritis.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Basic power of attorney in place."
+  },
+  "objectives": "Maintain a stable retirement budget, cover essential living and medical costs, and protect limited savings if costs rise."
+}

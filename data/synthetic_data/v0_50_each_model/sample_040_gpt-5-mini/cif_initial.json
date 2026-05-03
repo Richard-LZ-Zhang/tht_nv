@@ -1,0 +1,195 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Alicia",
+    "middle_names": "",
+    "last_name": "Ramirez",
+    "known_as": "Ali",
+    "pronouns": "she/her",
+    "date_of_birth": "1968-04-15",
+    "place_of_birth": "San Diego, CA",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "619-555-4123",
+    "email_address": "alicia.ramirez@gmail.com"
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Ramirez",
+    "known_as": "Dan",
+    "pronouns": "he/him",
+    "date_of_birth": "1958-09-02",
+    "place_of_birth": "Los Angeles, CA",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "619-555-7890",
+    "email_address": "dan.ramirez@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Renter",
+    "postcode": "92104",
+    "house_name_or_number": "423",
+    "street_name": "S Centre St",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Diego",
+    "county": "San Diego County",
+    "country": "USA",
+    "move_in_date": "2019-06-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Mateo Ramirez",
+      "date_of_birth": "2012-07-10",
+      "dependent_until": "2030-07-10"
+    },
+    {
+      "name": "Isabel Ramirez",
+      "date_of_birth": "2016-03-22",
+      "dependent_until": "2034-03-22"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Senior Marketing Producer",
+    "employer": "BrightLine Creative Agency",
+    "employment_started": "2015-08-01",
+    "highest_rate_of_tax_paid": "22%",
+    "notes": "Works in digital campaigns and content production."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Part-time / Retired",
+    "desired_retirement_age": "Fully retired",
+    "occupation": "Former Art Director / Freelance Consultant",
+    "employer": "Freelance (occasional contracts)",
+    "employment_started": "2019-01-15",
+    "highest_rate_of_tax_paid": "22%",
+    "notes": "Collects Social Security; takes occasional freelance design jobs."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$3,800",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Social Security",
+      "amount": "$1,200",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Freelance design income",
+      "amount": "$300",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Household runs a tight monthly budget; income covers essentials with little discretionary spend.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$320",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "until 2026-11"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$1,850",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities & Internet",
+        "amount": "$240",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$12,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Traditional IRA",
+      "provider": "Fidelity",
+      "value": "$18,200",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Small, low-balance retirement accounts; client2 relies mainly on Social Security.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": "Local credit union",
+      "value": "$2,400"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency fund limited; no significant investments or equity.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major conditions; occasional seasonal allergies.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Takes medication for high blood pressure; mobile and independent.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Stabilise monthly cashflow, build a small emergency fund of at least $5,000 over the next 3–4 years, and plan modest retirement drawdown to cover living expenses when client1 retires."
+}

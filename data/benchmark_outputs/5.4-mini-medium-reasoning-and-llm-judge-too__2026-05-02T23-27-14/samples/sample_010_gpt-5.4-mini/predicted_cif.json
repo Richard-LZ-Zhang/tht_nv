@@ -1,0 +1,206 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Dave",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": "Dave",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Helen",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Private rented",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "Oakwood Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Manchester",
+    "county": null,
+    "country": "England",
+    "move_in_date": "2019",
+    "previous_addresses": "Another rented property before the current home."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "England",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed full time",
+    "desired_retirement_age": "67",
+    "occupation": "Senior software support analyst",
+    "employer": "Northstar Systems Ltd",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Take-home pay about £2,850 per month net. Has a workplace pension with Aviva."
+  },
+  "employment_client_2": {
+    "country_domiciled": "England",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired / occasional casual work",
+    "desired_retirement_age": null,
+    "occupation": "Former local government administration; occasional bookkeeping",
+    "employer": "Local government",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receives a pension of about £680 per month and occasional bookkeeping income of about £220 per month on average."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£2,850",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Pension",
+      "amount": "£680",
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Bookkeeping",
+      "amount": "£220",
+      "frequency": "Occasional",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Barclaycard minimum payment",
+        "amount": "£110",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client2",
+        "name": "Lloyds minimum payment",
+        "amount": "£90",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "£1,050",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£172",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Gas and electricity",
+        "amount": "£190-£220",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension / defined contribution",
+      "provider": "Aviva",
+      "value": "£22,400",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": "Greater Manchester Pension Fund",
+      "value": "£71,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings / easy access account",
+      "provider": null,
+      "value": "£1,900"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Premium Bonds",
+      "provider": null,
+      "value": "£500"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Generally okay",
+    "state_of_health_explanation": "Mild back stiffness from sitting at a desk for long periods.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place a few years ago.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Generally okay",
+    "state_of_health_explanation": "Under GP review for high blood pressure; on medication and monitored.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place a few years ago.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Budget better, reduce reliance on credit cards, build a small cash emergency fund, and prepare for Dave's retirement at age 67."
+}

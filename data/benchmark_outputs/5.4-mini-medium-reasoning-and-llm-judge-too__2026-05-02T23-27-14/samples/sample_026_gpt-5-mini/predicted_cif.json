@@ -1,0 +1,202 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Alan",
+    "middle_names": "",
+    "last_name": "Price",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "10 April 1958",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Marie",
+    "middle_names": "",
+    "last_name": "Price",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "22 September 1959",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned with mortgage",
+    "postcode": "SW4",
+    "house_name_or_number": "12",
+    "street_name": "Arlington Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "",
+    "move_in_date": "1995",
+    "previous_addresses": "No previous addresses in the last 3 years; at this address since 1995."
+  },
+  "dependants": [
+    {
+      "name": "Oliver",
+      "date_of_birth": "17 March 2013",
+      "dependent_until": "2031"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Former admin officer",
+    "employer": "HM Revenue & Customs",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired from HM Revenue & Customs. Receives state pension and Civil Service pension."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed / freelance",
+    "desired_retirement_age": "",
+    "occupation": "Freelance graphic designer",
+    "employer": "Self-employed",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Income varies month to month. Self-assessment completed annually. Average net income is about £1,200 per month after expenses."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£9,840",
+      "frequency": "yearly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Civil Service Pension",
+      "amount": "£11,200",
+      "frequency": "yearly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Freelance graphic design income",
+      "amount": "£1,200",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Alan said the pension amounts are net-ish / after tax as received. Marie's freelance income is variable, averaging about £1,200 net per month.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "£450",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£150",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "£200",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "State Pension",
+      "provider": "",
+      "value": "£9,840",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Civil Service Pension Scheme",
+      "provider": "Civil Service Pension Scheme",
+      "value": "£11,200",
+      "policy_number": "CSP-1958-AP"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Personal Pension",
+      "provider": "Standard Life",
+      "value": "£6,000",
+      "policy_number": "SL-1970-MP"
+    }
+  ],
+  "pensions_notes": "Alan's civil service pension pays monthly; the state pension is paid weekly/every four weeks into the bank account. Marie has stopped regular contributions to her Standard Life pension and intends to leave it invested for now.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Current account",
+      "provider": "Lloyds",
+      "value": "£2,500"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£1,200"
+    }
+  ],
+  "savings_and_investments_notes": "The Lloyds current account is in Alan's name but used by both. The Nationwide cash ISA was believed to be joint.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No health concerns stated.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Wills with Green & Co in Bristol; prepared around 2015/2016.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No health concerns stated.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Wills with Green & Co in Bristol; prepared around 2015/2016.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Maintain the home and cover essential living costs, support Oliver's school activities, and build a small emergency fund of about £2,000-£3,000 over the next six months. They want to preserve capital, keep money liquid, and avoid high-risk or stock-market investments."
+}

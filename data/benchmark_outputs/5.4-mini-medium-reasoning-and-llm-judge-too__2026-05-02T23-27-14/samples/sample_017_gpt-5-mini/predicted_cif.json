@@ -1,0 +1,230 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Emily",
+    "middle_names": "Rose",
+    "last_name": "Carter",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "15 June 1994",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Samuel",
+    "middle_names": "David",
+    "last_name": "Khan",
+    "known_as": "Sam",
+    "pronouns": null,
+    "date_of_birth": "2 November 1996",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Joint mortgage",
+    "postcode": null,
+    "house_name_or_number": "14",
+    "street_name": "Kensington Park Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "London",
+    "county": null,
+    "country": null,
+    "move_in_date": "2019",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Director",
+    "desired_retirement_age": null,
+    "occupation": "Director of Carter Hospitality Ltd",
+    "employer": "Carter Hospitality Ltd",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Receives a director’s salary and dividends; company uses retained earnings for dividends; business accounts use Xero."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": null,
+    "occupation": "Director of Fundraising",
+    "employer": "GreenFuture Trust",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Salary of about £48,000; basic pension contribution only and no significant flexible benefits mentioned."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Director's salary",
+      "amount": "£120,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "annual"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividends",
+      "amount": "£150,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "annual"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£48,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "annual"
+    },
+    {
+      "owner": "joint",
+      "name": "Gross rental income from buy-to-let properties",
+      "amount": "£36,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "annual"
+    }
+  ],
+  "incomes_notes": "Household gross income is mainly Emily’s salary and dividends, Sam’s salary, and gross rental income from two jointly owned buy-to-let properties.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Business loan",
+        "amount": "£1,200",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "£3,500",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Household bills",
+        "amount": "£1,200",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": null,
+      "value": "£420,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": null,
+      "value": "£95,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace pension",
+      "provider": null,
+      "value": "£78,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Preserved final salary / DB transfer",
+      "provider": null,
+      "value": "£310,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Emily is considering consolidating her workplace pension into her SIPP. Sam wants a DB transfer value analysis for his preserved final-salary pension.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Managed investment portfolio",
+      "provider": "Argentum/Argenta (unclear)",
+      "value": "£850,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings / instant access accounts",
+      "provider": "Instant access accounts",
+      "value": "£120,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Business shareholding in Carter Hospitality Ltd",
+      "provider": "Carter Hospitality Ltd",
+      "value": "£650,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Buy-to-let property",
+      "provider": null,
+      "value": "£720,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Buy-to-let property",
+      "provider": null,
+      "value": "£495,000"
+    }
+  ],
+  "savings_and_investments_notes": "The £120,000 cash includes roughly £100,000 personal savings and about £20,000 business float. The managed portfolio is held jointly on a third-party platform. The two buy-to-let properties are jointly owned and mortgaged; no offshore bonds mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Has a will with business succession provisions; beneficiaries include sister and nieces.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Has a will and is reviewing it for tax planning.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Capital preservation and reduced volatility; tax efficiency on dividends and rental income; pension consolidation; estate planning and IHT mitigation to pass properties and the business stake to the next generation; and a simpler long-term retirement plan with some growth but less downside risk."
+}

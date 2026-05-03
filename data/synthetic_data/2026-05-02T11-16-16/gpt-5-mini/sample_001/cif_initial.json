@@ -1,0 +1,224 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Sophie",
+    "middle_names": "A.",
+    "last_name": "Reynolds",
+    "known_as": "Sophie",
+    "pronouns": "she/her",
+    "date_of_birth": "1993-08-14",
+    "place_of_birth": "Bristol, England",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "F",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+44 7702 123456",
+    "email_address": "sophie.reynolds@example.co.uk"
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Morris",
+    "known_as": "Dan",
+    "pronouns": "he/him",
+    "date_of_birth": "1986-11-02",
+    "place_of_birth": "Leeds, England",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "M",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+44 7708 654321",
+    "email_address": "dan.morris@example.co.uk"
+  },
+  "current_address": {
+    "ownership_status": "Owns - primary residence (mortgaged); owns 2 buy-to-let properties",
+    "postcode": "SW3 4PL",
+    "house_name_or_number": "18",
+    "street_name": "Chelsea Park Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "Greater London",
+    "country": "United Kingdom",
+    "move_in_date": "2018-06-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ123456C",
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Associate, Corporate Law",
+    "employer": "Harrison & Blake LLP",
+    "employment_started": "2017-09-04",
+    "highest_rate_of_tax_paid": "45%",
+    "notes": "Specialist in M&A; frequent international travel."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "AB987654D",
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Operations Manager",
+    "employer": "Harbour & Co. Hotels",
+    "employment_started": "2014-03-10",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Responsible for multiple sites across southern England."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£120,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£55,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income (2 BTL)",
+      "amount": "£18,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage 1",
+        "amount": "£1,200",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage 2",
+        "amount": "£950",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Primary residence mortgage",
+        "amount": "£2,750",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax & utilities (estimate)",
+        "amount": "£450",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution",
+      "provider": "Aviva Workplace Pension",
+      "value": "£420,000",
+      "policy_number": "AVW-0923456"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Personal SIPP",
+      "provider": "Hargreaves Lansdown",
+      "value": "£320,000",
+      "policy_number": "HL-SIPP-55821"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace pension",
+      "provider": "Standard Life",
+      "value": "£85,000",
+      "policy_number": "SL-EMP-7732"
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Former employer DB transfer value (held consolidated)",
+      "provider": "Mercer Trustees (consolidated)",
+      "value": "£250,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Investment portfolio (UK & global equities, bonds)",
+      "provider": "Fidelity Wealth",
+      "value": "£1,200,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "£125,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Equity property portfolio (2 buy-to-let)",
+      "provider": "Private",
+      "value": "£1,100,000"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Cash ISA / emergency fund",
+      "provider": "Nationwide",
+      "value": "£45,000"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will prepared 2021; solicitor: Bowers & Co.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "Occasional vaper",
+    "cigarettes_per_day": "",
+    "smoker_since": "2018-01-01",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will prepared 2019; executor: spouse",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Preserve capital and tax-efficient growth, plan for retirement at c.65, diversify property exposure and consolidate some pensions into tax-efficient wrappers. Review estate planning and update wills to reflect cross-jurisdiction assets."
+}

@@ -1,0 +1,176 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Robert",
+    "middle_names": "J",
+    "last_name": "Miller",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1956-04-18",
+    "place_of_birth": "Chicago, IL",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(312) 555-0148",
+    "email_address": "robert.miller@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Linda",
+    "middle_names": "",
+    "last_name": "Miller",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1958-09-02",
+    "place_of_birth": "Milwaukee, WI",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(312) 555-0193",
+    "email_address": "linda.miller@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Own outright",
+    "postcode": "60618",
+    "house_name_or_number": "4217",
+    "street_name": "N Kedzie Ave",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "Cook County",
+    "country": "United States",
+    "move_in_date": "2012-06-15",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "66",
+    "occupation": "Former bank branch manager",
+    "employer": "Retired from JPMorgan Chase",
+    "employment_started": "1980-08-01",
+    "highest_rate_of_tax_paid": "22% federal income tax bracket",
+    "notes": "Receives Social Security and a small bank pension."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "65",
+    "occupation": "Former administrative assistant",
+    "employer": "Retired",
+    "employment_started": "1983-09-01",
+    "highest_rate_of_tax_paid": "12% federal income tax bracket",
+    "notes": "No current employment income."
+  },
+  "incomes": [
+    {
+      "owner": "joint",
+      "name": "Social Security benefits",
+      "amount": "$3,450",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bank pension",
+      "amount": "$650",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Income is used to cover day-to-day living costs and medical expenses.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Credit card minimum payment",
+        "amount": "$95",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes and insurance",
+        "amount": "$520",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "$240",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "JPMorgan Chase",
+      "value": "$145,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$38,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Pension and retirement accounts are small and being drawn down cautiously.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": "Bank of America",
+      "value": "$9,800"
+    }
+  ],
+  "savings_and_investments_notes": "Cash savings are limited and kept for emergencies.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Mild hypertension, controlled with medication.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic wills completed in 2021.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as primary attorney-in-fact."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Arthritis in knees; otherwise stable.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as primary attorney-in-fact."
+  },
+  "objectives": "Maintain a stable monthly budget in retirement and make sure essential bills are covered. They would like guidance on protecting their small savings and making sure any remaining pension income is used efficiently."
+}

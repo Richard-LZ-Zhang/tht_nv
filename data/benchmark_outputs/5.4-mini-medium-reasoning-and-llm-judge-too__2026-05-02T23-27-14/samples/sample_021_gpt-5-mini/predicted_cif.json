@@ -1,0 +1,181 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": null,
+    "last_name": "Harris",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "12 April 1967",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Margaret",
+    "middle_names": "Anne",
+    "last_name": "Harris",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "30 September 1958",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": "18",
+    "street_name": "Willoughby Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Oxford",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "circa 25 years ago",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former software engineer; occasional freelance consultancy",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired from full-time work in 2023. Occasional consultancy is sporadic and not relied upon for regular income."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Retired",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receives state pension as regular income. Personal pension is deferred and not currently being drawn."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Workplace defined contribution pension",
+      "amount": "£14,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "£9,600",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Interest and dividends",
+      "amount": "£1,200",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Freelance consultancy for David is occasional/sporadic and not relied upon as regular income.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£1,800",
+        "frequency": "annually",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and broadband",
+        "amount": "£2,100",
+        "frequency": "annually",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution pension",
+      "provider": "Acorn",
+      "value": "£120,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Personal pension",
+      "provider": null,
+      "value": "£18,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "David's Acorn workplace pension remains invested. Margaret's personal pension is deferred.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": null,
+      "value": "£24,500"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and Shares ISA",
+      "provider": null,
+      "value": "£16,200"
+    }
+  ],
+  "savings_and_investments_notes": "Cash is split between easy-access savings and current account. The ISA is mainly in funds/trackers; provider to confirm. They prefer to keep some growth exposure but remain cautious.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally good; no major problems.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "None appointed"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Arthritis mainly in the knees; it can flare up and slows mobility.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "Possible future care needs",
+    "long_term_care_explanation": "May need more help in future because of knee arthritis.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "None appointed"
+  },
+  "objectives": "Preserve capital, generate reliable income, maintain liquidity for emergencies and travel, keep a six-to-twelve-month cash buffer, take a cautious/low-volatility investment approach, and leave a modest legacy to their two adult children. They want flexibility for possible future care costs, some inflation protection, and to keep risk controlled while still allowing limited growth."
+}

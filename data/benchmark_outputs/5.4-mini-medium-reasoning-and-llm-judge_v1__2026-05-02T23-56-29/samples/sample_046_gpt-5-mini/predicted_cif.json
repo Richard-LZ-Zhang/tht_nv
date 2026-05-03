@@ -1,0 +1,197 @@
+{
+  "client_1": {
+    "title": "Dr.",
+    "first_name": "Laura",
+    "middle_names": "M.",
+    "last_name": "Hughes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1988-05-12",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": "R.",
+    "last_name": "Moreno",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1976-11-03",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "Walnut Street",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Boston",
+    "county": null,
+    "country": "USA",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Full time",
+    "desired_retirement_age": "65",
+    "occupation": "Associate professor",
+    "employer": "Wellington-Bates University",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Full time",
+    "desired_retirement_age": "65",
+    "occupation": "Fleet supervisor",
+    "employer": "NorthStar Logistics",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Net salary",
+      "amount": "$6,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Net salary",
+      "amount": "$4,100",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Adjunct teaching and overtime",
+      "amount": "$6,000",
+      "frequency": "Yearly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "$2,100",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Car loan",
+        "amount": "$420",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Home insurance and property tax",
+        "amount": "$450",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "403(b) defined contribution",
+      "provider": "Vanguard",
+      "value": "$68,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k) defined contribution",
+      "provider": "Fidelity",
+      "value": "$42,300",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit university pension",
+      "provider": "Wellington-Bates University",
+      "value": null,
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Laura also mentioned a possible small old employer retirement plan worth a couple of thousand, but this was not confirmed.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "$9,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "High-yield emergency savings",
+      "provider": "Ally Bank",
+      "value": "$15,800"
+    }
+  ],
+  "savings_and_investments_notes": "Joint emergency fund held at Ally Bank. Client mentioned a possible additional small older retirement account but it was not confirmed.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "In good health and a non-smoker.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; stored with their lawyer and copies kept at home. Spouse named where relevant.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable POA naming spouse Dan."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "In good health and a non-smoker.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; stored with their lawyer and copies kept at home. Spouse named where relevant.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable POA naming spouse Laura."
+  },
+  "objectives": "Build retirement savings to supplement Laura's pension, accelerate or shorten the mortgage, maintain a 3-6 month emergency fund, review beneficiary designations, consolidate smaller retirement accounts, and explore retirement timing/scenarios in light of market volatility."
+}

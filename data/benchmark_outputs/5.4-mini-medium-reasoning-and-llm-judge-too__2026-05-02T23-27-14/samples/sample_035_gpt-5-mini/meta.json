@@ -1,0 +1,22 @@
+{
+  "sample_id": "sample_035_gpt-5-mini",
+  "generator_model": "gpt-5-mini",
+  "generator_seed": "run-2026-05-02:35",
+  "scenario": {
+    "country": "UK",
+    "household": "retired_couple",
+    "client_1_age_bracket": "55-64",
+    "wealth_tier": "affluent (comfortable income, multiple pensions, ISA / 401k etc.)",
+    "client_1_occupation_sector": "retail / hospitality",
+    "client_2_age_bracket": "65-74",
+    "client_2_occupation_sector": "retired"
+  },
+  "style_example_source": "synthetic_transcript2",
+  "input_sample_dir": "data/synthetic_data/v0_50_each_model/sample_035_gpt-5-mini",
+  "input_files": {
+    "cif": "data/synthetic_data/v0_50_each_model/sample_035_gpt-5-mini/cif.json",
+    "transcript": "data/synthetic_data/v0_50_each_model/sample_035_gpt-5-mini/transcript.json",
+    "narrative": "data/synthetic_data/v0_50_each_model/sample_035_gpt-5-mini/narrative.txt",
+    "meta": "data/synthetic_data/v0_50_each_model/sample_035_gpt-5-mini/meta.json"
+  }
+}

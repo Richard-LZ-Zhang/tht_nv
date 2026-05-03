@@ -1,0 +1,225 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Alan",
+    "middle_names": null,
+    "last_name": "Whitmore",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "12 April 1958",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Margaret",
+    "middle_names": null,
+    "last_name": "Whitmore",
+    "known_as": "Maggie",
+    "pronouns": null,
+    "date_of_birth": "30 September 1959",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": null,
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Bournemouth",
+    "county": null,
+    "country": "UK",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Edward",
+      "date_of_birth": null,
+      "dependent_until": "1 July 2026"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Occasional consultancy for local hotels",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Sometimes higher rate",
+    "notes": "Retired; ad hoc consultancy work only."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Occasional guest lectures",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Sometimes higher rate",
+    "notes": "Retired; occasional guest lectures with small honoraria."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "SIPP drawdown",
+      "amount": "£32,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Hospitality pension",
+      "amount": "£6,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Defined benefit university pension",
+      "amount": "£46,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Buy-to-let rental income",
+      "amount": "£28,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends from investments",
+      "amount": "£12,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Rental income is gross before expenses; dividends are gross. Alan also has occasional consultancy income, but it is ad hoc and not regular employment.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Holiday home interest-only remortgage",
+        "amount": "£1,250",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax and utilities for main residence",
+        "amount": "£420",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Maintenance and insurance for buy-to-lets",
+        "amount": "£1,100",
+        "frequency": "Annually",
+        "priority": null,
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": null,
+      "value": "£420,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": null,
+      "value": "£620,000",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Additional personal pensions",
+      "provider": null,
+      "value": "£185,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "SIPP provider to confirm later. Additional personal pensions are across a couple of old employer plans and personal arrangements.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and Shares ISA",
+      "provider": "Vanguard",
+      "value": "£360,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General investment account",
+      "provider": "Fidelity",
+      "value": "£540,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Various accounts",
+      "value": "£48,000"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major conditions reported; generally good health.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place with Barnes & Co; Edward is the primary beneficiary.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Joint lasting power of attorney registered with the Office of the Public Guardian."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Mild hypertension, stable on medication.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place with Barnes & Co; Edward is the primary beneficiary.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Joint lasting power of attorney registered with the Office of the Public Guardian."
+  },
+  "objectives": "Preserve capital, generate a sustainable retirement income, reduce inheritance tax, formalise estate planning, consider consolidation of the property portfolio, and avoid being forced to sell investments after market falls."
+}

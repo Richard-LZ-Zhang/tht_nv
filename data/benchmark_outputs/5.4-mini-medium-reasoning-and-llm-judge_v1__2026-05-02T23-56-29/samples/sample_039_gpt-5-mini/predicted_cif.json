@@ -1,0 +1,240 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Ethan",
+    "middle_names": "",
+    "last_name": "Marquez",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "August 17, 1992",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Alyssa",
+    "middle_names": "",
+    "last_name": "Chen",
+    "known_as": "Aly",
+    "pronouns": "",
+    "date_of_birth": "March 2, 1994",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned",
+    "postcode": "94107",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Francisco",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Liam",
+      "date_of_birth": "November 4, 2018",
+      "dependent_until": ""
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": "May 22, 2021",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "60",
+    "occupation": "Head of Logistics and Distribution",
+    "employer": "NorthStar Freight Solutions",
+    "employment_started": "A few years ago",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Base salary around $220,000 per year plus roughly $85,000 a year in bonuses and long-term incentives."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "65 (flexible)",
+    "occupation": "Regional Operations Manager",
+    "employer": "Coastline Hospitality Group",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Base salary around $82,000 per year plus about $18,000 a year in profit share."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$220,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus and long-term incentives",
+      "amount": "$85,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Base salary",
+      "amount": "$82,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Profit share",
+      "amount": "$18,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from two investment properties",
+      "amount": "$72,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends and interest",
+      "amount": "$24,500",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Rental income is from two investment properties. Dividends and interest come from the brokerage account and dividends.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage payments, taxes and insurance",
+        "amount": "$7,800",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401k",
+      "provider": "Vanguard",
+      "value": "$420,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Deferred compensation",
+      "provider": "NorthStar",
+      "value": "$265,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401k",
+      "provider": "Fidelity",
+      "value": "$138,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "IRA",
+      "provider": "Schwab",
+      "value": "$95,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage account",
+      "provider": "Schwab",
+      "value": "$1,150,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "",
+      "value": "$120,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment property",
+      "provider": "",
+      "value": "$780,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment property",
+      "provider": "",
+      "value": "$640,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Private equity stake",
+      "provider": "",
+      "value": "$350,000"
+    }
+  ],
+  "savings_and_investments_notes": "They also own a primary residence in San Francisco and two investment properties. The private equity stake is illiquid.",
+  "health_client_1": {
+    "current_state_of_health": "Healthy",
+    "state_of_health_explanation": "No major health concerns.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; guardianship arrangements for the children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Mutual powers of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Healthy",
+    "state_of_health_explanation": "No major health concerns.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; guardianship arrangements for the children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Mutual powers of attorney in place."
+  },
+  "objectives": "Preserve and grow the portfolio; buy one more multi-family property within the next 18 to 24 months; fund the children’s education; pursue tax-efficient investing and succession planning; support Ethan retiring at age 60, with Alyssa flexible around 65; maintain sufficient liquidity and emergency funds while minimizing capital gains and market-risk around the planned acquisition."
+}

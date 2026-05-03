@@ -1,0 +1,216 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Dan",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Elena",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Seattle",
+    "county": null,
+    "country": "USA",
+    "move_in_date": "2014",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Full-time",
+    "desired_retirement_age": null,
+    "occupation": "VP of Product Engineering",
+    "employer": "CloudHarbor Software Inc.",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "32% federal",
+    "notes": "Salary about $320,000 base; annual bonus around $80,000; restricted stock around $120,000 annually. Maxes 401(k). Concentrated in company/tech stock."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Full-time",
+    "desired_retirement_age": null,
+    "occupation": "Director of Community Partnerships",
+    "employer": "Regional nonprofit",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "32% federal",
+    "notes": "Salary about $115,000 to $118,000. Contributes enough to get the employer match in the 403(b)."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$320,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "$80,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Restricted stock",
+      "amount": "$120,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$115,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Dan also receives restricted stock and bonus compensation; Elena does not have a bonus.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "HELOC",
+        "amount": "$60,000",
+        "frequency": "current balance",
+        "priority": null,
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes",
+        "amount": "$18,000",
+        "frequency": "annual",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$680,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Rollover IRA",
+      "provider": "Vanguard",
+      "value": "$340,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "403(b)",
+      "provider": "TIAA",
+      "value": "$225,000",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Traditional IRA",
+      "provider": "Schwab",
+      "value": "$180,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Dan's old workplace plan was rolled into the Vanguard IRA. Elena's 403(b) is mostly target-date. No defined benefit pensions mentioned.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Company stock",
+      "provider": "CloudHarbor Software Inc.",
+      "value": "$160,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage",
+      "provider": "Vanguard",
+      "value": "$550,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": "Bank of America",
+      "value": "$75,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Treasury ladder",
+      "provider": "TreasuryDirect",
+      "value": "$210,000"
+    }
+  ],
+  "savings_and_investments_notes": "Joint taxable brokerage holds index funds, some cash sweep, and some legacy positions. Treasury ladder may be slightly over $200,000. Home value discussed as around $2.1M to $2.2M, but no dedicated asset field in the template.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Updated will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as primary for financial and healthcare decisions."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Updated will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as primary for financial and healthcare decisions."
+  },
+  "objectives": "Plan for renovation funding and keep a separate renovation pool; gradually retire in about 7 to 10 years (possibly Dan first); reduce tech concentration/risk; improve tax efficiency; preserve capital with some growth; stay flexible for the house project and retirement timing."
+}

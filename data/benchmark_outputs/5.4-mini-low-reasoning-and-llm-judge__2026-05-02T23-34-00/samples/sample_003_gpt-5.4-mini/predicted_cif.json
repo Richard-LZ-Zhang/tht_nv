@@ -1,0 +1,245 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Alicia",
+    "middle_names": "Marie",
+    "last_name": "Bennett",
+    "known_as": "Ali",
+    "pronouns": "she/her",
+    "date_of_birth": "1991",
+    "place_of_birth": "Seattle",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Divorced",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Own home",
+    "postcode": null,
+    "house_name_or_number": "742",
+    "street_name": "E Roy Street",
+    "address_line_3": "Apartment 1204",
+    "address_line_4": null,
+    "town_city": "Seattle",
+    "county": null,
+    "country": "USA",
+    "move_in_date": "2022",
+    "previous_addresses": "Ballard; Capitol Hill"
+  },
+  "dependants": [
+    {
+      "name": "Noah",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "62-63",
+    "occupation": "Chief Development Officer",
+    "employer": "Harbor Futures Foundation",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Current role. Salary $210,000 gross annually. Bonus averages about $35,000 gross annually. Biweekly payroll. Also receives dividends, investment income, and an annual family trust distribution."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$210,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "$35,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Average"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends",
+      "amount": null,
+      "frequency": "Irregular",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Investment income",
+      "amount": null,
+      "frequency": "Irregular",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Family trust distribution",
+      "amount": null,
+      "frequency": "Annual",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Dividends are mixed between joint holdings and client1's own name. Investment income mainly from taxable brokerage and mutual fund dividends. Trust distribution is from a family trust and is not huge but useful.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Primary home mortgage",
+        "amount": "$4,250",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Vacation condo mortgage",
+        "amount": "$1,650",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Property tax",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Insurance",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "HOA dues",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401k",
+      "provider": "Fidelity",
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "403b",
+      "provider": "TIAA",
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": null,
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Fidelity 401k is the current contribution account. TIAA 403b is an old employer plan left sitting. Vanguard traditional IRA came from rollovers and old contributions. No spouse pension mentioned.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage",
+      "provider": "Schwab",
+      "value": null
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "Fidelity",
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 plan",
+      "provider": null,
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Also mentioned: property equity across five properties, including two rentals, a vacation condo, the primary home, and an Arizona apartment. Investment mix is mostly diversified funds with some individual equities. No loans against investments. Emergency cash around six months. Joint 529s are for Noah and Maya.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Updated will in place. Guardians named for the children. Revocable trust set up.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Sister Lauren Bennett is attorney-in-fact under power of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Protect the children first, improve cashflow and tax efficiency across the properties, keep investments and retirement planning on track for a comfortable early-sixties retirement, and simplify estate planning/tax administration."
+}

@@ -1,0 +1,207 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Robert",
+    "middle_names": "Alan",
+    "last_name": "Whitaker",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1957-04-18",
+    "place_of_birth": "Chicago, IL",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(312) 555-0148",
+    "email_address": "robert.whitaker@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Linda",
+    "middle_names": "Marie",
+    "last_name": "Whitaker",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1965-09-02",
+    "place_of_birth": "Milwaukee, WI",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(312) 555-0196",
+    "email_address": "linda.whitaker@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Own outright",
+    "postcode": "60657",
+    "house_name_or_number": "1428",
+    "street_name": "Waveland Ave",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "Cook County",
+    "country": "US",
+    "move_in_date": "2004-06-15",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Emily Whitaker",
+      "date_of_birth": "2004-11-23",
+      "dependent_until": "2027-06-01"
+    },
+    {
+      "name": "Jacob Whitaker",
+      "date_of_birth": "2008-03-10",
+      "dependent_until": "2029-06-01"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "70",
+    "occupation": "Senior Compliance Officer",
+    "employer": "Great Lakes Bank",
+    "employment_started": "2012-08-01",
+    "highest_rate_of_tax_paid": "24% federal income tax bracket",
+    "notes": "Planning a gradual transition to part-time work before full retirement."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Manufacturing Project Engineer",
+    "employer": "Midwest Industrial Systems",
+    "employment_started": "2010-05-17",
+    "highest_rate_of_tax_paid": "22% federal income tax bracket",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$9,200",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$7,400",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividend income",
+      "amount": "$1,200",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "Household income is steady and primarily salary-based, with modest investment income from a taxable brokerage account.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$465",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "12 months remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax",
+        "amount": "$8,900",
+        "frequency": "annually",
+        "priority": "high",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance",
+        "amount": "$165",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$420,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$265,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both clients expect to rely on workplace retirement plans and Social Security, with no defined benefit pension reported.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account",
+      "provider": "Chase",
+      "value": "$48,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Charles Schwab",
+      "value": "$76,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Series I savings bonds",
+      "provider": "US Treasury",
+      "value": "$12,000"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency fund and short-term savings are held conservatively; investment balances are modest relative to retirement age.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy with controlled blood pressure.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Updated will prepared in 2021.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse is named as primary financial and medical power of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse is named as primary financial and medical power of attorney."
+  },
+  "objectives": "Review retirement readiness for both clients, confirm income drawdown strategy, and ensure the household has adequate protection and estate planning in place. They would also like guidance on balancing college support for their children with preserving retirement savings."
+}

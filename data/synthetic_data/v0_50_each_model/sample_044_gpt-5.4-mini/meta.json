@@ -1,0 +1,15 @@
+{
+  "sample_id": "sample_044_gpt-5.4-mini",
+  "seed": "run-2026-05-02:44",
+  "model": "gpt-5.4-mini",
+  "scenario": {
+    "country": "US",
+    "household": "couple_with_dependants",
+    "client_1_age_bracket": "45-54",
+    "wealth_tier": "high_net_worth (multiple properties, significant investments, sizeable pensions)",
+    "client_1_occupation_sector": "engineering / manufacturing",
+    "client_2_age_bracket": "45-54",
+    "client_2_occupation_sector": "self-employed / small business owner"
+  },
+  "style_example_source": "synthetic_transcript2"
+}

@@ -1,0 +1,194 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Emily",
+    "middle_names": "Rose",
+    "last_name": "Harrington",
+    "known_as": "Em",
+    "pronouns": "she/her",
+    "date_of_birth": "1986-09-14",
+    "place_of_birth": "Manchester",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Divorced",
+    "home_phone": "",
+    "mobile_phone": "07721 483912",
+    "email_address": "emily.harrington@example.co.uk"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Private tenant",
+    "postcode": "M14 5PX",
+    "house_name_or_number": "24",
+    "street_name": "Ashfield Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Manchester",
+    "county": "Greater Manchester",
+    "country": "UK",
+    "move_in_date": "2021-06-18",
+    "previous_addresses": "Lived in a rented flat in Salford before moving here."
+  },
+  "dependants": [
+    {
+      "name": "Oliver Harrington",
+      "date_of_birth": "2014-03-22",
+      "dependent_until": "2032-06-30"
+    },
+    {
+      "name": "Sophie Harrington",
+      "date_of_birth": "2017-11-05",
+      "dependent_until": "2035-06-30"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 48 19 63 C",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Senior Software Engineer",
+    "employer": "NorthStar Digital Ltd",
+    "employment_started": "2018-04-09",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Works hybrid from home and the Manchester office; eligible for annual bonus."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Net salary",
+      "amount": "£4,150",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "£4,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "typical"
+    }
+  ],
+  "incomes_notes": "Bonus varies by company performance; no other regular household income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£285",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "remaining 14 months"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£1,250",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£168",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and broadband",
+        "amount": "£215",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Aviva",
+      "value": "£32,500",
+      "policy_number": "AV-8921746"
+    }
+  ],
+  "pensions_notes": "Employer contributes 5% and client contributes 5% via salary sacrifice.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£8,400"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Instant access savings",
+      "provider": "Monzo",
+      "value": "£3,200"
+    }
+  ],
+  "savings_and_investments_notes": "Cash reserves kept for emergencies and school costs; no stock market investments at present.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place naming guardians for the children.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Review protection needs as a single parent, make sure the children are financially secure if anything happens to her, and start building a modest long-term investment plan alongside her workplace pension."
+}

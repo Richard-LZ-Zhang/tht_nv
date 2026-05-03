@@ -1,0 +1,190 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Sophie",
+    "middle_names": null,
+    "last_name": "Marshall",
+    "known_as": "Sophie",
+    "pronouns": null,
+    "date_of_birth": "12 April 1986",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": "James",
+    "last_name": "Rowe",
+    "known_as": "Dan",
+    "pronouns": null,
+    "date_of_birth": "29 November 1983",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": null,
+    "house_name_or_number": "14",
+    "street_name": "Clifton Park Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Bristol",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "2018 (summer)",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "66",
+    "occupation": "Store manager",
+    "employer": null,
+    "employment_started": "2016",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Works in retail for a smaller local supermarket chain. Contributes through payroll at minimum rate currently; occasional store bonus not regular."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": "60",
+    "occupation": "Police constable",
+    "employer": "Avon and Somerset Police",
+    "employment_started": "2011",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Police salary with automatic contributions to a defined benefit police pension scheme."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£28,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£36,800",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Both salaries are paid monthly. Occasional overtime for Daniel and occasional store bonus for Sophie, but neither is regular.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "£850",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£130",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and broadband",
+        "amount": "£160",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Mobile phones",
+        "amount": "£80",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution workplace pension",
+      "provider": null,
+      "value": "£9,200",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Police defined benefit pension scheme",
+      "provider": "Force pension administration / Avon and Somerset Police",
+      "value": "£42,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Daniel’s figure was described as a transfer value shown on the statement, not an annual income. Sophie also mentioned a small old pension pot from a part-time job years ago, but no details were provided.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": null,
+      "value": "£6,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General savings account",
+      "provider": null,
+      "value": "£3,200"
+    }
+  ],
+  "savings_and_investments_notes": "Joint liquid savings total about £9,600. They would prefer to leave the ISA untouched if possible. Around £120 interest a year was mentioned across the savings. They are considering keeping savings in cash or splitting future contributions into cash and stocks and shares ISA.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Minor knee injury in 2019, fully recovered",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build a 3-6 month emergency fund, with a target of 6 months if possible; make modest mortgage overpayments; increase Cash ISA contributions; plan pensions ahead of retirement; consider whether some future savings should go into stocks and shares ISA; review protection options and consider lasting power of attorney."
+}

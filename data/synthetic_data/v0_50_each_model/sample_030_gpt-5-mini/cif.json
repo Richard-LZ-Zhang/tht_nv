@@ -1,0 +1,217 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Oliver",
+    "middle_names": "James",
+    "last_name": "Harrington",
+    "known_as": "Ollie",
+    "pronouns": "he/him",
+    "date_of_birth": "1958-09-14",
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Margaret",
+    "middle_names": "Anne",
+    "last_name": "Harrington",
+    "known_as": "Maggie",
+    "pronouns": "she/her",
+    "date_of_birth": "1966-03-22",
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Own - main residence (joint). Also jointly own 2 buy-to-let properties and a holiday home (interest-only remortgage)",
+    "postcode": "BS8 1TR",
+    "house_name_or_number": "12",
+    "street_name": "Clifton Park",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Bristol",
+    "county": "Avon",
+    "country": "UK",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK resident",
+    "national_insurance_number": null,
+    "employment_status": "Semi-retired (formerly creative director); occasional consultancy work",
+    "desired_retirement_age": null,
+    "occupation": "Creative Director (retired) / consultant",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Semi-retired; takes occasional consultancy work."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK resident",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Retired",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receiving State Pension."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Private pension (transferred final-salary annuity)",
+      "amount": "£42,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "State Pension",
+      "amount": "£10,400",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income (2 buy-to-let properties)",
+      "amount": "£28,800",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Occasional consultancy fees",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Income comprises a transferred final-salary annuity for client1, client2's State Pension and gross rental receipts from two buy-to-let properties. Consultancy fees are occasional.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Remortgage on holiday home (interest only)",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax and utilities (main residence)",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Property maintenance / lettings fees (ongoing for buy-to-let holdings)",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit (deferred DB)",
+      "provider": null,
+      "value": "£520,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution SIPP",
+      "provider": null,
+      "value": "£480,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SIPP",
+      "provider": null,
+      "value": "£165,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client1 holds a substantial deferred DB pension plus a sizable SIPP. Client2 holds a SIPP and is receiving State Pension.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": null,
+      "value": "£320,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General investment account",
+      "provider": null,
+      "value": "£450,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": null,
+      "value": "£120,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "VCT holdings",
+      "provider": null,
+      "value": "£85,000"
+    }
+  ],
+  "savings_and_investments_notes": "Sizeable investment assets across ISA, general investment account, cash and VCT holdings.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; executors named.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place; executors named.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve capital and secure an annual income to maintain lifestyle; optimise tax-efficient pension drawdown and estate transmission to adult children. Review hands-on buy-to-let holdings and consider lower-maintenance alternatives due to concern about market volatility."
+}

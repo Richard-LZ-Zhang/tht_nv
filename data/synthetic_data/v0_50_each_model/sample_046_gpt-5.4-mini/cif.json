@@ -1,0 +1,196 @@
+{
+  "client_1": {
+    "title": "Dr.",
+    "first_name": "Emily",
+    "middle_names": "Jane",
+    "last_name": "Carter",
+    "known_as": "Emily",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(608) 555-0138",
+    "email_address": "emily.carter@example.com"
+  },
+  "client_2": {
+    "title": "Mr.",
+    "first_name": "Michael",
+    "middle_names": "Andrew",
+    "last_name": "Carter",
+    "known_as": "Mike",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(614) 555-0174",
+    "email_address": "michael.carter@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Own with mortgage",
+    "postcode": "",
+    "house_name_or_number": "214",
+    "street_name": "Maple Grove Drive",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Madison",
+    "county": "",
+    "country": "US",
+    "move_in_date": "",
+    "previous_addresses": "Relocated from Columbus."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "",
+    "occupation": "Associate professor of education",
+    "employer": "University of Wisconsin–Madison",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "22% federal tax bracket",
+    "notes": "Earns occasional seminar honoraria."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "",
+    "occupation": "Logistics operations manager",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "22% federal tax bracket",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$6,800",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Base salary",
+      "amount": "$7,250",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Both salaries are paid by direct deposit. Emily also receives occasional seminar honoraria.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$465",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "remaining 3 years"
+      },
+      {
+        "owner": "joint",
+        "name": "Credit card minimum payments",
+        "amount": "$180",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage payment",
+        "amount": "$2,150",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Property taxes and homeowners insurance",
+        "amount": "$410",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "403(b)",
+      "provider": "TIAA",
+      "value": "$118,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$142,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both clients contribute through payroll.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account",
+      "provider": "",
+      "value": "$24,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "",
+      "value": "$18,300"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Brokerage account",
+      "provider": "",
+      "value": "$9,800"
+    }
+  ],
+  "savings_and_investments_notes": "Investing is conservative and focused on retirement.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place naming spouse.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as attorney-in-fact."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place naming spouse.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as attorney-in-fact."
+  },
+  "objectives": "Review retirement readiness, improve the efficiency of workplace retirement contributions, confirm they are on track for a mid-to-late 60s retirement, and protect their emergency reserve while keeping the family budget steady."
+}

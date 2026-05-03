@@ -1,0 +1,189 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Eleanor",
+    "middle_names": "M.",
+    "last_name": "Garcia",
+    "known_as": "Eleanor",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": "503 555 0172",
+    "email_address": "eleanor.garcia@gmail.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owner with mortgage",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Portland",
+    "county": null,
+    "country": null,
+    "move_in_date": "2016",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Oregon resident; single filer",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": "Mid-60s (flexible, not fixed)",
+    "occupation": "Development Director",
+    "employer": "Northwest Community Health Foundation",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Day job at Northwest Community Health Foundation. Also receives speaking and consulting income and manages quarterly estimated taxes for consulting income."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£108,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Speaking and consulting income",
+      "amount": "£6,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "£2,400",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Client also mentioned quarterly estimated taxes for consulting income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Mortgage payment",
+        "amount": "£2,150",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property taxes and homeowners insurance",
+        "amount": "£6,200",
+        "frequency": "Annual",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "403(b)",
+      "provider": "Vanguard",
+      "value": "£245,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "£84,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Charles Schwab",
+      "value": "£68,200",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client indicated the Fidelity 401(k) is from a previous employer and may be rolled over. Client wants to keep the Roth IRA at Schwab as Roth.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Vanguard",
+      "value": "£135,400"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings / high-yield savings",
+      "provider": "Ally",
+      "value": "£28,000"
+    }
+  ],
+  "savings_and_investments_notes": "Client also mentioned index funds, some dividend stocks, and some socially responsible / ESG-style funds within the Vanguard 403(b).",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will executed in 2019.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Sister Maria Lopez"
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve and grow retirement assets; reduce taxable drag and improve tax efficiency; consolidate accounts sensibly using a phased rollover approach; keep the Roth IRA at Schwab; explore sustainable/ESG investing; model philanthropy planning including a donor-advised fund; manage market volatility and sequence-of-returns risk; start with phased rollover and tax-aware options; include Social Security estimates and replacement income modeling around 70% to 80% of current income."
+}

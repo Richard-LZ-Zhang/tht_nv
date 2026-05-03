@@ -1,0 +1,242 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "Alan",
+    "last_name": "Henderson",
+    "known_as": "Dave",
+    "pronouns": "he/him",
+    "date_of_birth": "1974-08-19",
+    "place_of_birth": "Cleveland, Ohio",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(216) 555-0148",
+    "email_address": "david.henderson@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Lauren",
+    "middle_names": "Michelle",
+    "last_name": "Henderson",
+    "known_as": "",
+    "pronouns": "she/her",
+    "date_of_birth": "1976-03-07",
+    "place_of_birth": "Columbus, Ohio",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(216) 555-0193",
+    "email_address": "lauren.henderson@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "44108",
+    "house_name_or_number": "2841",
+    "street_name": "Fairmount Blvd",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Cleveland Heights",
+    "county": "Cuyahoga County",
+    "country": "US",
+    "move_in_date": "2012-06-15",
+    "previous_addresses": "Prior residence in Shaker Heights, OH; earlier address in Chicago, IL."
+  },
+  "dependants": [
+    {
+      "name": "Emily Henderson",
+      "date_of_birth": "2009-11-02",
+      "dependent_until": "2027-06-01"
+    },
+    {
+      "name": "Jack Henderson",
+      "date_of_birth": "2012-04-18",
+      "dependent_until": "2030-06-01"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Director of Manufacturing Engineering",
+    "employer": "Great Lakes Precision Systems, Inc.",
+    "employment_started": "2016-09-01",
+    "highest_rate_of_tax_paid": "37%",
+    "notes": "Leads plant automation and capital equipment strategy; eligible for annual bonus and stock awards."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "62",
+    "occupation": "Owner, boutique interior design studio",
+    "employer": "Henderson Interiors LLC",
+    "employment_started": "2014-05-12",
+    "highest_rate_of_tax_paid": "32%",
+    "notes": "Operates a small design and renovation consultancy with two contractors and seasonal cash flow."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$18,500",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "$32,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    },
+    {
+      "owner": "client2",
+      "name": "Business drawings",
+      "amount": "$9,500",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "$4,200",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Primary household income from client 1 salary and client 2 business. Rental income from one of three investment properties.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Primary mortgage interest-only repayment",
+        "amount": "$3,650",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Investment property mortgage",
+        "amount": "$1,480",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes and insurance",
+        "amount": "$1,350",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities, maintenance and landscaping",
+        "amount": "$950",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity Investments",
+      "value": "$1,420,000",
+      "policy_number": "FK-8842031"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Rollover IRA",
+      "provider": "Vanguard",
+      "value": "$680,000",
+      "policy_number": "VI-2201948"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SEP IRA",
+      "provider": "Charles Schwab",
+      "value": "$310,000",
+      "policy_number": "CS-7710054"
+    }
+  ],
+  "pensions_notes": "Combined retirement assets are substantial and diversified across employer plan, IRA, and self-employed retirement plan.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage portfolio",
+      "provider": "Morgan Stanley",
+      "value": "$2,350,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Municipal bond ladder",
+      "provider": "J.P. Morgan",
+      "value": "$780,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash and money market reserves",
+      "provider": "Citizens Bank",
+      "value": "$265,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 college savings plans",
+      "provider": "College Savings Iowa / Vanguard",
+      "value": "$145,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Vacation home",
+      "provider": "Lakefront property in Michigan",
+      "value": "$1,150,000"
+    }
+  ],
+  "savings_and_investments_notes": "Includes multiple properties and a sizable taxable portfolio. Primary residence is owned outright; one lake house is held for family use and one condo is rented out.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No significant ongoing conditions. Annual physicals up to date.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Updated will completed in 2023 with guardianship provisions for children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as primary agent for both financial and medical powers of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy; manages mild seasonal allergies.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Updated estate documents aligned with client 1.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as primary agent for both financial and medical powers of attorney."
+  },
+  "objectives": "Retire comfortably by age 62-65 while maintaining current lifestyle and travel plans. Review investment strategy, tax efficiency, college funding for the children, and estate planning across multiple properties and retirement accounts."
+}

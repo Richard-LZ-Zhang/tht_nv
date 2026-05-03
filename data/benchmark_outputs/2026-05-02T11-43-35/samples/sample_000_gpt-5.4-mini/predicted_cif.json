@@ -1,0 +1,183 @@
+{
+  "client_1": {
+    "title": "Mrs",
+    "first_name": "Maggie",
+    "middle_names": "",
+    "last_name": "Wilson",
+    "known_as": "Maggie",
+    "pronouns": "",
+    "date_of_birth": "1955",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Wilson",
+    "known_as": "David",
+    "pronouns": "",
+    "date_of_birth": "1953",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "",
+    "country": "",
+    "move_in_date": "2001",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Local Authority Administrator",
+    "employer": "Local Authority",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired in 2020"
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Maintenance Supervisor",
+    "employer": "Housing Department",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired in 2018"
+  },
+  "incomes": [
+    {
+      "owner": "Maggie",
+      "name": "State Pension",
+      "amount": "900-1000",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "Maggie",
+      "name": "LGPS Pension",
+      "amount": "100",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "David",
+      "name": "State Pension",
+      "amount": "950",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "Maggie",
+        "name": "Council Tax",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "David",
+        "name": "Utilities",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "Joint",
+        "name": "Credit Card Minimum Payment",
+        "amount": "180",
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "Maggie",
+      "plan_type": "LGPS",
+      "provider": "Local Authority",
+      "value": "68000",
+      "policy_number": ""
+    },
+    {
+      "owner": "David",
+      "plan_type": "Defined Contribution",
+      "provider": "To be confirmed",
+      "value": "14500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "Joint",
+      "investment_type": "Cash Savings",
+      "provider": "Building Society",
+      "value": "Thousands"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Arthritis in hands and knees.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "One of the kids."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Mild high blood pressure, controlled.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "One of the kids."
+  },
+  "objectives": "To efficiently manage pensions and savings, ensuring income stability."
+}

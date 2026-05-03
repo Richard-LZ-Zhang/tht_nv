@@ -1,0 +1,197 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Lauren",
+    "middle_names": "Elizabeth",
+    "last_name": "Whitaker",
+    "known_as": "Lauren",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": "Female",
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Own",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Chicago",
+    "county": null,
+    "country": "USA",
+    "move_in_date": "May 2016",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "60 to 65",
+    "occupation": "Director of Development",
+    "employer": "Midwest Community Arts Foundation",
+    "employment_started": "2017",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Current gross salary $128,000 plus typical gross bonus of $12,000. Contributes around 12.5% of salary to the 401(k), mostly pre-tax, with employer match noted. Has basic life cover through work and possibly short-term disability."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$128,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Typical bonus",
+      "amount": "$12,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividends",
+      "amount": "$3,600",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "$485",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage",
+        "amount": "$2,150",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Property taxes and homeowners insurance",
+        "amount": "$740",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$410,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Fidelity",
+      "value": "$118,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Charles Schwab",
+      "value": "$76,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Also mentioned a taxable brokerage account and high-yield savings account, but these are captured in savings and investments rather than pensions. No employer pension or defined benefit pension.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage",
+      "provider": null,
+      "value": "$96,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings",
+      "provider": null,
+      "value": "$42,500"
+    }
+  ],
+  "savings_and_investments_notes": "Taxable brokerage is mostly index funds and dividend holdings. Savings is used as emergency and house-related buffer.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues reported; annual checkups only.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care concerns reported. Mentioned mother had some mobility issues later in life, but nothing diagnosed for client.",
+    "will_exists": "Yes",
+    "information_about_will": "Will updated in full after buying the house.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Sister, Melissa Whitaker, named as power of attorney for both financial and healthcare decisions."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Determine whether Lauren can retire in about 12 years (roughly age 60 to 65) and still live comfortably; assess whether the current nest egg is sufficient; review whether to increase 401(k) or IRA contributions; consider pre-tax versus Roth contribution mix; avoid a future tax bomb; and decide whether cash savings is too high or should be redeployed."
+}

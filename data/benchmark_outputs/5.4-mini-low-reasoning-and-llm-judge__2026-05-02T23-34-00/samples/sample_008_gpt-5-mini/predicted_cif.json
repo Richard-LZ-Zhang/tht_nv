@@ -1,0 +1,246 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Ava",
+    "middle_names": "L.",
+    "last_name": "Reynolds",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1992",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "ava.reynolds@gmail.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Mateo",
+    "middle_names": null,
+    "last_name": "Garcia",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1994",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "mateo.garcia@hotmail.com"
+  },
+  "current_address": {
+    "ownership_status": null,
+    "postcode": "98109",
+    "house_name_or_number": "438",
+    "street_name": "Fairview Ave N",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Seattle",
+    "county": null,
+    "country": "USA",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Lucas",
+      "date_of_birth": "2018",
+      "dependent_until": null
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": "2021",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Full time",
+    "desired_retirement_age": null,
+    "occupation": "Senior Marketing Manager",
+    "employer": "Northlight Media Group",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Base salary $125,000 gross; average performance bonus about $18,000. Sometimes channels part of bonus into retirement or Roth."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": null,
+    "occupation": "Lead Carpenter",
+    "employer": "Seaport Construction",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Base salary $72,000 gross; seasonal overtime adds a bit. Captures employer 401(k) match."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$125,000",
+      "frequency": "yearly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Performance bonus",
+      "amount": "$18,000",
+      "frequency": "yearly",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$72,000",
+      "frequency": "yearly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Overtime",
+      "amount": "$0",
+      "frequency": "yearly",
+      "net_or_gross": "gross",
+      "timeframe": "seasonal / variable"
+    },
+    {
+      "owner": "joint",
+      "name": "Airbnb spare room rental",
+      "amount": "$6,000",
+      "frequency": "yearly",
+      "net_or_gross": "net",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "Mateo's overtime varies by season and was not given a specific annual amount.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car loan",
+        "amount": "$580",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "3 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage payment",
+        "amount": "$2,450",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Property taxes and insurance",
+        "amount": "$5,400",
+        "frequency": "yearly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Daycare for Lucas",
+        "amount": "$900",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Preschool for Maya (anticipated)",
+        "amount": "$700",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "in about a year"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$78,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Fidelity",
+      "value": "$24,300",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "T. Rowe Price",
+      "value": "$36,200",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage",
+      "provider": "Vanguard Brokerage",
+      "value": "$92,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Emergency fund / high-yield savings",
+      "provider": "Ally",
+      "value": "$28,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Vested RSUs",
+      "provider": "Northlight Equity Plan",
+      "value": "$34,000"
+    }
+  ],
+  "savings_and_investments_notes": "Taxable brokerage is mostly equities and ETFs; RSUs are vested and separate from the brokerage balance.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will set up in 2022; up to date.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": null,
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Grow savings for Lucas and Maya’s education; buy a vacation home in about 7 to 10 years; keep an emergency fund of around 3 to 6 months of expenses; manage market volatility and create a glide path for the down payment; compare 529 vs taxable accounts; review estate planning and set up powers of attorney."
+}

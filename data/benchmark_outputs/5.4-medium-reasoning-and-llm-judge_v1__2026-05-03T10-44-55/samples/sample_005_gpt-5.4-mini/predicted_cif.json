@@ -1,0 +1,238 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Daniel",
+    "middle_names": "James",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Sophie",
+    "middle_names": "Claire",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owner occupied",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "Wimbledon",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "United Kingdom",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Amelia",
+      "date_of_birth": "",
+      "dependent_until": "Currently financially dependent (age 12)"
+    },
+    {
+      "name": "Oliver",
+      "date_of_birth": "",
+      "dependent_until": "Currently financially dependent (age 9)"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes - UK",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "60-something (not set)",
+    "occupation": "Director of Fundraising and Partnerships",
+    "employer": "Children First Trust",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Age 49. Gross salary £82,000. Regular workplace pension contributions via payroll. Sometimes receives a bonus, but not guaranteed. Thinks employer may provide death in service and some pension matching, details to confirm."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes - UK",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "Not set / no hard date",
+    "occupation": "Brand Strategy Consultant",
+    "employer": "Self-employed",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Age 48. Income is variable and around £54,000 gross annually before expenses. Sole trader / one-woman business. Makes regular pension contributions with occasional top-ups when cash flow allows."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£82,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Self-employed consultancy income",
+      "amount": "£54,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Child benefit",
+      "amount": "",
+      "frequency": "monthly",
+      "net_or_gross": "",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Daniel's salary is gross and may occasionally include a non-guaranteed bonus. Sophie's income is variable and stated as gross before expenses. Child benefit is received monthly, amount not provided.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "£2,450",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Broadband",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Private school fees",
+        "amount": "",
+        "frequency": "termly",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution workplace pension",
+      "provider": "Legal & General",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SIPP",
+      "provider": "AJ Bell",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined contribution previous employer pension",
+      "provider": "Aviva",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "All pensions are defined contribution / accumulation stage; none are in drawdown. Daniel contributes regularly via payroll to Legal & General and has no other pensions. Sophie contributes regularly to AJ Bell with occasional top-ups and also has an older Aviva pension from a previous employer that is largely left untouched. No defined benefit pensions mentioned.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and Shares ISA",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client2",
+      "investment_type": "General Investment Account",
+      "provider": "",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "Cash ISA and additional cash savings are used partly for emergency fund / accessible capital. Stocks and Shares ISA is for longer-term investing. Sophie's general investment account is held in her sole name for flexibility outside pension rules. Values and providers were not confirmed.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Nothing really to mention; no major issues.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place, last updated roughly 3-4 years ago.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Powers of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major dramas; no major issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place, last updated roughly 3-4 years ago.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Powers of attorney in place."
+  },
+  "objectives": "Main goals are retirement readiness, making pensions and ISA money work more efficiently and tax-efficiently, and maintaining enough accessible cash/capital for private school fees, future university costs and emergencies. They also want reassurance around investment strategy and market volatility, and would like protection/life cover reviewed given the mortgage and dependent children."
+}

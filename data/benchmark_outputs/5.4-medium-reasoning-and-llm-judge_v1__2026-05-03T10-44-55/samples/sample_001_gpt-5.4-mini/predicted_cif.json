@@ -1,0 +1,208 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Oliver",
+    "middle_names": "James",
+    "last_name": "Harrington",
+    "known_as": "Ollie",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Sophie",
+    "middle_names": "Anne",
+    "last_name": "Harrington",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owner occupier with mortgage (joint)",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Wimbledon",
+    "county": "London",
+    "country": "UK",
+    "move_in_date": "2021",
+    "previous_addresses": "Previously rented in Clapham, London before buying current home."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Early sixties (roughly 63)",
+    "occupation": "Senior Associate Solicitor",
+    "employer": "Blythe & Co. LLP",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Busy full-time role. Receives variable annual bonus. Has salary sacrifice option and believes he contributes enough to receive full employer match. Mentioned possible small legacy pension from a previous employer, provider uncertain."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Around 60 / early sixties",
+    "occupation": "Operations Manager",
+    "employer": "Harbour House Hotels Ltd",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Full-time role. Receives variable annual bonus. Thinks current workplace contributions are enough to receive full employer match. Mentioned possible small legacy pension from a previous employer, provider uncertain."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment salary",
+      "amount": "£9,250",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Employment salary",
+      "amount": "£5,400",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Buy-to-let rental income",
+      "amount": "£2,650",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Both clients also receive variable annual bonuses, but exact amounts were not provided. Both complete self-assessment tax returns due to salary levels, bonuses, and rental income.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Residential mortgage",
+        "amount": "£2,150",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£298",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and broadband",
+        "amount": "£340",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution pension",
+      "provider": "Aviva",
+      "value": "approx. £180,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace defined contribution pension",
+      "provider": "Legal & General",
+      "value": "approx. £120,000-£130,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP",
+      "provider": "AJ Bell",
+      "value": "approx. £125,000-£130,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client 1 also mentioned a small old pension from a previous employer, provider uncertain (possibly Standard Life or Scottish Widows). Client 2 also mentioned a small old pension from a previous employer, possibly with Aviva. AJ Bell SIPP described as a mix of funds and cash. No pension withdrawals taken by either client.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and Shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "approx. £150,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General Investment Account",
+      "provider": "Interactive Investor",
+      "value": "approx. £80,000-£90,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Barclays",
+      "value": "approx. £65,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Buy-to-let property portfolio (5 units, personally owned)",
+      "provider": "Personal ownership",
+      "value": "approx. £1,250,000"
+    }
+  ],
+  "savings_and_investments_notes": "Most non-pension assets are held jointly. ISA and GIA are mainly invested, with some cash. Barclays cash savings are used partly as emergency funds and partly as dry powder for future planning. Buy-to-let portfolio is held in personal names, all in England, with mortgages on some properties and management mostly via an agent.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good health; no long-term issues disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care concerns disclosed.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Reciprocal lasting powers of attorney with spouse."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good health; no long-term issues disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care concerns disclosed.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Reciprocal lasting powers of attorney with spouse."
+  },
+  "objectives": "Primary objectives are inheritance tax planning and retirement planning. Clients want to use pensions more efficiently, review whether the buy-to-let portfolio should remain in personal ownership or be restructured, improve liquidity and flexibility for later life, and avoid being over-concentrated in illiquid property assets while ensuring assets pass efficiently."
+}

@@ -1,0 +1,169 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Richard",
+    "middle_names": null,
+    "last_name": "Morrison",
+    "known_as": "Rick",
+    "pronouns": null,
+    "date_of_birth": "1958",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Evelyn",
+    "middle_names": null,
+    "last_name": "Morrison",
+    "known_as": "Eve",
+    "pronouns": null,
+    "date_of_birth": "1959",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Own - mortgage",
+    "postcode": null,
+    "house_name_or_number": "412",
+    "street_name": "Maplewood Ave",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Cleveland",
+    "county": null,
+    "country": "US",
+    "move_in_date": "1998",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former: Bank branch manager",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Left employment in 2020; retired bank branch manager."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former: Administrative assistant",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired administrative assistant."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Social Security",
+      "amount": "$1,450",
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Social Security",
+      "amount": "$1,150",
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Small workplace pension",
+      "amount": "$6,000",
+      "frequency": "annually",
+      "net_or_gross": null,
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Household runs on modest Social Security and a small annual workplace pension; budget is tight.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "$650",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax & insurance (averaged)",
+        "amount": "$300",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution",
+      "provider": null,
+      "value": "$24,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Small DC pot from former employment; used to supplement income as needed.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings account",
+      "provider": null,
+      "value": "$3,200"
+    }
+  ],
+  "savings_and_investments_notes": "Limited emergency cash; no significant other investments.",
+  "health_client_1": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": "Controlled hypertension; regular medication.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; mutual wills with spouse.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Evelyn Morrison"
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": "Osteoarthritis; uses a cane for longer walks.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; mutual wills with spouse.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Richard Morrison"
+  },
+  "objectives": "Maintain a stable monthly budget, avoid taking on new debt, and preserve a small emergency buffer for medical needs or home repairs. Recent concern about stretching cash if an unexpected repair arises."
+}

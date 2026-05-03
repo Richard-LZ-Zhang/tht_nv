@@ -1,0 +1,200 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Laura",
+    "middle_names": null,
+    "last_name": "Hendrix",
+    "known_as": "Laura",
+    "pronouns": "she/her",
+    "date_of_birth": "1976",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "laura.hendrix at midwest components dot com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "mortgaged",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "Maplewood Drive",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Akron",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Ethan",
+      "date_of_birth": "2012",
+      "dependent_until": null
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": "2015",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "full-time",
+    "desired_retirement_age": "65",
+    "occupation": "senior manufacturing engineer",
+    "employer": "Midwest Components Inc.",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "about 24%",
+    "notes": "Biweekly payroll. Salary about £82,000 per year plus roughly £4,200 overtime/bonuses. Wants to increase 401(k) contributions from 6% to 8% now and eventually 10%. Employer matches up to 6%."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£82,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Overtime and bonuses",
+      "amount": "£4,200",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "No other income sources; just the engineering job.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car loan",
+        "amount": "£350",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "about 2 years left"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage",
+        "amount": "£1,600",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Property taxes and insurance",
+        "amount": "£320",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Childcare / after-school costs",
+        "amount": "£400",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Possibly Fidelity / company platform",
+      "value": "£45,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client contributes 6% with employer match up to 6%. Thinking of stepping up to 8% then 10%.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": "High street savings account",
+      "value": "£8,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Brokerage account",
+      "provider": "Online broker",
+      "value": "£6,200"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash buffer / emergency fund",
+      "provider": null,
+      "value": "£1,000"
+    }
+  ],
+  "savings_and_investments_notes": "Prefers mostly cash for emergency fund, with possibly a small ultra-short bond allocation. Wants to build emergency fund to about £25,000 over 12-18 months and may keep around £1,000 in brokerage as a buffer.",
+  "health_client_1": {
+    "current_state_of_health": "good",
+    "state_of_health_explanation": "No chronic conditions.",
+    "smoker": "no",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "no",
+    "information_about_will": "No will yet.",
+    "power_of_attorney": "no",
+    "details_of_individual_with_power_of_attorney": "No POA set up."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build a larger emergency fund (around £25,000, about six months of essential expenses) over the next 12-18 months; increase 401(k) contributions gradually from 6% to 8% and then 10%; start 529 college savings for both children at £100 per month each; discuss term life insurance; put will and guardianship arrangements in place; maintain a low-cost, passive, moderate-growth investment approach and stay invested despite market volatility."
+}

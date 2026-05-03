@@ -1,0 +1,216 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Alan",
+    "middle_names": "J",
+    "last_name": "Hollis",
+    "known_as": "Alan",
+    "pronouns": null,
+    "date_of_birth": "14 August 1966",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Margaret",
+    "middle_names": null,
+    "last_name": "Hollis",
+    "known_as": "Maggie",
+    "pronouns": null,
+    "date_of_birth": "27 February 1963",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "BS8 1TR",
+    "house_name_or_number": "14",
+    "street_name": "Clifton Park Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Bristol",
+    "county": null,
+    "country": "United Kingdom",
+    "move_in_date": "June 2005",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United Kingdom",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Retired ex-Police Inspector",
+    "employer": "Metropolitan Police",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Retired from the police. Metropolitan Police pension in payment."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United Kingdom",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Primary school teacher",
+    "employer": "Primary school in Bristol",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Retired primary school teacher."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Police pension",
+      "amount": "£38,400",
+      "frequency": "annual",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Teacher's pension",
+      "amount": "£22,800",
+      "frequency": "annual",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "State pension",
+      "amount": "£12,000",
+      "frequency": "annual",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends",
+      "amount": "£6,500",
+      "frequency": "annual",
+      "net_or_gross": null,
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "No rental income or other regular income mentioned beyond pensions, state pension and dividends.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£1,900",
+        "frequency": "annual",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "House insurance",
+        "amount": "£420",
+        "frequency": "annual",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and maintenance",
+        "amount": "£5,400",
+        "frequency": "annual",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined Benefit",
+      "provider": "Metropolitan Police pension scheme",
+      "value": "£420,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined Benefit",
+      "provider": "Teachers' Pension Scheme",
+      "value": "£260,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "AJ Bell",
+      "value": "£110,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "DB figures are cash-equivalent transfer values (CEVs). Clients prefer to keep the defined benefit pensions for security unless advised otherwise.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Unclear / to be confirmed from statement",
+      "value": "£220,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General Investment Account",
+      "provider": "Charles Stanley (historic; to be confirmed)",
+      "value": "£85,000"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Cash ISA",
+      "provider": "Unclear / to be confirmed from statement",
+      "value": "£45,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash held in current accounts",
+      "provider": "Current accounts",
+      "value": "£15,000"
+    }
+  ],
+  "savings_and_investments_notes": "ISA/GIA providers were not fully certain during the call and will be confirmed from statements. Cash ISA is treated as the emergency fund.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally good health; no major chronic issues; mobile and walks the dog.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care concerns.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills with Carter & Co in Bristol.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Joint lasting powers of attorney, registered."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Mild knee arthritis; can get around, but stairs are a bit of a pain.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care concerns.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills with Carter & Co in Bristol.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Joint lasting powers of attorney, registered."
+  },
+  "objectives": "Preserve capital and generate a sustainable, tax-efficient retirement income. Use ISA withdrawals first where possible, then consider SIPP drawdown if needed. Maintain stability and manage market volatility with a cautious approach. Estate planning and gifting are a lower priority for now and may be discussed later."
+}

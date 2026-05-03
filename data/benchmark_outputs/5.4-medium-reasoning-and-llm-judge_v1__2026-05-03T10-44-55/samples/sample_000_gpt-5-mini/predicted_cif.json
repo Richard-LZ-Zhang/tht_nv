@@ -1,0 +1,188 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Hannah",
+    "middle_names": "Emily",
+    "last_name": "Marshall",
+    "known_as": "Hannah",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owner with a mortgage",
+    "postcode": "W1T 4TJ",
+    "house_name_or_number": "12",
+    "street_name": "Fitzroy Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Mid-sixties (not fixed)",
+    "occupation": "Senior Marketing Manager, Creative & Content",
+    "employer": "BrightWave Creative Ltd",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher rate (sometimes, depending on freelance income)",
+    "notes": "Works full-time at BrightWave Creative Ltd. Gross salary £62,000 per year. Also earns freelance income and files self-assessment with an accountant. Workplace pension contributions appear to be on payroll rather than salary sacrifice. Employee contribution roughly 5%; employer contribution believed to be around 3% but to be confirmed."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary - BrightWave Creative Ltd",
+      "amount": "£62,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Freelance income",
+      "amount": "£6,500",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Freelance work is mainly weekends and occasional evenings. Freelance income is declared via self-assessment.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£320",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage",
+        "amount": "£1,250",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax and utilities",
+        "amount": "£280",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Aviva",
+      "value": "£28,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "Hargreaves Lansdown",
+      "value": "£42,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Workplace pension with Aviva. Client contributes roughly 5% via auto-enrolment; employer contribution believed to be around 3% but needs confirmation. SIPP top-ups are irregular, typically £200-£300 monthly when made. No other previous workplace pensions.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Fidelity",
+      "value": "£38,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "General Investment Account",
+      "provider": "AJ Bell",
+      "value": "£24,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Easy access savings",
+      "provider": "Nationwide",
+      "value": "£12,000"
+    }
+  ],
+  "savings_and_investments_notes": "Fidelity Stocks & Shares ISA is mostly funds. AJ Bell account is mainly direct equities and dividends are reinvested. Nationwide savings is emergency cash held in an easy access account. Client is interested in ESG/ethical investing and would like LISA scenarios considered.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Healthy, no ongoing medical conditions.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "No will currently in place; client would like support arranging a simple will.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Grow retirement savings tax-efficiently through pension/SIPP and ISAs; build passive income from investments; buy a larger flat in about five years with additional deposit saving needed; balance pension contributions against mortgage affordability and flat deposit goals; manage concerns about market volatility by keeping near-term deposit funds lower risk; consider increasing pension contributions; include LISA modelling; seek support with will/POA planning."
+}

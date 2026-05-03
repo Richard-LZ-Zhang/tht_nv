@@ -1,0 +1,188 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Robert",
+    "middle_names": "James",
+    "last_name": "Harris",
+    "known_as": "Robert",
+    "pronouns": null,
+    "date_of_birth": "71",
+    "place_of_birth": null,
+    "nationality": "US citizen",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Linda",
+    "middle_names": "Marie",
+    "last_name": "Harris",
+    "known_as": "Linda",
+    "pronouns": null,
+    "date_of_birth": "69",
+    "place_of_birth": null,
+    "nationality": "US citizen",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Own outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Cambridge",
+    "county": "MA",
+    "country": "United States",
+    "move_in_date": "2002",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former high school history teacher; occasional tutor",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired; does occasional personal tutoring, about $4,000 per year."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former library administrator",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State teacher pension",
+      "amount": "$2,450",
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Public sector pension",
+      "amount": "$1,650",
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Social Security",
+      "amount": "$3,200",
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Tutoring income",
+      "amount": "$4,000",
+      "frequency": "Annually",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Social Security is joint; Robert's tutoring is occasional/sporadic.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax",
+        "amount": "$10,000",
+        "frequency": "Annually",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "State teacher pension",
+      "provider": "State teachers' retirement system",
+      "value": "$2,450",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Public sector pension",
+      "provider": "State system (not fully specified)",
+      "value": "$1,650",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Social Security",
+      "provider": null,
+      "value": "$3,200",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Both pensions are already in payment/live.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account",
+      "provider": "Bank (not specified)",
+      "value": "$68,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "IRA",
+      "provider": "Fidelity",
+      "value": "$142,000"
+    }
+  ],
+  "savings_and_investments_notes": "No other significant investments, annuities, or workplace plans; prior 401(k) was rolled into the IRA.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Pretty good; no major ongoing conditions.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills; old and due for review.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Existing powers of attorney; each other first, then daughter if needed."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good; no serious conditions.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills; old and due for review.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Existing powers of attorney; each other first, then daughter if needed."
+  },
+  "objectives": "Sustainable retirement income; maintain cash for home upkeep and travel; review/update beneficiary nominations, wills, and powers of attorney; assess whether savings and IRA are sufficient as backup if expenses rise."
+}

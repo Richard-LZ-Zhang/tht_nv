@@ -1,0 +1,184 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": "A.",
+    "last_name": "Harris",
+    "known_as": "Dave",
+    "pronouns": null,
+    "date_of_birth": "14 September 1966",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Margaret",
+    "middle_names": null,
+    "last_name": "Harris",
+    "known_as": "Maggie",
+    "pronouns": null,
+    "date_of_birth": "22 March 1958",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Private rental",
+    "postcode": null,
+    "house_name_or_number": "12",
+    "street_name": "Elmwood Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Leicester",
+    "county": null,
+    "country": null,
+    "move_in_date": "August 2021",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": "66",
+    "occupation": "Senior software engineer",
+    "employer": "Brighton Apps Ltd",
+    "employment_started": "2019 (approx.)",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Take-home pay about £2,900 per month net. Workplace defined contribution pension with employee contributions of about 3% and employer match up to 5%."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Retired",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receives state pension of about £750 per month and a workplace pension of about £220 per month."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£2,900",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "State Pension",
+      "amount": "£750",
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Workplace Pension",
+      "amount": "£220",
+      "frequency": "Monthly",
+      "net_or_gross": null,
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Personal loan",
+        "amount": "£150",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "About 24 months remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "£900",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£140",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution pension",
+      "provider": "Brighton Apps Ltd employer scheme",
+      "value": "£28,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": "Former employer scheme",
+      "value": "£14,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Dave contributes about 3% employee with employer match up to 5%. Maggie's pension is a small DB pension; she does not want to transfer it.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": null,
+      "value": "£3,200"
+    }
+  ],
+  "savings_and_investments_notes": "Joint instant-access Cash ISA is being considered as part of the emergency fund.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Non-smoker. No serious health conditions mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Mild arthritis. Non-smoker.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Updated in 2019",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Maintain household budget stability and cashflow in retirement; clear the personal loan; build a £5,000 emergency fund within 3 to 5 years; keep emergency cash in instant-access savings separate from day-to-day spending; reduce market volatility in Dave's pension while still keeping some growth; consider LPAs and review wills."
+}

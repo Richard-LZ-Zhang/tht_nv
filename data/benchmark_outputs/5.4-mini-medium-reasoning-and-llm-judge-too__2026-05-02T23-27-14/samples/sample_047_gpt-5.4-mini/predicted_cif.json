@@ -1,0 +1,249 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Richard",
+    "middle_names": null,
+    "last_name": "Pembroke",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Dr",
+    "first_name": "Helen",
+    "middle_names": null,
+    "last_name": "Pembroke",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "Eaton Terrace",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "London",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "2016",
+    "previous_addresses": "Bristol; Bath"
+  },
+  "dependants": [
+    {
+      "name": "",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Retired; director roles",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Retired, but still receives director-fee income from remaining honorary director roles. Sold the family hospitality business in 2022."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Retired; occasional seminar/advisory work",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Retired from academia in 2021. Still has occasional consultancy, seminar and advisory fee income."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "",
+      "frequency": "ongoing",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Director-fee income",
+      "amount": "",
+      "frequency": "occasional",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Investment income",
+      "amount": "",
+      "frequency": "ongoing",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "",
+      "frequency": "ongoing",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Seminar/advisory fee income",
+      "amount": "",
+      "frequency": "occasional",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends and bond interest",
+      "amount": "",
+      "frequency": "ongoing",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "",
+      "frequency": "monthly/seasonal",
+      "net_or_gross": null,
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "State pensions are ongoing for both clients. Richard also receives director-fee income and investment income. Helen receives occasional seminar/advisory fee income. Dividends, bond interest and rental income were also mentioned.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage on Bristol rental",
+        "amount": "£1,100",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Equity release interest",
+        "amount": "",
+        "frequency": "rolled up",
+        "priority": null,
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": []
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Drawdown pension",
+      "provider": "Aviva",
+      "value": "around £345,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit scheme",
+      "provider": "Teachers' Pension Scheme",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP",
+      "provider": "Joint SIPP / trust structure",
+      "value": "around £600,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Richard's Aviva pension is in drawdown and he has taken some tax-free cash. Helen's Teachers' Pension Scheme is in payment and she took a lump sum at retirement. The SIPP is described as a joint/family pot held through a trust structure.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": "around £120,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": "",
+      "value": "around £410,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable investment portfolio of shares, funds and gilts",
+      "provider": "",
+      "value": "around £1,250,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash accounts across several banks",
+      "provider": "Various banks",
+      "value": "around £200,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Premium Bonds",
+      "provider": "",
+      "value": "around £45,000"
+    }
+  ],
+  "savings_and_investments_notes": "Assets are broadly shared, with some wrappers held in individual ISAs. Cash is held across several banks, and the family also holds Premium Bonds.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues mentioned; only the usual age-related creaks.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills are in place and up to date; mainly for the children with a small charitable gift.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Financial and health LPAs are in place for both clients."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues mentioned; only the usual age-related creaks.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills are in place and recently updated; mainly for the children with a small charitable gift.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Financial and health LPAs are in place for both clients."
+  },
+  "objectives": "Retirement income planning, sustainable pension drawdown, inheritance tax planning, passing assets efficiently to the children, and keeping flexibility for travel, helping children and possible later care costs."
+}

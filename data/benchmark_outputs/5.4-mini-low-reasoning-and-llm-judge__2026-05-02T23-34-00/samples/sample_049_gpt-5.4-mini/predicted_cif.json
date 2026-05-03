@@ -1,0 +1,206 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": "James",
+    "last_name": "Harrington",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Elaine",
+    "middle_names": "Margaret",
+    "last_name": "Harrington",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Oxford",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former partner at a commercial law firm",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired about three years ago."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former HR director",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired about two years before client 1."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Defined benefit pension",
+      "amount": "£3,450",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "£1,020",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "£950",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "ISA dividends",
+      "amount": "£4,000",
+      "frequency": "Yearly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Rental income is from one buy-to-let property and is personally held jointly, not through a company.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage interest",
+        "amount": "£620",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": []
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "Old law firm scheme",
+      "value": "£610,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined contribution pension",
+      "provider": "Aviva",
+      "value": "£185,000",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP",
+      "provider": null,
+      "value": "£320,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client 1 said the defined benefit pension is his own scheme value. Client 2 confirmed the Aviva pension is in her name only. The SIPP is joint.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": "Vanguard",
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Barclays",
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Unit trusts",
+      "provider": "Fidelity",
+      "value": null
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": "NS&I",
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash reserve",
+      "provider": null,
+      "value": "£25,000"
+    }
+  ],
+  "savings_and_investments_notes": "The Vanguard ISA, Barclays cash ISA, and Fidelity unit trusts are jointly held. Premium Bonds are in David's name only. Cash reserve is joint.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Controlled hypertension, stable under GP review.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current care needs; planning ahead only.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Powers of attorney in place, not currently active unless needed."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Mild osteoarthritis in the hands, manageable.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current care needs; planning ahead only.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Powers of attorney in place, not currently active unless needed."
+  },
+  "objectives": "Primary objectives are reliable income, capital preservation, inheritance planning, and reviewing whether the investments remain appropriately balanced after retirement. They prefer steady investments with limited volatility and some liquidity for potential later-life care needs."
+}

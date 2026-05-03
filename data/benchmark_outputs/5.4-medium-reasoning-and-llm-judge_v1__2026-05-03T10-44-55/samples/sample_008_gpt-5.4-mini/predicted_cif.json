@@ -1,0 +1,200 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Emily",
+    "middle_names": "",
+    "last_name": "Carter",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "14 August 1992",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Carter",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "22 March 1990",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Homeowner with mortgage",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "North Seattle-ish",
+    "town_city": "Seattle",
+    "county": "",
+    "country": "USA",
+    "move_in_date": "",
+    "previous_addresses": "No other current addresses disclosed; have lived there for years."
+  },
+  "dependants": [
+    {
+      "name": "Lily",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Noah",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Early 60s",
+    "occupation": "Senior Brand Strategist",
+    "employer": "Northwest Pulse Media",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Base salary $118,000 gross plus average annual bonus of $14,000 gross. Bonus is fairly consistent but variable, usually paid around December or January. 401(k) contributions via payroll; employer match likely applies but exact formula unknown. Would like more flexibility when the children are older."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "Flexible; likely early 60s / when physical work becomes harder",
+    "occupation": "Residential electrician and contractor",
+    "employer": "Carter Electrical Services LLC",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Average owner drawings about $132,000 per year, with seasonal fluctuations (winter slower, summer busier). Mainly residential work with some small commercial jobs. Business truck and equipment loan in place. SEP IRA contributions are typically determined after accounting work; income and drawings are lumpy. Bad back sometimes from the job; may want to reduce physical work over time."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$118,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "$14,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Owner drawings / self-employed income",
+      "amount": "$132,000",
+      "frequency": "annual",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "David's income is seasonal and not smooth through the year. Emily's bonus is variable but usually paid around year-end. Household cash flow is generally comfortable, though tighter in slower business months.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client2",
+        "name": "Truck and equipment loan",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "$3,450",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$186,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SEP IRA",
+      "provider": "Fidelity",
+      "value": "$124,300",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Roth IRA",
+      "provider": "Schwab",
+      "value": "$52,800",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Emily's Vanguard 401(k) is mostly in a target-date approach and funded through payroll, with likely employer match. David's Fidelity SEP IRA is mostly index funds with some bonds and a little cash; contributions are lumpy and usually made after accountant review. Schwab Roth IRA is a joint retirement pot, mainly funded by both clients and invested mostly in growth/index funds. Beneficiary designations exist but should be checked.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "",
+      "value": "$28,000-$30,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": "",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "Joint cash savings are approximately $28,000-$30,000 accessible emergency cash. There is also a joint taxable brokerage account used as a flexible bucket for education, house needs, emergencies, and retirement; exact value not provided. Investments are described as mostly index funds and generally growth-oriented. No stock options, foreign assets, or unusual investments disclosed.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place. Updated after Noah was born. Guardians named as Emily's sister Sarah and David's brother Tom.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy; occasional bad back from work but nothing serious disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place. Updated after Noah was born. Guardians named as Emily's sister Sarah and David's brother Tom.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Primary goals are retirement readiness, education planning for Lily and Noah, tax efficiency, and stronger family/business protection. They want to understand whether they are on track for retirement, ideally around the early 60s with some flexibility, review pension contributions and retirement projections, explore college funding options (including 529s versus more flexible savings), improve organization around finances, and assess life/income/business protection given mortgage, children, and David's business risk."
+}

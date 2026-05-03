@@ -1,0 +1,199 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Mendoza",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1976-05-14",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Laura",
+    "middle_names": "",
+    "last_name": "Mendoza",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1973-11-02",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Own - primary residence",
+    "postcode": "77002",
+    "house_name_or_number": "1204",
+    "street_name": "Market Street",
+    "address_line_3": "River Oaks",
+    "address_line_4": "",
+    "town_city": "Houston",
+    "county": "Harris County",
+    "country": "US",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Sofia Mendoza",
+      "date_of_birth": "2010",
+      "dependent_until": ""
+    },
+    {
+      "name": "Lucas Mendoza",
+      "date_of_birth": "2014",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Manufacturing Engineer",
+    "employer": "AeroFab Components",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed / Business owner",
+    "desired_retirement_age": "67",
+    "occupation": "Owner, Specialty Construction Services LLC",
+    "employer": "Specialty Construction Services LLC",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary - AeroFab Components",
+      "amount": "$185,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Business Draw / Net Profit",
+      "amount": "$160,000",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income - investment property",
+      "amount": "$3,200",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage - primary residence",
+        "amount": "$3,450",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Mortgage - investment condo",
+        "amount": "$1,150",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": []
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "",
+      "value": "$820,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SEP-IRA",
+      "provider": "",
+      "value": "$420,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Defined benefit / Pension accrual",
+      "provider": "",
+      "value": "$560,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage & Vanguard taxable accounts (combined)",
+      "provider": "Brokerage / Vanguard",
+      "value": "$1,870,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash reserves / money market",
+      "provider": "",
+      "value": "$160,000"
+    }
+  ],
+  "savings_and_investments_notes": "Household asset allocation ~60% equities, 25% fixed income, 15% cash/alternatives.",
+  "health_client_1": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will and durable power of attorney in place; trusts and education provisions established for children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills and durable powers of attorney; trusts and education provisions established for children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Capital preservation, reduce tax drag on investment income, retire around ages 65–67 with an income floor of $140,000/year, and selectively expand the rental portfolio; maintain education trusts/provisions for children; pursue tax-efficient investment strategies and cautious growth given current allocation (~60% equities, 25% fixed income, 15% cash/alternatives)."
+}

@@ -1,0 +1,195 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Alicia",
+    "middle_names": "",
+    "last_name": "Ramirez",
+    "known_as": "Alicia",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": "alicia.ramirez@gmail.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Ramirez",
+    "known_as": "Daniel",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": "daniel.ramirez@yahoo.com"
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "North Park area",
+    "address_line_4": "",
+    "town_city": "San Diego",
+    "county": "California",
+    "country": "USA",
+    "move_in_date": "2021 (approx.)",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Mateo Ramirez",
+      "date_of_birth": "2012",
+      "dependent_until": ""
+    },
+    {
+      "name": "Isabel Ramirez",
+      "date_of_birth": "2016",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": "",
+    "employment_status": "Full time employed",
+    "desired_retirement_age": "67",
+    "occupation": "Senior marketing producer",
+    "employer": "BrightLine Creative Agency",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Works hybrid. Current 401(k) contributions are low/inconsistent. Employer offers a small match of about 3%."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired art director / freelance designer",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Receiving Social Security already; started earlier than full retirement age. Also does occasional freelance brand design and web graphics work."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment income",
+      "amount": "$3,800",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Social Security",
+      "amount": "$1,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Freelance income",
+      "amount": "$300",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Irregular average"
+    }
+  ],
+  "incomes_notes": "Approximate household net income is $5,300 per month. Daniel's freelance income is variable and should be treated as unreliable for planning purposes.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$320",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Until November 2026"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$1,850",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and internet",
+        "amount": "$240",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$12,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Traditional IRA",
+      "provider": "Fidelity",
+      "value": "$18,200",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Alicia has only the Vanguard 401(k); an old workplace plan was previously rolled into it. Contributions are currently low/inconsistent, and employer match is about 3%. Alicia believes the 401(k) may be invested in a target date fund. Daniel is not currently contributing to the Fidelity IRA and prefers a conservative allocation.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account (emergency fund)",
+      "provider": "",
+      "value": "$2,400"
+    }
+  ],
+  "savings_and_investments_notes": "Joint liquid emergency savings of $2,400. Clients want to build this to $5,000 over 3-4 years, starting with about $140 per month now and potentially increasing to $320 per month after the auto loan ends in November 2026. Preference is to hold emergency funds in a liquid high-yield savings account.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major conditions. Non-smoker.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "No will currently in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Mobile and independent. Takes medication for high blood pressure. Non-smoker.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "No will currently in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Primary objectives are to stabilise cash flow, avoid reliance on credit cards, and build the joint emergency fund from $2,400 to at least $5,000 over the next 3-4 years. They want to start an automatic savings transfer of about $140 per month now and potentially increase this to $320 per month once the auto loan ends in November 2026. Longer term, they want retirement planning and a modest drawdown strategy for Alicia at age 67, including projections for income from her 401(k) and future Social Security. Secondary goals include checking Alicia's employer 401(k) match and increasing contributions when affordable, reviewing retirement fund allocations, considering college funding for the children later, putting wills and powers of attorney in place, and keeping an option open to move to a cheaper rental if cash flow becomes too tight."
+}

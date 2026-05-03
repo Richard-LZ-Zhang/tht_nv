@@ -1,0 +1,230 @@
+{
+  "client_1": {
+    "title": "Mrs",
+    "first_name": "Emily",
+    "middle_names": "",
+    "last_name": "Carter",
+    "known_as": "Em",
+    "pronouns": "she/her",
+    "date_of_birth": "1992-08-14",
+    "place_of_birth": "Seattle, WA",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(206) 555-0184",
+    "email_address": "emily.carter@example.com"
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Carter",
+    "known_as": "Dave",
+    "pronouns": "he/him",
+    "date_of_birth": "1990-03-22",
+    "place_of_birth": "Tacoma, WA",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(206) 555-0139",
+    "email_address": "david.carter@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Homeowner with mortgage",
+    "postcode": "98109",
+    "house_name_or_number": "742",
+    "street_name": "Queen Anne Ave N",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Seattle",
+    "county": "King County",
+    "country": "US",
+    "move_in_date": "2019-06-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Lily Carter",
+      "date_of_birth": "2018-11-06",
+      "dependent_until": "2036-06-01"
+    },
+    {
+      "name": "Noah Carter",
+      "date_of_birth": "2021-04-19",
+      "dependent_until": "2039-06-01"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Brand Strategist",
+    "employer": "Northwest Pulse Media",
+    "employment_started": "2020-09-14",
+    "highest_rate_of_tax_paid": "32% federal bracket",
+    "notes": "Leads campaign strategy for consumer brands; bonus varies by year."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "65",
+    "occupation": "Residential electrician / contractor",
+    "employer": "Carter Electrical Services LLC",
+    "employment_started": "2018-05-01",
+    "highest_rate_of_tax_paid": "24% federal bracket",
+    "notes": "Works mainly on remodels and light commercial projects; income can fluctuate seasonally."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$118,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "$14,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    },
+    {
+      "owner": "client2",
+      "name": "Business drawings",
+      "amount": "$132,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividend income",
+      "amount": "$3,600",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "Household income is stable and supports regular pension and investment contributions.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "$3,450",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client2",
+        "name": "Truck and equipment loan",
+        "amount": "$680",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax and homeowners insurance",
+        "amount": "$650",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and internet",
+        "amount": "$310",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$186,500",
+      "policy_number": "VK-482913"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SEP IRA",
+      "provider": "Fidelity",
+      "value": "$124,300",
+      "policy_number": "FI-771204"
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Roth IRA",
+      "provider": "Charles Schwab",
+      "value": "$52,800",
+      "policy_number": "CS-905411"
+    }
+  ],
+  "pensions_notes": "Both clients contribute monthly; employer match applies to the 401(k).",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Merrill",
+      "value": "$94,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings",
+      "provider": "Ally Bank",
+      "value": "$38,500"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Certificates of deposit",
+      "provider": "US Bank",
+      "value": "$22,000"
+    }
+  ],
+  "savings_and_investments_notes": "Maintains an emergency fund plus medium-risk long-term investments.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic wills in place for both clients, last reviewed in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each client has named the other as primary attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror will drafted alongside client 1.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each client has named the other as primary attorney."
+  },
+  "objectives": "Review retirement projections, college funding for the children, and whether current savings and pension contributions are sufficient. They would also like to improve tax efficiency and confirm protection needs for the family and business."
+}

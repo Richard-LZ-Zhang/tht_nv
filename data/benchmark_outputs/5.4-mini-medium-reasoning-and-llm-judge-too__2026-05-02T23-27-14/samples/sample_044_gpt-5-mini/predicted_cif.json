@@ -1,0 +1,205 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": null,
+    "last_name": "Mendoza",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1976-05-14",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": "713-555-0123",
+    "email_address": "david.mendoza@gmail.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Laura",
+    "middle_names": null,
+    "last_name": "Mendoza",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1973-11-02",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": "713-555-0456",
+    "email_address": "laura.mendoza@gmail.com"
+  },
+  "current_address": {
+    "ownership_status": "owned",
+    "postcode": "77002",
+    "house_name_or_number": "1204",
+    "street_name": "Market Street",
+    "address_line_3": "River Oaks",
+    "address_line_4": null,
+    "town_city": "Houston",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Sofia",
+      "date_of_birth": "2010",
+      "dependent_until": null
+    },
+    {
+      "name": "Lucas",
+      "date_of_birth": "2014",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "employed",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Manufacturing Engineer",
+    "employer": "AeroFab Components",
+    "employment_started": "2011",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Occasional bonuses; 401(k) is mostly with AeroFab and includes some rolled-over old accounts."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "self-employed",
+    "desired_retirement_age": "67",
+    "occupation": "Owner",
+    "employer": "Specialty Construction Services LLC",
+    "employment_started": "2018",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Business profitability drives SEP contributions; business is steady with no planned sale."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$185,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Owner draw",
+      "amount": "$160,000",
+      "frequency": "annual",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income - investment condo",
+      "amount": "$3,200",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Rounded figures used for modelling; statements to follow. Rental income is from the jointly held investment condo.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Primary residence mortgage",
+        "amount": "$3,450",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Investment condo mortgage",
+        "amount": "$1,150",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "AeroFab Components",
+      "value": "$820,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SEP-IRA",
+      "provider": "Vanguard",
+      "value": "$420,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit accrual",
+      "provider": "AeroFab Components",
+      "value": "$560,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "David's 401(k) figure is aggregate and includes rolled-over old accounts. David also has a DB accrual with present value basis.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage and Vanguard accounts",
+      "provider": null,
+      "value": "$1,870,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash reserves",
+      "provider": null,
+      "value": "$160,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cryptocurrency",
+      "provider": null,
+      "value": "under $30,000"
+    }
+  ],
+  "savings_and_investments_notes": "Accounts are jointly held. Investments are mostly ETFs and some individual stocks, with some municipal bond funds. Cash is mostly in a money market and a business account buffer. They also mentioned small concentrated stock positions, but no exact value was given.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills and trust provisions for the children's education were mentioned.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable powers of attorney are in place; documents are with the estate attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills and trust provisions for the children's education were mentioned.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable powers of attorney are in place; documents are with the estate attorney."
+  },
+  "objectives": "Protect capital and preserve wealth; improve tax efficiency and reduce tax drag; potentially add another rental property next year; maintain about a $140,000 annual retirement income floor; consider cautious reduction in equity exposure while keeping growth potential; explore asset location, municipal bonds, Roth conversions, partial annuitisation/guaranteed income, and liability protection such as an umbrella policy."
+}

@@ -1,0 +1,196 @@
+{
+  "client_1": {
+    "title": "Dr.",
+    "first_name": "Emily",
+    "middle_names": "Jane",
+    "last_name": "Carter",
+    "known_as": "Emily",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "Ends 0138",
+    "email_address": "emily.carter@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Michael",
+    "middle_names": "Andrew",
+    "last_name": "Carter",
+    "known_as": "Mike",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "Ends 0174",
+    "email_address": "michael.carter@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Own with mortgage",
+    "postcode": "",
+    "house_name_or_number": "214",
+    "street_name": "Maple Grove Drive",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Madison",
+    "county": "",
+    "country": "US",
+    "move_in_date": "2018",
+    "previous_addresses": "Previously lived in Columbus"
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Around 67 (possibly 65 if she retires earlier)",
+    "occupation": "Associate Professor of Education",
+    "employer": "University of Wisconsin–Madison",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "22% federal tax bracket",
+    "notes": "Paid by direct deposit. Gross monthly salary $6,800. Occasional seminar honoraria in addition to salary. No expected job change this year."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Around 66-67",
+    "occupation": "Logistics Operations Manager",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "22% federal tax bracket",
+    "notes": "Employer described as a medium-sized distribution firm; exact employer name not recalled. Paid by direct deposit. Gross monthly salary $7,250."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment salary",
+      "amount": "$6,800",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Employment salary",
+      "amount": "$7,250",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Emily also receives irregular seminar honoraria, typically 2-3 times per year, usually a few hundred dollars each, sometimes around $500 and once close to $1,000.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car loan",
+        "amount": "$465",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "About 3 years remaining"
+      },
+      {
+        "owner": "joint",
+        "name": "Credit card minimum payments",
+        "amount": "$180",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "Ongoing; balance being worked down"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage (fixed rate)",
+        "amount": "$2,150",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Property tax and homeowners insurance",
+        "amount": "$410",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "403(b)",
+      "provider": "TIAA",
+      "value": "$118,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$142,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both pensions are workplace plans funded via payroll deductions. Both clients believe they receive employer matching contributions and aim to get the full match, but are not maxing contributions. No defined benefit, frozen, or separate old pension plans were identified.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "",
+      "value": "$18,300"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Taxable brokerage account",
+      "provider": "",
+      "value": "$9,800"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account / emergency fund",
+      "provider": "",
+      "value": "$24,500"
+    }
+  ],
+  "savings_and_investments_notes": "Joint high-yield savings account is their main emergency reserve and is intended to be kept in cash; estimated to cover about 4-5 months of expenses. Mike's brokerage is invested conservatively, mostly index funds with some cash. Overall investment attitude is cautious/conservative, though they are open to a little more growth in retirement accounts if appropriate.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No ongoing conditions disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current concerns mentioned.",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; spouse first / spouse inherits.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Mike Carter (spouse) named as attorney-in-fact."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No ongoing conditions disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current concerns mentioned.",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; spouse first / spouse inherits.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Emily Carter (spouse) named under power of attorney."
+  },
+  "objectives": "Retirement planning sense-check for a married couple aiming for retirement in the mid-to-late 60s (Emily around 67; Mike around 66-67, possibly similar timing). Main goals are to confirm whether they are on track for retirement, review workplace retirement plan efficiency, confirm they are not missing employer match, assess pre-tax versus Roth contribution choices, and review whether their $24,500 emergency reserve is appropriate or should be structured differently. They prefer steady cashflow, a cautious investment approach, and do not want aggressive changes, but may be open to modestly more growth in retirement accounts if suitable."
+}

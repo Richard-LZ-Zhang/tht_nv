@@ -1,0 +1,251 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": null,
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Lauren",
+    "middle_names": null,
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Cleveland Heights",
+    "county": null,
+    "country": "US",
+    "move_in_date": "2012",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Emily",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Jack",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "62-65",
+    "occupation": "Director of Manufacturing Engineering",
+    "employer": "Great Lakes Precision Systems",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Annual bonus; bonus pool based and variable, not guaranteed."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "62-65",
+    "occupation": "Boutique interior designer",
+    "employer": "Self-employed / own design studio",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Variable self-employed income; occasional contractors."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Self-employed business income",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Dividend and interest income",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Household income includes David's salary and annual bonus, Lauren's variable self-employed income, rental income, and some dividend/interest income from investments.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes, maintenance and general upkeep",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Mortgage interest on lake house",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$1,200,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Rollover IRA",
+      "provider": "Charles Schwab",
+      "value": "$470,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SEP IRA",
+      "provider": "Fidelity",
+      "value": "$310,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "No pensions in payment yet; retirement accounts are the main pension-style assets discussed.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage portfolio",
+      "provider": "",
+      "value": "$2,500,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Municipal bond ladder",
+      "provider": "",
+      "value": "$600,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash reserves",
+      "provider": "",
+      "value": "$225,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 plans for children",
+      "provider": "",
+      "value": "$260,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Rental property",
+      "provider": "",
+      "value": "$350,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Property holding",
+      "provider": "",
+      "value": "$400,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Property holding",
+      "provider": "",
+      "value": "$220,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Lake house",
+      "provider": "",
+      "value": "$775,000"
+    }
+  ],
+  "savings_and_investments_notes": "The couple also mentioned three investment properties plus a lake house, all held jointly. Values given are approximate.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues, illnesses or surgeries mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care concerns.",
+    "will_exists": "Yes",
+    "information_about_will": "Updated wills.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse and named backups in the documents."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues, illnesses or surgeries mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care concerns.",
+    "will_exists": "Yes",
+    "information_about_will": "Updated wills.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse and named backups in the documents."
+  },
+  "objectives": "Retire comfortably around age 62 to 65, preserve current lifestyle, fund the children through college, keep the property/family situation stable, improve tax efficiency, clarify spending in retirement, balance safer assets versus growth assets, and tidy up estate planning and beneficiary paperwork."
+}

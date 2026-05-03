@@ -1,0 +1,15 @@
+{
+  "sample_id": "sample_002_gpt-5-mini",
+  "seed": "run-2026-05-02:2",
+  "model": "gpt-5-mini",
+  "scenario": {
+    "country": "US",
+    "household": "couple_with_dependants",
+    "client_1_age_bracket": "35-44",
+    "wealth_tier": "affluent (comfortable income, multiple pensions, ISA / 401k etc.)",
+    "client_1_occupation_sector": "non-profit / charity",
+    "client_2_age_bracket": "45-54",
+    "client_2_occupation_sector": "legal / professional services"
+  },
+  "style_example_source": "synthetic_transcript1"
+}

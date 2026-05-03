@@ -1,0 +1,186 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Laura",
+    "middle_names": "",
+    "last_name": "Hendrix",
+    "known_as": "Laura",
+    "pronouns": "she/her",
+    "date_of_birth": "1976",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": "laura.hendrix@midwestcomponents.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "Maplewood Drive",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Akron",
+    "county": "",
+    "country": "",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Ethan",
+      "date_of_birth": "2012",
+      "dependent_until": ""
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": "2015",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Senior manufacturing engineer",
+    "employer": "Midwest Components Inc.",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "24% (uncertain)",
+    "notes": "Paid biweekly. No planned job changes. Employer 401(k) match up to 6%; no stock options. Has a CPA for tax returns."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$82,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Overtime and bonuses",
+      "amount": "$4,200",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Engineering job is sole income source. Payroll is biweekly. Overtime/bonus typically around $4,000-$4,200 per year but varies.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car loan",
+        "amount": "$350",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "About 2 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage",
+        "amount": "$1,600",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Property taxes and insurance",
+        "amount": "$320",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity (unconfirmed)",
+      "value": "$45,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client contributes 6% and employer matches up to 6%. Wants to increase contributions to 8% initially and eventually 10%. Thinks investments may be in a target date fund, possibly 2040. No other pensions or retirement plans.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": "",
+      "value": "$8,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Individual brokerage account",
+      "provider": "Online broker",
+      "value": "$6,200"
+    }
+  ],
+  "savings_and_investments_notes": "Brokerage account holds ETFs and a few stocks, mostly buy-and-hold. Client would like to keep mostly cash for emergency fund, possibly with a small amount in an ultra-short bond fund. May keep about $1,000 cash buffer in brokerage.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build emergency fund to about $25,000 (around six months of essential expenses) over the next 12-18 months; increase 401(k) contributions from 6% to 8% and later 10%, potentially via automatic step-up; start 529 college savings plans for Ethan and Maya at $100 per month each; discuss term life insurance for the benefit of the children; put a will, guardianship arrangements, and power of attorney in place; maintain a low-cost passive/moderate growth investment approach while managing anxiety about market volatility; consider setting aside a separate sinking fund for a possible roof replacement in 1-2 years."
+}

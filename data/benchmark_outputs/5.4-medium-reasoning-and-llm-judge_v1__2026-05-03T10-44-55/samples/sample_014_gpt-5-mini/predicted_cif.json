@@ -1,0 +1,212 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Alan",
+    "middle_names": "",
+    "last_name": "Holloway",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": "holloways14@gmail.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Margaret",
+    "middle_names": "",
+    "last_name": "Holloway",
+    "known_as": "Mags",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": "holloways14@gmail.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "14",
+    "street_name": "Clifton Hill",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Bristol",
+    "county": "",
+    "country": "",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "James Holloway",
+      "date_of_birth": "",
+      "dependent_until": "31st December 2028"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": "",
+    "occupation": "Logistics coordinator",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Local government pension",
+      "amount": "£14,800",
+      "frequency": "yearly",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£9,600",
+      "frequency": "yearly",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Part-time salary",
+      "amount": "£8,400",
+      "frequency": "yearly",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "State Pension",
+      "amount": "£8,960",
+      "frequency": "yearly",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Lodger rental income",
+      "amount": "£2,400",
+      "frequency": "yearly",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£220",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "2 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£1,800",
+        "frequency": "yearly",
+        "priority": "",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance",
+        "amount": "£320",
+        "frequency": "yearly",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined Benefit pension",
+      "provider": "Local Government",
+      "value": "£15,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Personal pension",
+      "provider": "Aviva",
+      "value": "£28,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Alan's local government DB pension is already in payment. Margaret's Aviva personal pension is accessible but she is not planning to draw from it immediately. Clients requested confirmation of DB survivor benefits and Aviva details.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Easy access savings account",
+      "provider": "",
+      "value": "£12,400"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Stocks and Shares ISA",
+      "provider": "",
+      "value": "£6,200"
+    }
+  ],
+  "savings_and_investments_notes": "Joint savings are intended as the accessible emergency buffer/cash reserve.",
+  "health_client_1": {
+    "current_state_of_health": "Pretty good; generally well",
+    "state_of_health_explanation": "Generally well and attends check-ups; everything okay.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will leaving everything to spouse, then James after.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Alright",
+    "state_of_health_explanation": "Has arthritis/aching knees but is mobile and nothing limiting.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will leaving everything to spouse, then James after.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Preserve retirement income; support James Holloway until end of 2028; keep an accessible emergency cash reserve; fund modest home repairs within the next 12 months (around £3,000-£5,000); remain cautious/conservative and avoid high-risk investments or large losses from market volatility; possibly keep flexibility for future support to James and household contingencies such as a boiler replacement."
+}

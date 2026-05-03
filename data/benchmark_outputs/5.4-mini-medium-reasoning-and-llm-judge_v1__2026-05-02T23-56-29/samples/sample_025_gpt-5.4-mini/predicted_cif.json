@@ -1,0 +1,199 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Rachel",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": "Rachel",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Separated",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Own with mortgage",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Manchester",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "2016",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Oliver",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Amelia",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed full time",
+    "desired_retirement_age": "65",
+    "occupation": "Head of Sixth Form",
+    "employer": "Manchester Grammar School",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Additional tutoring and exam marking income of around £6,000 gross per year on average; varies year to year."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£72,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Tutoring and exam marking",
+      "amount": "£6,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Tutoring and exam marking is variable, roughly £5,000 to £7,000 gross a year, with £6,000 described as a fair average.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Mortgage",
+        "amount": "£1,450",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£210",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "£285",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Teachers' Pension Scheme",
+      "provider": null,
+      "value": "£168,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Private SIPP",
+      "provider": null,
+      "value": "£54,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "SIPP provider not remembered. Contributions are ad hoc, typically a few hundred pounds a month when paid in. Teachers' Pension is through payroll.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": null,
+      "value": "£38,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stocks and Shares ISA",
+      "provider": null,
+      "value": "£62,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": null,
+      "value": "£12,000"
+    }
+  ],
+  "savings_and_investments_notes": "All savings and investments are in Rachel's sole name. Cash ISA is partly emergency money; stocks and shares ISA is longer term. Premium bonds are held privately.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally in good health.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care issues mentioned.",
+    "will_exists": "Yes",
+    "information_about_will": "Will updated in 2022 after separation.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Sister Karen has power of attorney for property and financial affairs."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Primary objectives are tax-efficient investing, funding university costs for Oliver and Amelia, protection in case of illness or death, and retirement around age 65. Rachel also wants peace of mind and to make sure the family is secure."
+}

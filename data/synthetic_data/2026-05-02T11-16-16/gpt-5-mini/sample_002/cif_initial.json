@@ -1,0 +1,220 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Rachel",
+    "middle_names": "A.",
+    "last_name": "Martinez",
+    "known_as": "Rachel",
+    "pronouns": "she/her",
+    "date_of_birth": "1987-06-14",
+    "place_of_birth": "Chicago, IL",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "F",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+1 312-555-0187",
+    "email_address": "rachel.martinez@email.com"
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "J.",
+    "last_name": "Bennett",
+    "known_as": "Dan",
+    "pronouns": "he/him",
+    "date_of_birth": "1978-11-02",
+    "place_of_birth": "Boston, MA",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "M",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+1 617-555-6420",
+    "email_address": "dan.bennett@lawfirm.com"
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "02116",
+    "house_name_or_number": "24",
+    "street_name": "Beacon Street",
+    "address_line_3": "Apt 3B",
+    "address_line_4": "",
+    "town_city": "Boston",
+    "county": "Suffolk",
+    "country": "US",
+    "move_in_date": "2018-09-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Olivia Bennett",
+      "date_of_birth": "2014-05-22",
+      "dependent_until": "2032-05-22"
+    },
+    {
+      "name": "Ethan Bennett",
+      "date_of_birth": "2017-10-10",
+      "dependent_until": "2035-10-10"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US resident",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Development Director",
+    "employer": "Harborview Community Foundation",
+    "employment_started": "2015-07-01",
+    "highest_rate_of_tax_paid": "24%",
+    "notes": "Works in fundraising and program development for a regional non-profit."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US resident",
+    "national_insurance_number": "",
+    "employment_status": "Partner",
+    "desired_retirement_age": "67",
+    "occupation": "Litigation Partner",
+    "employer": "Bennett & Rowe LLP",
+    "employment_started": "2006-03-15",
+    "highest_rate_of_tax_paid": "32%",
+    "notes": "Senior partner specialising in commercial litigation."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary (Harborview Community Foundation)",
+      "amount": "$85,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Salary & Profit Share (Bennett & Rowe LLP)",
+      "amount": "$220,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Investment Dividends",
+      "amount": "$6,500",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Primary household income from client2; client1 has steady non-profit salary and occasional restricted grants.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto Loan (2019 Toyota Highlander)",
+        "amount": "$420",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "until 2026-08"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage (Main residence)",
+        "amount": "$2,750",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "30-year fixed"
+      },
+      {
+        "owner": "joint",
+        "name": "Property Taxes & Insurance (estimated)",
+        "amount": "$1,200",
+        "frequency": "annually",
+        "priority": "high",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "403(b)",
+      "provider": "Vanguard",
+      "value": "$145,000",
+      "policy_number": "VB-403B-3421"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$580,000",
+      "policy_number": "FD-401K-8877"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined Benefit (legacy firm pension)",
+      "provider": "Bennett & Rowe Pension Plan",
+      "value": "$220,000",
+      "policy_number": "BR-DB-1102"
+    }
+  ],
+  "pensions_notes": "Both clients contribute regularly; client2 participates in firm profit-sharing and deferred comp.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Individual Brokerage Account",
+      "provider": "Schwab",
+      "value": "$210,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "$45,000"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Traditional IRA",
+      "provider": "Fidelity",
+      "value": "$60,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "College 529 Plan (two children)",
+      "provider": "Vanguard 529",
+      "value": "$38,500"
+    }
+  ],
+  "savings_and_investments_notes": "Portfolio skewed to diversified equities and municipal bonds; emergency fund of approx. $40k held in high-yield savings.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions; up to date with routine care.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place, last updated 2019",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Daniel J. Bennett"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Managed seasonal allergies; otherwise healthy.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will and testament updated 2021; guardian named for children",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Rachel A. Martinez"
+  },
+  "objectives": "Preserve capital while continuing moderate growth for retirement; build college funding for two children; review estate plan and tax-efficient withdrawal strategies for retirement accounts."
+}

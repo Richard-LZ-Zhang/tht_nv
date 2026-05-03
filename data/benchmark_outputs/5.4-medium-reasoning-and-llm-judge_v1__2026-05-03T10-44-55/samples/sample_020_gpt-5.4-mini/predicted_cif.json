@@ -1,0 +1,198 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "David",
+    "middle_names": "Alan",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Helen",
+    "middle_names": "Jane",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "Meols Drive",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Wirral",
+    "county": "",
+    "country": "United Kingdom",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United Kingdom",
+    "resident_for_tax": "United Kingdom",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Police Inspector",
+    "employer": "Merseyside Police",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Fully retired; former Police Inspector with Merseyside Police."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United Kingdom",
+    "resident_for_tax": "United Kingdom",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Primary school teacher",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Fully retired; former primary school teacher."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Police pension",
+      "amount": "£2,850",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Teacher pension",
+      "amount": "£1,650",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Drawdown from AJ Bell SIPP",
+      "amount": "£9,600",
+      "frequency": "Annually",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Joint drawdown is taken roughly monthly but set to an annual figure of £9,600.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£420",
+        "frequency": "Monthly",
+        "priority": "Committed",
+        "timeframe": "18 months remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "Merseyside Police",
+      "value": "£620,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": "Teacher pension",
+      "value": "£410,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "AVC",
+      "provider": "Royal London",
+      "value": "£68,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP (drawdown)",
+      "provider": "AJ Bell",
+      "value": "£185,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both defined benefit pensions are already in payment. Historic lump sums/commutation were taken previously. Royal London AVC is mostly untouched. AJ Bell SIPP is the source of current drawdown income.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA, Stocks and Shares ISA, Premium Bonds and General Investment Account",
+      "provider": "",
+      "value": "£291,500"
+    }
+  ],
+  "savings_and_investments_notes": "Total joint value across cash ISA, stocks and shares ISA, Premium Bonds and a general investment account. Some assets held in cash and some invested; clients prefer lower volatility.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "General wear and tear; knees and back issues, but no major illnesses.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current concerns.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place; a few years old and may be reviewed.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each other appointed first, with one of the children as replacement."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major issues; some blood pressure concerns but nothing significant.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current concerns.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place; a few years old and may be reviewed.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each other appointed first, with one of the children as replacement."
+  },
+  "objectives": "Maintain sustainable retirement income, reduce investment volatility and risk in the flexible/drawdown assets, review cashflow and withdrawal levels, and ensure estate planning remains aligned with wishes. Priority is surviving spouse security first, then children, with flexibility for occasional gifts/help to adult children."
+}

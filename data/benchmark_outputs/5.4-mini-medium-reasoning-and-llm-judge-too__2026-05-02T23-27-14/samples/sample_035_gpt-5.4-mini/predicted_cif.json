@@ -1,0 +1,194 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Helen",
+    "middle_names": null,
+    "last_name": "Ashcroft",
+    "known_as": "Helen",
+    "pronouns": null,
+    "date_of_birth": "19 August 1964",
+    "place_of_birth": "Leeds",
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": null,
+    "last_name": "Ashcroft",
+    "known_as": "David",
+    "pronouns": null,
+    "date_of_birth": "2 March 1956",
+    "place_of_birth": "Manchester",
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": "24",
+    "street_name": "Cedar Drive",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Leeds",
+    "county": null,
+    "country": "UK",
+    "move_in_date": null,
+    "previous_addresses": "No other addresses in the last five years; have lived at Cedar Drive a long time."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Regional store manager",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Long retail career; stepped down and fully retired in 2024."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Operations supervisor",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Long retail career; retired from retail distribution/operations."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "£11,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "£10,800",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Occupational pensions",
+      "amount": "£34,200",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Savings interest",
+      "amount": "£2,400",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Investment income from ISAs was mentioned but not quantified. Income is described as comfortably covering day-to-day spending.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Essential household outgoings",
+        "amount": "£3,000",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution pension",
+      "provider": null,
+      "value": "£285,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": null,
+      "value": "£18,900",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP",
+      "provider": null,
+      "value": "£126,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Helen's DC pension is a workplace pot and is mainly kept as a reserve. David's DB pension is already in payment with survivor benefits. The joint SIPP is used for drawdown and held cautiously.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash and stocks & shares ISAs",
+      "provider": null,
+      "value": "£242,600"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": null,
+      "value": "£25,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings / deposit accounts",
+      "provider": null,
+      "value": "£20,000"
+    }
+  ],
+  "savings_and_investments_notes": "Client preference is cautious investing, with mixed ISA holdings, some cash held for emergencies, and a low-risk approach. A few funds were mentioned, with no individual shares.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Mild arthritis in the hands.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place; should be reviewed soon.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Reciprocal powers of attorney are registered for financial and health decisions."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Blood pressure controlled with medication.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place; should be reviewed soon.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Reciprocal powers of attorney are registered for financial and health decisions."
+  },
+  "objectives": "Preserve retirement capital, maintain reliable income, keep investment risk low, support inheritance planning for the children, and review tax and estate planning."
+}

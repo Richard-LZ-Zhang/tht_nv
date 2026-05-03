@@ -1,0 +1,218 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Sophie",
+    "middle_names": null,
+    "last_name": "Marshall",
+    "known_as": "Sophie",
+    "pronouns": "she/her",
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "sophie.marshall@brightlayer.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": null,
+    "postcode": null,
+    "house_name_or_number": "12",
+    "street_name": "Clifton Hill",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Bristol",
+    "county": "Avon",
+    "country": null,
+    "move_in_date": "2016",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Oliver Marshall",
+      "date_of_birth": "2013-09-02",
+      "dependent_until": null
+    },
+    {
+      "name": "Maya Marshall",
+      "date_of_birth": "2016-03-21",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Full time employed",
+    "desired_retirement_age": null,
+    "occupation": "Senior Software Engineer",
+    "employer": "BrightLayer Software Ltd",
+    "employment_started": "2016-02",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Works remotely three days a week; hybrid working. Workplace pension via BrightLayer/Aviva. Contributes to pension at 5% with employer match of 5% (not fully confirmed)."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£58,500",
+      "frequency": "Yearly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "£4,200",
+      "frequency": "Yearly",
+      "net_or_gross": "Gross",
+      "timeframe": "Average annual"
+    },
+    {
+      "owner": "client1",
+      "name": "Employee share options",
+      "amount": "£2,000",
+      "frequency": "Irregular",
+      "net_or_gross": "Gross",
+      "timeframe": "Potential future vesting"
+    }
+  ],
+  "incomes_notes": "Potential irregular share option proceeds may vest next year in small tranches. No freelance income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Mortgage repayment",
+        "amount": "£1,150",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£160",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and broadband",
+        "amount": "£220",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "£400",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "School stuff / activities / childcare",
+        "amount": "£310",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Subscriptions / phone / gym",
+        "amount": "£90",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution pension",
+      "provider": "Aviva",
+      "value": "£42,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Main/only pension pot mentioned. Workplace pension accessible through BrightLayer portal via Aviva. Client would like to increase contributions gradually and review fund choices/low-cost options.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£9,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "General investment account",
+      "provider": "Hargreaves Lansdown",
+      "value": "£6,800"
+    }
+  ],
+  "savings_and_investments_notes": "ISA preferred for emergency cash. GIA is invested and contains mostly trackers/passive funds, some tech ETF, and a little active funds. Client prefers simple, low-cost investments and is open to lower-cost alternatives. Mentioned possible junior ISA or designated savings for children.",
+  "health_client_1": {
+    "current_state_of_health": "Good health",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Basic will updated in 2020; leaves assets to children. Sister named as guardian and executor.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build an emergency fund of about £12k-£15k; gradually increase pension contributions by around 2%; save for children’s education (around £10k each) using a mix of junior ISA and flexible savings; prefer simple, low-cost, low-carbon investments; review GIA holdings/fees and potentially switch to lower-cost funds; consider small regular mortgage overpayments (around £50 per month); keep the plan cautious and simple with limited fund choices."
+}

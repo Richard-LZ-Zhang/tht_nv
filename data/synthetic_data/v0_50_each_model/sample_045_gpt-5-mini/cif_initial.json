@@ -1,0 +1,189 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Helen",
+    "middle_names": "A.",
+    "last_name": "Chamberlain",
+    "known_as": "Helen",
+    "pronouns": "she/her",
+    "date_of_birth": "1959-04-16",
+    "place_of_birth": "Brighton, England",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "F",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07712 345678",
+    "email_address": "helen.chamberlain@example.co.uk"
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "Alan",
+    "middle_names": "J.",
+    "last_name": "Reeves",
+    "known_as": "Alan",
+    "pronouns": "he/him",
+    "date_of_birth": "1958-09-03",
+    "place_of_birth": "Leeds, England",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "M",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07798 765432",
+    "email_address": "alan.reeves@example.co.uk"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "BN1 4AX",
+    "house_name_or_number": "12",
+    "street_name": "Marine Parade",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Brighton",
+    "county": "East Sussex",
+    "country": "United Kingdom",
+    "move_in_date": "1998-07-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK resident",
+    "national_insurance_number": "AB123456C",
+    "employment_status": "Part-time self-employed (marketing consultant)",
+    "desired_retirement_age": "",
+    "occupation": "Marketing & Communications Consultant",
+    "employer": "Self-employed - freelance",
+    "employment_started": "2015-09-01",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Formerly senior marketing manager in publishing; now does consultancy and freelance copywriting."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK resident",
+    "national_insurance_number": "CD987654E",
+    "employment_status": "Retired (former civil servant)",
+    "desired_retirement_age": "",
+    "occupation": "Former Local Government Officer",
+    "employer": "Retired - formerly City Council",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Retired from local authority pension scheme in 2020."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Freelance consultancy income (net)",
+      "amount": "£1,800",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Local government pension (net)",
+      "amount": "£1,900",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "State Pension (combined)",
+      "amount": "£560",
+      "frequency": "weekly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council Tax",
+        "amount": "£150",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Building & Contents Insurance",
+        "amount": "£35",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities (gas & electric average)",
+        "amount": "£120",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Personal pension (SIPP)",
+      "provider": "Aviva",
+      "value": "£48,000",
+      "policy_number": "SIPP-CHB-00421"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit (Local Government Pension)",
+      "provider": "Local Authority Pension Scheme",
+      "value": "£220,000",
+      "policy_number": "LGPS-1987-775"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Halifax",
+      "value": "£25,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks & Shares ISAs (mixed portfolio)",
+      "provider": "Hargreaves Lansdown",
+      "value": "£8,200"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No ongoing serious conditions; attends annual check-ups.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place with solicitor in Brighton",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Managed high blood pressure with medication; otherwise mobile and active.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will and estate instructions with family solicitor",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Maintain a steady retirement income, protect existing pension income, and ensure simple estate planning. Interested in modest growth investments and review of tax-efficient withdrawals."
+}

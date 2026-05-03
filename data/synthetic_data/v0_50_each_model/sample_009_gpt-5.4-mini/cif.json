@@ -1,0 +1,166 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Gareth",
+    "middle_names": "Alan",
+    "last_name": "Hughes",
+    "known_as": "Gaz",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "07731 482915",
+    "email_address": "gareth.hughes@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owns outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Bristol",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "",
+    "previous_addresses": "Previously rented in Redland, Bristol; earlier lived in Swindon, Wiltshire."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "62",
+    "occupation": "General builder and property renovator",
+    "employer": "Hughes Property Works",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Self-employed trading income",
+      "amount": "£9,500",
+      "frequency": "monthly",
+      "net_or_gross": "",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Buy-to-let rental income",
+      "amount": "£2,750",
+      "frequency": "monthly",
+      "net_or_gross": "",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "£8,400",
+      "frequency": "annually",
+      "net_or_gross": "",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Income comes from contracting work, two rental properties and a small equity portfolio.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Investment property mortgage",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": []
+  },
+  "pensions": [],
+  "pensions_notes": "Three pensions totalling just over £593,000. Client wants to consolidate pensions and improve tax efficiency.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Investments and cash",
+      "provider": "",
+      "value": "£495,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Rental property equity",
+      "provider": "",
+      "value": "£1,180,000"
+    }
+  ],
+  "savings_and_investments_notes": "Client also carries an investment property mortgage. Financial position includes rental assets and a small equity portfolio.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Appointed sister, Claire Hughes, as attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Wants to consolidate pensions, improve tax efficiency and plan a gradual semi-retirement from construction by age 62 while protecting rental income and ensuring the estate passes efficiently to siblings and other chosen beneficiaries."
+}

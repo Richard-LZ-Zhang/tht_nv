@@ -1,0 +1,196 @@
+{
+  "client_1": {
+    "title": "Dr",
+    "first_name": "Emily",
+    "middle_names": "Jane",
+    "last_name": "Carter",
+    "known_as": "Emily",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": "ending 0138",
+    "mobile_phone": "ending 0138",
+    "email_address": "emily.carter@example.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Michael",
+    "middle_names": "Andrew",
+    "last_name": "Carter",
+    "known_as": "Mike",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": "ending 0174",
+    "mobile_phone": "ending 0174",
+    "email_address": "michael.carter@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Own with mortgage",
+    "postcode": null,
+    "house_name_or_number": "214",
+    "street_name": "Maple Grove Drive",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Madison",
+    "county": null,
+    "country": "US",
+    "move_in_date": "2018",
+    "previous_addresses": "Columbus"
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "67",
+    "occupation": "Associate professor of education",
+    "employer": "University of Wisconsin–Madison",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "22%",
+    "notes": "Paid by direct deposit. Occasional seminar honoraria of a few hundred dollars a few times a year."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "66-67",
+    "occupation": "Logistics operations manager",
+    "employer": "Logistics company / medium-sized distribution firm",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "22%",
+    "notes": "Paid by direct deposit. Employer name not recalled exactly."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$6,800",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$7,250",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Emily also receives occasional seminar honoraria, described as a few hundred dollars a few times a year; irregular and not relied on for regular household income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$465",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "About 3 years remaining"
+      },
+      {
+        "owner": "joint",
+        "name": "Credit cards",
+        "amount": "$180",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current minimum payments"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "$2,150",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Property tax and homeowners insurance",
+        "amount": "$410",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "403(b)",
+      "provider": "TIAA",
+      "value": "$118,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$142,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Both appear to be contributing via payroll and trying to capture employer match, but they are not maxing contributions. Emily estimated her contribution rate at around 10-12%. No defined benefit pensions reported. Old retirement money may have been rolled over.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": null,
+      "value": "$18,300"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Taxable brokerage account",
+      "provider": null,
+      "value": "$9,800"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account / emergency reserve",
+      "provider": null,
+      "value": "$24,500"
+    }
+  ],
+  "savings_and_investments_notes": "They describe themselves as cautious investors. The joint savings is their main emergency buffer, intended to cover roughly 4-5 months of expenses and kept in cash / low-risk form on purpose. Mike's brokerage is described as mostly target-date funds, broad index funds and some cash; overall approach is conservative.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No ongoing conditions or health concerns mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No concerns mentioned.",
+    "will_exists": "Yes",
+    "information_about_will": "Wills are in place and set up so the spouse inherits.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as attorney-in-fact."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No ongoing conditions or health concerns mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No concerns mentioned.",
+    "will_exists": "Yes",
+    "information_about_will": "Wills are in place and set up so the spouse inherits.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as attorney-in-fact."
+  },
+  "objectives": "They want a sense check on whether they are on track for retirement, with retirement likely around age 65-67. They want help with contribution optimisation, whether they are using workplace plans efficiently, how to think about pre-tax versus Roth, and whether the emergency reserve should stay as is or be split differently. They also want reassurance that they are not behind."
+}

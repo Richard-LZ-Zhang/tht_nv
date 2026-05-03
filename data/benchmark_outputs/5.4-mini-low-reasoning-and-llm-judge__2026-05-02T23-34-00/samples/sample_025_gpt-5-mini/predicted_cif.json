@@ -1,0 +1,206 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Claire",
+    "middle_names": "E.",
+    "last_name": "Harrison",
+    "known_as": "Claire",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Separated",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": null,
+    "postcode": null,
+    "house_name_or_number": "12",
+    "street_name": "Clifton Park Road",
+    "address_line_3": "Clifton",
+    "address_line_4": null,
+    "town_city": "Bristol",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Olivia Harrison",
+      "date_of_birth": "2012-04-20",
+      "dependent_until": null
+    },
+    {
+      "name": "Samuel Harrison",
+      "date_of_birth": "2016-11-03",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "67",
+    "occupation": "Senior lecturer and programme lead",
+    "employer": "University of Bristol",
+    "employment_started": "2005",
+    "highest_rate_of_tax_paid": "Occasionally higher rate",
+    "notes": "Adjunct teaching income occasionally; university pension scheme contribution is automatic."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£58,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Adjunct teaching",
+      "amount": "£4,200",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from buy-to-let flat",
+      "amount": "£6,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Rental income is shared informally with ex-partner; after fees and repairs it is less than gross.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "£1,250",
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Childcare / after-school clubs",
+        "amount": "£320",
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "USS defined contribution",
+      "provider": "Universities Superannuation Scheme",
+      "value": "£185,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "AJ Bell",
+      "value": "£72,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Stakeholder pension",
+      "provider": "Standard Life",
+      "value": "£24,300",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client is considering flexible drawdown around age 67 and may consider consolidation of Standard Life into AJ Bell if cost-effective.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "£68,400"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£18,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "General Investment Account",
+      "provider": "Fidelity",
+      "value": "£42,600"
+    }
+  ],
+  "savings_and_investments_notes": "Client also holds a small current account buffer of a couple of thousand pounds, and prefers sustainable funds where possible.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Occasional asthma; uses an inhaler.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will made in 2018. Sister named as executor and primary guardian; family friend named as backup guardian if sister cannot act. Solicitor holds the original; client has a copy at home.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve lifestyle; optimise pension drawdown at retirement age 67; use ISAs tax-efficiently; save for children's education; review whether to overpay the mortgage or rebalance investments; reduce volatility risk while keeping some growth; update estate planning with a new will or LPA; consider sustainable/ESG investing; possibly buy another property in future; keep an emergency cash buffer of around 6-9 months of outgoings."
+}

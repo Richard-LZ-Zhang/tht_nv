@@ -1,0 +1,214 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Martin",
+    "middle_names": "James",
+    "last_name": "Ellis",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": "Liverpool",
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Widowed",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "London",
+    "county": null,
+    "country": "United Kingdom",
+    "move_in_date": "2018",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United Kingdom",
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former hotel and retail business owner / retired director",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Retired gradually; now oversees a small family office."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "£250",
+      "frequency": "Weekly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income from Cheshire property",
+      "amount": "£1,650",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividends",
+      "amount": "£25,000",
+      "frequency": "Yearly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Defined benefit pension",
+      "amount": "£28,000",
+      "frequency": "Yearly",
+      "net_or_gross": null,
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Also mentioned investment returns/distributions from the portfolio, but no separate amount provided.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Buy-to-let mortgage payment",
+        "amount": "£850",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "London home bills / council tax / maintenance",
+        "amount": null,
+        "frequency": null,
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "AJ Bell",
+      "value": "£750,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "Former hotel group / employer scheme",
+      "value": "£28,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client said some tax-free cash had previously been taken from the SIPP, around £50,000 to £60,000.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "High street bank / possibly Nationwide",
+      "value": "£120,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": "NS&I",
+      "value": "£62,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Investment portfolio",
+      "provider": null,
+      "value": "£1,800,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Commercial property holdings",
+      "provider": null,
+      "value": "£800,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Residential buy-to-let property in Cheshire",
+      "provider": null,
+      "value": "£400,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "London home",
+      "provider": null,
+      "value": "£1,500,000"
+    }
+  ],
+  "savings_and_investments_notes": "Commercial holdings were described as smallish but meaningful; ownership structure was uncertain and possibly via a holding vehicle/family office structure. The Cheshire property is separate from commercial property holdings.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Pretty fit overall; walks daily; minor stiff knees sometimes.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care needs mentioned.",
+    "will_exists": "Yes",
+    "information_about_will": "Will updated in 2023 after his wife passed away.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Property and financial affairs LPA; attorney is niece Sarah Ellis."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Review cashflow; preserve capital; maintain steady income; improve tax efficiency; keep things tidy for the estate; travel; make philanthropic gifts; organise inheritance tax planning sensibly; annual review preferred."
+}

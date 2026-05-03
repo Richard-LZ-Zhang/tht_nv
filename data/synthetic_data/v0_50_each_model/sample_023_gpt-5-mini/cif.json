@@ -1,0 +1,180 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Laura",
+    "middle_names": null,
+    "last_name": "Hernandez",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Divorced",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Rented",
+    "postcode": "78212",
+    "house_name_or_number": "412",
+    "street_name": "E Houston St",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Antonio",
+    "county": "Bexar County",
+    "country": "United States",
+    "move_in_date": "2020-06-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Mateo",
+      "date_of_birth": "2012",
+      "dependent_until": null
+    },
+    {
+      "name": "Isabella",
+      "date_of_birth": "2016",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed - Part time",
+    "desired_retirement_age": null,
+    "occupation": "Registered Nurse",
+    "employer": "St. Luke's Community Hospital",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Works mainly evening shifts; limits overtime because of childcare."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary (nurse)",
+      "amount": "$3,200",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Child benefits",
+      "amount": "$250",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Brings home about $3,200 monthly plus $250 in child benefits; tight monthly budget with little left for savings.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "$275",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,150",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": null
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "$220",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$6,800",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Modest retirement savings; contributes a small pre-tax amount through employer.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": null,
+      "value": "$1,200"
+    }
+  ],
+  "savings_and_investments_notes": "Liquid savings total about $1,200; emergency fund under $1,500 and building slowly.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions; in good health.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build an emergency fund to $5,000 within three years, reduce high-interest debt and begin saving for children’s college costs; consider different rental or more flexible childcare arrangements to ease finances given market volatility and rising living costs."
+}

@@ -1,0 +1,209 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "James",
+    "last_name": "Harrington",
+    "known_as": "David",
+    "pronouns": "",
+    "date_of_birth": "1955-04-18",
+    "place_of_birth": "Birmingham",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07123 456789",
+    "email_address": "david.harrington@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Elaine",
+    "middle_names": "Margaret",
+    "last_name": "Harrington",
+    "known_as": "Elaine",
+    "pronouns": "",
+    "date_of_birth": "1957-09-02",
+    "place_of_birth": "Leeds",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07123 456780",
+    "email_address": "elaine.harrington@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "OX2 6PW",
+    "house_name_or_number": "14",
+    "street_name": "Northmoor Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Oxford",
+    "county": "Oxfordshire",
+    "country": "UK",
+    "move_in_date": "2008-06-14",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 12 34 56 C",
+    "employment_status": "Retired",
+    "desired_retirement_age": "65",
+    "occupation": "Former partner at a commercial law firm",
+    "employer": "Hamilton & Grey LLP (retired)",
+    "employment_started": "1980-09-01",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Retired from full-time practice in 2021; occasional consultancy and trustee work only."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 65 43 21 D",
+    "employment_status": "Retired",
+    "desired_retirement_age": "63",
+    "occupation": "Former HR director",
+    "employer": "Retired",
+    "employment_started": "1984-03-12",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "No ongoing employment."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Defined benefit pension",
+      "amount": "£3,450",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "£1,020",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "£950",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Both clients also receive modest dividend income from an ISA portfolio, typically around £4,000 per year.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage interest",
+        "amount": "£620",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£310",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and broadband",
+        "amount": "£285",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": "Berrington Legal Pension Scheme",
+      "value": "£610,000",
+      "policy_number": "BLP-284197"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined contribution",
+      "provider": "Aviva",
+      "value": "£185,000",
+      "policy_number": "AV-771204"
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP",
+      "provider": "Hargreaves Lansdown",
+      "value": "£320,000",
+      "policy_number": "HL-559018"
+    }
+  ],
+  "pensions_notes": "Client 1 has one legacy final-salary arrangement and one small AVC pot. Client 2 crystallised part of a workplace pension in 2022.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": "Vanguard",
+      "value": "£240,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Barclays",
+      "value": "£78,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": "NS&I",
+      "value": "£50,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Unit trusts / OEICs",
+      "provider": "Fidelity",
+      "value": "£165,000"
+    }
+  ],
+  "savings_and_investments_notes": "Portfolio held for income and moderate growth; clients also keep an emergency cash reserve of around £25,000 in current accounts.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally well, with controlled hypertension.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills prepared in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is attorney for the other, with eldest daughter as replacement attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good overall health; mild osteoarthritis in hands.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills prepared in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is attorney for the other, with eldest daughter as replacement attorney."
+  },
+  "objectives": "The couple would like to generate reliable income from their portfolio, preserve capital for later-life care and inheritance planning, and review whether their investments remain appropriately balanced after retirement."
+}

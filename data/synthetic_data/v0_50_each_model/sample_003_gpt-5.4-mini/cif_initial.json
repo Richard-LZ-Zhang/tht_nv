@@ -1,0 +1,228 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Alicia",
+    "middle_names": "Marie",
+    "last_name": "Bennett",
+    "known_as": "Ali",
+    "pronouns": "she/her",
+    "date_of_birth": "1991-04-18",
+    "place_of_birth": "Seattle, WA",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Divorced",
+    "home_phone": "",
+    "mobile_phone": "(206) 555-0148",
+    "email_address": "alicia.bennett@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Own home",
+    "postcode": "98109",
+    "house_name_or_number": "742",
+    "street_name": "E Roy St",
+    "address_line_3": "Apt 1204",
+    "address_line_4": "",
+    "town_city": "Seattle",
+    "county": "King County",
+    "country": "USA",
+    "move_in_date": "2022-08-15",
+    "previous_addresses": "2019-2022: Capitol Hill, Seattle, WA; 2015-2019: Ballard, Seattle, WA"
+  },
+  "dependants": [
+    {
+      "name": "Noah Bennett",
+      "date_of_birth": "2017-06-22",
+      "dependent_until": "2036-06-01"
+    },
+    {
+      "name": "Maya Bennett",
+      "date_of_birth": "2019-11-03",
+      "dependent_until": "2038-11-01"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "60",
+    "occupation": "Chief Development Officer",
+    "employer": "Harbor Futures Foundation",
+    "employment_started": "2021-09-06",
+    "highest_rate_of_tax_paid": "37%",
+    "notes": "Leads major donor fundraising and strategic partnerships for a national children’s charity."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$210,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Performance bonus",
+      "amount": "$35,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividend income",
+      "amount": "$18,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "Investment income from a diversified portfolio and a small family trust distribution.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Mortgage 1",
+        "amount": "$4,250",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Mortgage 2 (vacation condo)",
+        "amount": "$1,650",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property tax and homeowners insurance",
+        "amount": "$1,150",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "HOA dues",
+        "amount": "$680",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$680,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "403(b)",
+      "provider": "TIAA",
+      "value": "$145,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "$320,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client also has an old 401(k) from a previous employer and expects to continue pension contributions at current levels.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Charles Schwab",
+      "value": "$1,250,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "Fidelity",
+      "value": "$92,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 college savings plans",
+      "provider": "Vanguard",
+      "value": "$118,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Rental property equity",
+      "provider": "Various",
+      "value": "$1,850,000"
+    }
+  ],
+  "savings_and_investments_notes": "Portfolio includes US equity index funds, municipal bonds, and two rental properties plus a holiday apartment in Arizona held personally.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No significant medical issues; regular exercise and annual check-ups.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Updated will in 2024 naming guardians for both children and establishing a revocable trust.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Sister, Lauren Bennett, appointed for both financial and healthcare decisions."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Protect the children with appropriate guardianship and trust planning, review cashflow and tax efficiency across multiple properties, and ensure the investment portfolio and retirement provisions remain on track for early retirement in her early 60s."
+}

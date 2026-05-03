@@ -1,0 +1,176 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Michael",
+    "middle_names": "",
+    "last_name": "Harris",
+    "known_as": "Mike",
+    "pronouns": "",
+    "date_of_birth": "1964",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Laura",
+    "middle_names": "",
+    "last_name": "Harris",
+    "known_as": "Laura",
+    "pronouns": "",
+    "date_of_birth": "1966",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Columbus",
+    "county": "Ohio",
+    "country": "US",
+    "move_in_date": "June 2019",
+    "previous_addresses": "Previously lived in Indiana before moving to Columbus, Ohio."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": "Late sixties",
+    "occupation": "Shift supervisor",
+    "employer": "Riverfront Market",
+    "employment_started": "Late 2018 (approx.)",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Part-time shifts. Hours vary; may pick up extra shifts occasionally. Current employer pension is an active Fidelity 401(k)."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "67 (maybe slightly earlier if possible)",
+    "occupation": "Program coordinator",
+    "employer": "",
+    "employment_started": "About 4 years ago (approx.)",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Works full-time for a non-profit employer; hybrid working pattern. Possible small pay increase, but nothing significant expected. Current employer pension is an active TIAA 403(b)."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment income",
+      "amount": "",
+      "frequency": "monthly (variable)",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Employment income",
+      "amount": "",
+      "frequency": "monthly",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Household income is mainly from the two jobs. No regular side income, rental income, or other regular earnings. Mike's hours vary and he may pick up extra shifts occasionally. Laura's income is steadier; rare small bonus may occur but is not reliable.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$310",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$1,450",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and internet",
+        "amount": "$285",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$18,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "403(b)",
+      "provider": "TIAA",
+      "value": "$26,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both contribute when affordable rather than to a fixed level. Both are current workplace plans. No other old employer pensions identified. Beneficiaries are believed to be each other. Employer match may exist on both plans, but exact details are unknown.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account",
+      "provider": "",
+      "value": "$4,200"
+    }
+  ],
+  "savings_and_investments_notes": "Joint emergency fund held in a high-yield savings account. This is their only non-pension cash/investment asset. It is mainly for emergencies but is sometimes used for unexpected bills such as car maintenance, unusual water bills, or vet costs. No brokerage or other investment accounts.",
+  "health_client_1": {
+    "current_state_of_health": "Mild high blood pressure",
+    "state_of_health_explanation": "Controlled/managed with medication and lifestyle changes. No complications or hospitalizations mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "No will in place; they have said they need to arrange one.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Generally fine; seasonal allergies",
+    "state_of_health_explanation": "Seasonal allergies only; mostly managed with over-the-counter medication. No chronic or serious condition mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "No will in place; they have said they need to arrange one.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build a stronger emergency fund (target around three months of expenses or a bit more), ease month-to-month cashflow pressure, and create a simple retirement plan for the next five to ten years. They also want to feel less panicky about money each month and review wills and powers of attorney later."
+}

@@ -1,0 +1,202 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Martin",
+    "middle_names": "James",
+    "last_name": "Ellis",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "Liverpool",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Widowed",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Former hotel and retail business owner",
+    "employer": "Retired director",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Sold majority interest in a regional boutique hotel chain in 2021; now oversees a small family office."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental Income",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend Income",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Investment returns",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Buy-to-let mortgage",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Regular housing costs",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": "",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Defined benefit pension in payment.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Investment portfolio",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Commercial property holdings",
+      "provider": "",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "Includes commercial property holdings and a Cheshire rental property.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Walks daily and keeps active.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will updated in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Property and financial affairs LPA in place for his niece, Sarah Ellis."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Review retirement cashflow and tax efficiency across pensions, investments and property assets. Preserve capital, maintain income for travel and philanthropic giving, and keep estate planning neatly organised."
+}

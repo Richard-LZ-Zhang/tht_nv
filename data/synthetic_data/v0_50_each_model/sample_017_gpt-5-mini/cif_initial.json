@@ -1,0 +1,230 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Emily",
+    "middle_names": "Rose",
+    "last_name": "Carter",
+    "known_as": "Emily",
+    "pronouns": "she/her",
+    "date_of_birth": "1994-06-15",
+    "place_of_birth": "London, UK",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+44 7702 123456",
+    "email_address": "emily.carter@example.co.uk"
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "Samuel",
+    "middle_names": "David",
+    "last_name": "Khan",
+    "known_as": "Sam",
+    "pronouns": "he/him",
+    "date_of_birth": "1996-11-02",
+    "place_of_birth": "Manchester, UK",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+44 7702 654321",
+    "email_address": "sam.khan@charitymail.org"
+  },
+  "current_address": {
+    "ownership_status": "owned_with_mortgage",
+    "postcode": "SW3 1AA",
+    "house_name_or_number": "14",
+    "street_name": "Kensington Park Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "Greater London",
+    "country": "United Kingdom",
+    "move_in_date": "2019-09-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ123456C",
+    "employment_status": "Employed - business owner",
+    "desired_retirement_age": "65",
+    "occupation": "Owner / Director - boutique hospitality group (restaurants & bars)",
+    "employer": "Carter Hospitality Ltd",
+    "employment_started": "2016-04-01",
+    "highest_rate_of_tax_paid": "45%",
+    "notes": "Operates three high-end restaurants in central London; significant owner distributions and dividends in addition to salary."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "AB987654D",
+    "employment_status": "Employed",
+    "desired_retirement_age": "68",
+    "occupation": "Director of Fundraising",
+    "employer": "GreenFuture Trust",
+    "employment_started": "2018-07-16",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Senior role at a mid-sized national charity; receives some performance-related bonus."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary (director's PAYE)",
+      "amount": "£120,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Dividends / owner distributions",
+      "amount": "£150,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£48,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income (2 buy-to-let)",
+      "amount": "£36,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Main mortgage repayment",
+        "amount": "£3,500",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Business loan - equipment",
+        "amount": "£1,200",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Household bills & council tax",
+        "amount": "£1,200",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution (SIPP)",
+      "provider": "Hargreaves Lansdown",
+      "value": "£420,000",
+      "policy_number": "HL-SIPP-874321"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension (auto-enrolment + employer contributions)",
+      "provider": "Nationale UK",
+      "value": "£95,000",
+      "policy_number": "NAT-EMP-2145"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined contribution (workplace)",
+      "provider": "Aviva",
+      "value": "£78,000",
+      "policy_number": "AV-CH-55678"
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Former final salary transfer (preserved)",
+      "provider": "Municipal Pension Scheme",
+      "value": "£310,000",
+      "policy_number": "MPS-PS-33001"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Investment portfolio (managed)",
+      "provider": "Fidelity Wealth",
+      "value": "£850,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings (instant access)",
+      "provider": "Lloyds Bank",
+      "value": "£120,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Buy-to-let property - 1 (freehold)",
+      "provider": "N/A",
+      "value": "£720,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Buy-to-let property - 2 (leasehold)",
+      "provider": "N/A",
+      "value": "£495,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stake in hospitality business (shares)",
+      "provider": "Private company holdings",
+      "value": "£650,000"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place with solicitor (estate planning to include business succession).",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Minimal will in place; reviewing for tax planning.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Preserve capital, optimise tax on dividends and rental income, estate planning to pass properties and business stake to spouse/next generation, and consolidate pensions for simpler retirement planning."
+}

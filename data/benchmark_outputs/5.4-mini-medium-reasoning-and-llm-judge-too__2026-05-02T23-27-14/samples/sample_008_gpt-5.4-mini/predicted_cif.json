@@ -1,0 +1,200 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Emily",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "14 August 1992",
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "22 March 1990",
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Homeowner with mortgage",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Seattle",
+    "county": null,
+    "country": "United States",
+    "move_in_date": null,
+    "previous_addresses": "No other current addresses mentioned."
+  },
+  "dependants": [
+    {
+      "name": "Lily",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Noah",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Early sixties",
+    "occupation": "Senior Brand Strategist",
+    "employer": "Northwest Pulse Media",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Base salary is $118,000 gross per year. Average bonus is around $14,000 gross per year and is variable. Contributions appear to be via payroll, with an estimated 8% employee contribution plus employer match."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "When able to slow down / when body tells him to",
+    "occupation": "Residential electrician and contractor",
+    "employer": "Carter Electrical Services LLC",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Average drawings are about $132,000 per year. Income is seasonal and lumpy. Mostly takes owner drawings. SEP contributions are made when cash flow allows and the accountant calculates the amount."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$118,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "$14,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Average"
+    },
+    {
+      "owner": "client2",
+      "name": "Owner drawings",
+      "amount": "$132,000",
+      "frequency": "Annual",
+      "net_or_gross": null,
+      "timeframe": "Average"
+    }
+  ],
+  "incomes_notes": "Emily's bonus is variable and may be used for savings, brokerage, kids, or holidays. David's drawings fluctuate seasonally and can be lumpy.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client2",
+        "name": "Truck and equipment loan",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "$3,450",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$186,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SEP IRA",
+      "provider": "Fidelity",
+      "value": "$124,300",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Roth IRA",
+      "provider": "Schwab",
+      "value": "$52,800",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Emily's 401(k) is funded through payroll and may receive employer match. David's SEP IRA contributions are made when cash flow allows. The joint Roth IRA is funded by both clients and is invested mostly for growth.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": null,
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Clients have accessible cash savings and a taxable brokerage account. They also mentioned some business cash and index funds, but no specific values were given.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place and updated after Noah was born. Guardians named are Emily's sister Sarah and David's brother Tom.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Power of attorney is in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally fine; occasionally has a bad back from work.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place and updated after Noah was born. Guardians named are Emily's sister Sarah and David's brother Tom.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Power of attorney is in place."
+  },
+  "objectives": "Retirement readiness, education savings for Lily and Noah with flexibility, tax efficiency, and family/business protection. They also want to feel more organized and stop guessing about whether they are on track."
+}

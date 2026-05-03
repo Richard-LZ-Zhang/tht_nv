@@ -1,0 +1,201 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Robert",
+    "middle_names": "L",
+    "last_name": "Henderson",
+    "known_as": "Bob",
+    "pronouns": "he/him",
+    "date_of_birth": "1959-08-14",
+    "place_of_birth": "Boston, MA",
+    "nationality": "United States",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+1-617-555-0143",
+    "email_address": "robert.henderson@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Angela",
+    "middle_names": "",
+    "last_name": "Henderson",
+    "known_as": "Angie",
+    "pronouns": "she/her",
+    "date_of_birth": "1965-03-22",
+    "place_of_birth": "Rochester, NY",
+    "nationality": "United States",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+1-617-555-0199",
+    "email_address": "angela.henderson@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned - mortgage",
+    "postcode": "02116",
+    "house_name_or_number": "42",
+    "street_name": "Commonwealth Avenue",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Boston",
+    "county": "Suffolk",
+    "country": "United States",
+    "move_in_date": "2004-06-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Emily Henderson",
+      "date_of_birth": "2008-11-05",
+      "dependent_until": "2026-06-30"
+    },
+    {
+      "name": "James Henderson",
+      "date_of_birth": "2016-04-18",
+      "dependent_until": "2034-06-30"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Part-time consultant / retired",
+    "desired_retirement_age": "65",
+    "occupation": "Retired Bank Executive / Consultant",
+    "employer": "First National Bank (formerly)",
+    "employment_started": "1985-07-01",
+    "highest_rate_of_tax_paid": "24%",
+    "notes": "Semi-retired; provides occasional advisory services and receives a company pension."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "67",
+    "occupation": "Process Engineer",
+    "employer": "Acme Manufacturing Co.",
+    "employment_started": "1996-09-15",
+    "highest_rate_of_tax_paid": "22%",
+    "notes": "Full-time engineering role in manufacturing operations."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Company Pension (First National Bank)",
+      "amount": "$28,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Consulting fees",
+      "amount": "$7,200",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Salary - Acme Manufacturing",
+      "amount": "$85,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income (small condo)",
+      "amount": "$6,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "$1,250",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax & insurance",
+        "amount": "$650",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit (company pension)",
+      "provider": "First National Bank Pension Plan",
+      "value": "$28,500",
+      "policy_number": "FNB-DB-1985"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Acme Manufacturing 401(k)",
+      "value": "$62,000",
+      "policy_number": "ACME-401K-0456"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": "Harbor Savings Bank",
+      "value": "$18,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage account",
+      "provider": "Greenfield Investments",
+      "value": "$34,250"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy; attends annual check-ups. Takes medication for mild hypertension.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place, lawyer: Marshall & Klein, Boston",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Angela Henderson (spouse)"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions. Active lifestyle.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Joint will with spouse",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Robert Henderson (spouse)"
+  },
+  "objectives": "Preserve capital and supplement income in retirement. Ensure children's education costs are covered and mortgage is paid off within 10 years."
+}

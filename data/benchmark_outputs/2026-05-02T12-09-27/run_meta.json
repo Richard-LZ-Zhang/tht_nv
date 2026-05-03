@@ -1,0 +1,34 @@
+{
+  "run_id": "2026-05-02T12-09-27",
+  "timestamp": "2026-05-02T12-09-27",
+  "parser_name": "vanilla",
+  "parser_kwargs": {
+    "model": "gpt-4o-mini",
+    "reasoning_effort": null,
+    "use_cache": true
+  },
+  "embedding_model": "text-embedding-3-large",
+  "input_dataset_dir": "data/synthetic_data/2026-05-02T11-28-50",
+  "output_dir": "data/benchmark_outputs/2026-05-02T12-09-27",
+  "num_samples": 2,
+  "overall": 0.693815191094851,
+  "exact_match_avg": 0.6824064042373901,
+  "embedding_avg": 0.787022919037383,
+  "section_averages": {
+    "client_1": 0.8333333333333333,
+    "client_2": 0.9,
+    "current_address": 0.9090909090909091,
+    "employment_client_1": 0.7840335036793642,
+    "employment_client_2": 0.78417483930383,
+    "incomes": 0.5416666666666667,
+    "incomes_notes": 0.7942884879627521,
+    "expenses": 0.4375,
+    "pensions": 0.55,
+    "pensions_notes": 0.7448184942103562,
+    "savings_and_investments": 0.5,
+    "savings_and_investments_notes": 0.8261947839492678,
+    "health_client_1": 0.7769728564035501,
+    "health_client_2": 0.7793637061171379,
+    "objectives": 0.6382564018788592
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Angie",
+    "middle_names": null,
+    "last_name": "Brooks",
+    "known_as": "Angie",
+    "pronouns": null,
+    "date_of_birth": "50",
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Divorced",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "S High St",
+    "address_line_3": "Columbus",
+    "address_line_4": "Ohio",
+    "town_city": "Columbus",
+    "county": "Ohio",
+    "country": "US",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Liam",
+      "date_of_birth": "10",
+      "dependent_until": null
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": "7",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Registered nurse",
+    "employer": "OhioHealth Riverside Methodist Hospital",
+    "employment_started": "About 5-6 years ago",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Rotating day and night shifts."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Nursing salary",
+      "amount": "£5,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child support",
+      "amount": "£450",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Occasional overtime exists but is too irregular to count.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Credit card minimum payment",
+        "amount": "£110",
+        "frequency": "Monthly",
+        "priority": "Minimum payment",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£1,620",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "£180",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Average"
+      },
+      {
+        "owner": "client1",
+        "name": "Internet",
+        "amount": "£68",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Childcare",
+        "amount": "£320",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "School costs",
+        "amount": "£100",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Typical"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "OhioHealth Retirement Plan",
+      "value": "£18,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Contributes enough to get the employer match when cash flow allows; exact contribution percentage unknown. Previous workplace pension may have been rolled into this plan, but unclear.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings",
+      "provider": "Local credit union",
+      "value": "£1,250"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Pension / retirement account",
+      "provider": "OhioHealth Retirement Plan",
+      "value": "£18,500"
+    }
+  ],
+  "savings_and_investments_notes": "No separate IRA or brokerage known. Small checking buffer exists but not treated as an investment.",
+  "health_client_1": {
+    "current_state_of_health": "Generally good",
+    "state_of_health_explanation": "Stress and back pain from lifting and long nursing shifts; no major diagnosis reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No power of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Protect the children if anything happens to Angie, set up a basic will and guardianship arrangements, build emergency savings toward about £3,000, and pay down the credit card debt. Also wants to reduce living paycheck to paycheck."
+}

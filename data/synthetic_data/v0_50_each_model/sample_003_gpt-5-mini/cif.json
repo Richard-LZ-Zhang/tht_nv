@@ -1,0 +1,222 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Aisha",
+    "middle_names": "R.",
+    "last_name": "Khan",
+    "known_as": "Aisha",
+    "pronouns": "she/her",
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Own - investment & primary",
+    "postcode": "98109",
+    "house_name_or_number": "420",
+    "street_name": "Westlake Ave N",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Seattle",
+    "county": "",
+    "country": "USA",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Zara Khan",
+      "date_of_birth": "2016",
+      "dependent_until": null
+    },
+    {
+      "name": "Maya Khan",
+      "date_of_birth": "2019",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed - full time",
+    "desired_retirement_age": "65",
+    "occupation": "Program Director, Education Initiatives",
+    "employer": "Pacific Youth Foundation (non-profit)",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Works in senior program management for a national charity; receives occasional grant stipends. Contributes consistently to retirement with some employer matching."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary - Pacific Youth Foundation",
+      "amount": "$118,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income - 2nd property",
+      "amount": "$3,200",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Brokerage dividends & distributions",
+      "amount": "$18,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Primary salary from non-profit; diversified income from rental property and investments provides significant additional cashflow.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Mortgage - primary residence",
+        "amount": "$3,450",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Mortgage - investment property",
+        "amount": "$1,850",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property taxes (annual, across holdings)",
+        "amount": "$9,200",
+        "frequency": "annually",
+        "priority": "high",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "HOA & maintenance (combined across properties)",
+        "amount": "$1,100",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$420,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Rollover IRA",
+      "provider": "Fidelity",
+      "value": "$185,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Employer pension (defined contribution)",
+      "provider": "Pacific Youth Foundation retirement plan",
+      "value": "$92,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Consistent contributions and occasional employer matching. Investment allocations tilted toward mixed equity with a bond sleeve.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Charles Schwab",
+      "value": "$675,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Trust (family)",
+      "provider": "Private Family Trust",
+      "value": "$1,200,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings (high-yield savings)",
+      "provider": "Ally Bank",
+      "value": "$85,000"
+    }
+  ],
+  "savings_and_investments_notes": "Significant investment portfolio with diversified equities, municipal bonds, and cash reserves; family trust holds title to one vacation property.",
+  "health_client_1": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": null,
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; trustee designated for her daughters.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Brother: Omar Khan"
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Preserve and grow capital to fund the children’s education, maintain and expand rental holdings, and ensure long-term liquidity for family needs while balancing charitable giving and retirement readiness. Recently monitoring market volatility closely and considering a modest renovation of the trust-held vacation property to boost rental returns."
+}

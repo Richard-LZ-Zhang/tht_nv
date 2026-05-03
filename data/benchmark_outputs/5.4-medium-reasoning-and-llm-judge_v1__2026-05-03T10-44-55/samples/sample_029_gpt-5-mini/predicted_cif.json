@@ -1,0 +1,195 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Ethan",
+    "middle_names": "",
+    "last_name": "Marsh",
+    "known_as": "Ethan",
+    "pronouns": "",
+    "date_of_birth": "14 May 1988",
+    "place_of_birth": "Chicago",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "312-555-0147",
+    "email_address": "ethan.marsh@gmail.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned with mortgage",
+    "postcode": "60611",
+    "house_name_or_number": "1200",
+    "street_name": "N Dearborn St",
+    "address_line_3": "Unit 14B",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "",
+    "country": "USA",
+    "move_in_date": "July 2019",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Associate in corporate law / corporate transactions and compliance work",
+    "employer": "Barton & Reed LLP",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "24%",
+    "notes": "Partner track. Income expected to rise with seniority. Mainly pre-tax 401(k) contributions through employer plan. Employer match available up to a point."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$180,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "$25,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Expected / variable"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "$3,200",
+      "frequency": "Annual",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "No RSUs, stock options, or profit sharing. Client expects income to increase over time as he moves toward partner.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Mortgage",
+        "amount": "$2,150",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "HOA and property tax",
+        "amount": "$475",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$145,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "$48,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Schwab",
+      "value": "$22,300",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Fidelity 401(k) is the employer plan through Barton & Reed. Client wants investment allocation reviewed, including more international exposure. Open to consolidating the Schwab traditional IRA into Fidelity if fees/options are better. Beneficiaries are set on retirement accounts.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage",
+      "provider": "",
+      "value": "$65,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings account",
+      "provider": "",
+      "value": "$18,400"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "HSA",
+      "provider": "",
+      "value": "$6,200"
+    }
+  ],
+  "savings_and_investments_notes": "Taxable brokerage is mostly ETFs with some individual stocks and generates about $3,200 annual dividend income. Client prefers gradual dollar-cost averaging into taxable investments and low-cost funds. Emergency fund currently held mainly in HYSA and client wants to build this to 3-6 months' expenses.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Annual physical normal; no chronic conditions.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Maintain current lifestyle in retirement, with target retirement income of about $80,000-$100,000 per year in today's dollars. Increase taxable investments for flexibility and aim for an overall savings rate of 20-25% of income. Buy a second home / rental property in 5-7 years in roughly the $300,000-$500,000 range, targeting 20% down and likely a 30-year mortgage, with preference for neutral to positive cash flow. Build emergency fund to 3-6 months of expenses. Review and improve portfolio allocation, especially adding international exposure and using low-cost funds, with moderate to moderately aggressive risk tolerance (around 70% equities). Consider consolidating Schwab IRA into Fidelity and review Roth maxing, HSA contributions, bonus allocation, and tax-efficient investing."
+}

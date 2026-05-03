@@ -1,0 +1,193 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Dan",
+    "pronouns": "",
+    "date_of_birth": "1982-04-17",
+    "place_of_birth": "Leeds",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07721 884392",
+    "email_address": "daniel.hughes@example.co.uk"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Claire",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1984-09-03",
+    "place_of_birth": "Sheffield",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07719 550618",
+    "email_address": "claire.hughes@example.co.uk"
+  },
+  "current_address": {
+    "ownership_status": "Own outright",
+    "postcode": "LS17 8QP",
+    "house_name_or_number": "14",
+    "street_name": "Ashwood Drive",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "West Yorkshire",
+    "country": "UK",
+    "move_in_date": "2016-08-12",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Emily Hughes",
+      "date_of_birth": "2013-05-21",
+      "dependent_until": "2031-06-30"
+    },
+    {
+      "name": "Olivia Hughes",
+      "date_of_birth": "2016-11-08",
+      "dependent_until": "2034-06-30"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 45 19 28 D",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Operations Manager",
+    "employer": "Northern Logistics Ltd",
+    "employment_started": "2019-03-04",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 62 08 14 K",
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": "63",
+    "occupation": "Primary School Teacher",
+    "employer": "Leeds City Council",
+    "employment_started": "2011-09-01",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£4,850",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£2,350",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Claire expects a gradual increase in hours over the next 2 years.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£310",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": "2 years"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£214",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "£260",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Aviva",
+      "value": "£142,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace pension",
+      "provider": "LGPS",
+      "value": "£88,300",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£26,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Emergency savings",
+      "provider": "Starling Bank",
+      "value": "£18,750"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place and reviewed in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "The clients would like to review retirement planning, improve long-term savings efficiency, and ensure they have sufficient protection and estate planning in place for their children."
+}

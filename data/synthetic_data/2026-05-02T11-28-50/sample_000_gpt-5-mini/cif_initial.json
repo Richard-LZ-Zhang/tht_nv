@@ -1,0 +1,168 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Alan",
+    "middle_names": "",
+    "last_name": "Turner",
+    "known_as": "Alan",
+    "pronouns": "he/him",
+    "date_of_birth": "1958-06-15",
+    "place_of_birth": "Leeds, UK",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "0113 555 0142",
+    "mobile_phone": "07388 123456",
+    "email_address": "alan.turner@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Margaret",
+    "middle_names": "",
+    "last_name": "Turner",
+    "known_as": "Maggie",
+    "pronouns": "she/her",
+    "date_of_birth": "1959-03-22",
+    "place_of_birth": "Leeds, UK",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "0113 555 0142",
+    "mobile_phone": "07412 987654",
+    "email_address": "margaret.turner@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "LS1 4AP",
+    "house_name_or_number": "12",
+    "street_name": "Victoria Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "West Yorkshire",
+    "country": "United Kingdom",
+    "move_in_date": "1998-07-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United Kingdom",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ123456C",
+    "employment_status": "Retired",
+    "desired_retirement_age": "65",
+    "occupation": "Former school administrator",
+    "employer": "Department for Education (former)",
+    "employment_started": "1985-09-01",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired (former part-time library assistant)",
+    "employer": "Leeds City Council (former)",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£790",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "State Pension",
+      "amount": "£790",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Small occupational pension",
+      "amount": "£320",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council Tax",
+        "amount": "£160",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities & water",
+        "amount": "£210",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution (small)",
+      "provider": "Aviva",
+      "value": "£12,500",
+      "policy_number": "AV-0456789"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£4,800"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Generally good",
+    "state_of_health_explanation": "Managed hypertension, under medication. Mobile and independent.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills with solicitor in Leeds",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Arthritis in knees, uses a walking stick outdoors.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Included in solicitors' files",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Maintain day-to-day budget in retirement, ensure bills are covered, and leave a small legacy to adult children. Interested in advice on modest income protection and whether small savings can be used to reduce expenses."
+}

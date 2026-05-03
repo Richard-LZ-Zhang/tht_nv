@@ -1,0 +1,207 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Dan",
+    "pronouns": "",
+    "date_of_birth": "1981-04-18",
+    "place_of_birth": "Leeds",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07721 894612",
+    "email_address": "daniel.hughes@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Sophie",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1983-09-02",
+    "place_of_birth": "Manchester",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07734 550981",
+    "email_address": "sophie.hughes@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Own with mortgage",
+    "postcode": "LS17 8QH",
+    "house_name_or_number": "24",
+    "street_name": "Alder Grove",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "West Yorkshire",
+    "country": "UK",
+    "move_in_date": "2016-08-12",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Ella Hughes",
+      "date_of_birth": "2012-05-27",
+      "dependent_until": "2030-07-01"
+    },
+    {
+      "name": "Noah Hughes",
+      "date_of_birth": "2015-11-14",
+      "dependent_until": "2033-07-01"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 18 45 72 D",
+    "employment_status": "Employed full time",
+    "desired_retirement_age": "65",
+    "occupation": "Project Manager",
+    "employer": "NorthStar Logistics Ltd",
+    "employment_started": "2014-03-10",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 29 67 15 F",
+    "employment_status": "Self-employed part time",
+    "desired_retirement_age": "62",
+    "occupation": "Graphic Designer",
+    "employer": "Freelance / studio contracts",
+    "employment_started": "2018-06-04",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£4,850",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Self-employed income",
+      "amount": "£1,900",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "average"
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car loan",
+        "amount": "£285",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "£1,420",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£242",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Buildings and contents insurance",
+        "amount": "£38",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Legal & General",
+      "value": "£96,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SIPP",
+      "provider": "Hargreaves Lansdown",
+      "value": "£42,300",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Barclays",
+      "value": "£18,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Vanguard",
+      "value": "£26,400"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£9,800"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic mirror wills completed in 2021",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic mirror wills completed in 2021",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Review retirement planning and confirm whether current pension contributions are on track for both clients. They would also like advice on building a stronger emergency fund and exploring whether they should overpay the mortgage or increase ISA contributions."
+}

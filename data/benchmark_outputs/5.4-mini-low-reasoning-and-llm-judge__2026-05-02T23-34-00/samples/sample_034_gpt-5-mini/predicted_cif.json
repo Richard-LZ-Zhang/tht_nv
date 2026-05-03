@@ -1,0 +1,218 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Alyssa",
+    "middle_names": "M.",
+    "last_name": "Reyes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1997-03-12",
+    "place_of_birth": null,
+    "nationality": "United States",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": "411",
+    "street_name": "Navasota St",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "San Antonio",
+    "county": null,
+    "country": "USA",
+    "move_in_date": "2023-08",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Mateo Reyes",
+      "date_of_birth": "2018-06-22",
+      "dependent_until": null
+    },
+    {
+      "name": "Isla Reyes",
+      "date_of_birth": "2021-11-05",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": null,
+    "occupation": "Military Police Specialist",
+    "employer": "United States Army",
+    "employment_started": "2018",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Serving in the Army; pay may vary due to allowances and deployment-related changes."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Net base pay",
+      "amount": "£3,200",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child Tax Credit",
+      "amount": "£250",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "expected from 2025"
+    }
+  ],
+  "incomes_notes": "Income may vary due to allowances and deployment-related changes.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car loan",
+        "amount": "£320",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Credit card repayment",
+        "amount": "£1,500",
+        "frequency": "one-off",
+        "priority": null,
+        "timeframe": "current balance"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£1,100",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and internet",
+        "amount": "£210",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Phone",
+        "amount": "£70",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Car insurance",
+        "amount": "£100",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "£300-£400",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "TSP",
+      "provider": "Thrift Savings Plan",
+      "value": "£7,400",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client contributes roughly 5% via payroll, but needs verification. Mentions possible lifecycle fund allocation and beneficiary review.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": "Local credit union",
+      "value": "£1,250"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Retirement savings",
+      "provider": "TSP",
+      "value": "£7,400"
+    }
+  ],
+  "savings_and_investments_notes": "No other investments or IRAs reported. Client prefers cash savings and is considering an online high-yield savings account and 529s for children.",
+  "health_client_1": {
+    "current_state_of_health": "Good health",
+    "state_of_health_explanation": "No chronic conditions; routine care only.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will yet.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No POA yet."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build a three-month emergency fund (target around £6,000), reduce high-interest debt, save for daycare and education for the children (including 529s), create a PCS contingency/sinking fund, review TSP contributions/allocation and beneficiary details, and arrange wills/POA and term life coverage."
+}

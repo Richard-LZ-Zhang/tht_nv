@@ -1,0 +1,184 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Andrew",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Andy",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Helen",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "2004",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Software engineer",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired in 2024. No paid work currently. Previously worked across various corporate roles and some consulting."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Primary school teacher",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired. Previously worked at various schools, mostly in the Leeds area. No paid work currently."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "",
+      "frequency": "4-weekly",
+      "net_or_gross": "",
+      "timeframe": "In payment"
+    },
+    {
+      "owner": "client2",
+      "name": "Teachers' Pensions defined benefit pension",
+      "amount": "£16,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "In payment"
+    },
+    {
+      "owner": "joint",
+      "name": "Savings interest",
+      "amount": "",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Andrew's state pension is in payment and believed to be at or close to the full amount. Joint savings interest is modest, nearer a few hundred pounds per year. No other employment income or government benefits mentioned.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£340",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "About 12 months remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "House maintenance",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined Contribution",
+      "provider": "Legal and General",
+      "value": "£42,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined Benefit",
+      "provider": "Teachers' Pensions",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Andrew's Legal and General pension is a workplace pension and has not been accessed for tax-free cash. Helen's Teachers' Pensions benefit is already in payment; she took the standard lump sum at retirement. No other pensions mentioned for either client.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA and savings account",
+      "provider": "",
+      "value": "£58,000"
+    }
+  ],
+  "savings_and_investments_notes": "Joint cash held mainly for emergency reserve and house-cost buffer. Clients estimate total cash at around £58,000 to £59,000. No other investments or premium bonds. No appetite for investment risk; preference is for simple, low-risk, accessible cash solutions.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No health issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills updated in 2022. Intention is everything to spouse first, then to children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No health issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills updated in 2022. Intention is everything to spouse first, then to children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Review retirement income sustainability and confirm current spending remains affordable. Assess whether joint cash holdings can be used more efficiently without taking investment risk, while preserving easy access for emergencies and house costs. Review estate planning, including wills, LPAs and possible inheritance tax considerations."
+}

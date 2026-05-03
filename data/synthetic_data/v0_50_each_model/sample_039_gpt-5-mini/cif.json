@@ -1,0 +1,240 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Ethan",
+    "middle_names": "J",
+    "last_name": "Marquez",
+    "known_as": "Ethan",
+    "pronouns": "",
+    "date_of_birth": "1992-08-17",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Alyssa",
+    "middle_names": "",
+    "last_name": "Chen",
+    "known_as": "Aly",
+    "pronouns": "",
+    "date_of_birth": "1994-03-02",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned (primary) and 2 investment properties",
+    "postcode": "94107",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Francisco",
+    "county": "San Francisco County",
+    "country": "USA",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Liam Marquez",
+      "date_of_birth": "2018-11-04",
+      "dependent_until": ""
+    },
+    {
+      "name": "Maya Marquez",
+      "date_of_birth": "2021-05-22",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "60",
+    "occupation": "Head of Logistics and Distribution",
+    "employer": "NorthStar Freight Solutions",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Oversees national distribution network; significant bonus and long-term incentives."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "",
+    "occupation": "Regional Operations Manager",
+    "employer": "Coastline Hospitality Group",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Manages regional operations; receives profit-share."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary (base)",
+      "amount": "$220,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus & long-term incentives",
+      "amount": "$85,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Salary (base)",
+      "amount": "$82,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Profit share",
+      "amount": "$18,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "$72,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends & interest",
+      "amount": "$24,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage payments (primary + 2 investment) + taxes & insurance",
+        "amount": "$7,800",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": []
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$420,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Deferred compensation",
+      "provider": "NorthStar deferred comp",
+      "value": "$265,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$138,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "IRA",
+      "provider": "Schwab",
+      "value": "$95,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage - US equities & ETFs",
+      "provider": "Schwab",
+      "value": "$1,150,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Bank accounts",
+      "value": "$120,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment property",
+      "provider": "Direct Real Estate",
+      "value": "$780,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment property",
+      "provider": "Direct Real Estate",
+      "value": "$640,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Private equity stake",
+      "provider": "Private investments",
+      "value": "$350,000"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; part of estate/succession planning",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; includes guardianship considerations",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Preserve and grow investment portfolio; acquire one additional multi-family property within 24 months; fund children’s education; implement tax-efficient retirement and succession planning to sustain current lifestyle with Ethan retiring at 60. Assess market volatility impact on planned acquisition and structure tax-efficient solutions."
+}

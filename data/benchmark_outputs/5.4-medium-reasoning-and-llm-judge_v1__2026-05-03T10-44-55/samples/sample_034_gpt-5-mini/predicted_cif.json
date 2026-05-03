@@ -1,0 +1,204 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Alyssa",
+    "middle_names": "M.",
+    "last_name": "Reyes",
+    "known_as": "Alyssa",
+    "pronouns": "",
+    "date_of_birth": "1997-03-12",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "411",
+    "street_name": "Navasota St",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Antonio",
+    "county": "",
+    "country": "USA",
+    "move_in_date": "2023-08",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Mateo Reyes",
+      "date_of_birth": "2018-06-22",
+      "dependent_until": ""
+    },
+    {
+      "name": "Isla Reyes",
+      "date_of_birth": "2021-11-05",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "",
+    "occupation": "Military Police Specialist",
+    "employer": "United States Army",
+    "employment_started": "2018",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Serving in the Army. Possible PCS/state-side move within the next 18 months. Military pay can vary with allowances/deployment-related changes. TSP contributions are automatic through payroll and estimated at around 5%, to be verified from LES."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Net base pay",
+      "amount": "$3,200",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child Tax Credit (estimated)",
+      "amount": "$250",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "expected starting in 2025; not current"
+    }
+  ],
+  "incomes_notes": "Current income is usually about $3,200 net per month, but client noted allowances/deployment-related items can make pay less steady. No side-job income and no consistent family financial support. Informal family support from mother Rosa Reyes is mainly childcare/help rather than regular financial support.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car loan",
+        "amount": "$320",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,100",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and internet",
+        "amount": "$210",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Phone",
+        "amount": "$70",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Car insurance",
+        "amount": "$100",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "$300-$400",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "TSP",
+      "provider": "Thrift Savings Plan (TSP)",
+      "value": "$7,400",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client contributes automatically through payroll; current contribution rate believed to be around 5% but not confirmed. Client thinks funds may be invested in a lifecycle/L fund and needs to verify. Beneficiary may still be mother from years ago and should be reviewed. Client does not want to access retirement funds.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": "Local credit union",
+      "value": "$1,250"
+    }
+  ],
+  "savings_and_investments_notes": "Client described this as emergency-type savings but insufficient. No other investments or IRAs currently. No 529 plans yet, but client wants to start education savings for both children. Client prefers keeping some savings accessible at the credit union, with openness to an additional high-yield online savings account.",
+  "health_client_1": {
+    "current_state_of_health": "Good health",
+    "state_of_health_explanation": "No chronic conditions; routine care only.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "No will currently in place; client wants a referral, ideally someone familiar with military needs.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Primary objective is to build a 3-month emergency fund, now understood to be around $6,000. Client also wants to reduce and pay off a high-interest credit card balance of about $1,500, save for current daycare costs and future education/college funding for Mateo and Isla (possibly via 529 plans), and create a separate PCS/moving contingency sinking fund of about $1,500 for deposits and transition costs. Client is anxious about coordinating childcare and finances if PCS orders arrive within about 18 months. Additional priorities include reviewing TSP contributions and fund allocation, checking beneficiaries, putting a will and power of attorney in place for the children, understanding military tax/allowance issues including BAH, and comparing term life insurance against existing SGLI coverage."
+}

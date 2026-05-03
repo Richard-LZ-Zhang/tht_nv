@@ -1,0 +1,192 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "18 April 1957",
+    "place_of_birth": "Leeds",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Susan",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "2 September 1959",
+    "place_of_birth": "Bradford",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Own outright",
+    "postcode": "",
+    "house_name_or_number": "24",
+    "street_name": "Beechwood Crescent",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "1994 (approx.)",
+    "previous_addresses": "Meanwood"
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Local government administration and management",
+    "employer": "Leeds City Council",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Previously worked in council administration and later management. No overseas connections mentioned. Not a higher-rate taxpayer now."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Occupational health administration and coordination",
+    "employer": "Health service-related organisation",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Previously worked in occupational health admin/coordination. No overseas connections mentioned. Not a higher-rate taxpayer now."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Local government pension",
+      "amount": "£1,450",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Occupational pension",
+      "amount": "£980",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "State Pension",
+      "amount": "£1,550",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Pension income broadly covers day-to-day costs with a small monthly surplus of a few hundred pounds. No other regular income, rental income, dividends, part-time work, benefits, or other payments mentioned. Pension payments are regular and steady each month.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£220",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Until mid-2027"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Gas and electric",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Water",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": "Local Government Scheme / Leeds City Council",
+      "value": "£265,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined contribution",
+      "provider": "Aviva",
+      "value": "£168,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "David's defined benefit pension value was described as a transfer value from the latest statement and is already in payment. Susan's Aviva defined contribution pension is still invested/uncrystallised and appears to be a single plan. Susan also has an occupational pension already in payment. Both mentioned usual spouse benefits, with details to confirm later. No other pension plans currently held.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Nationwide cash ISA and Barclays easy access account",
+      "value": "£42,700"
+    }
+  ],
+  "savings_and_investments_notes": "Total cash savings of £42,700 held jointly across a Nationwide cash ISA and a Barclays easy access account. Majority held in the Nationwide ISA; Barclays used as a parking/emergency account. No other investments, shares, stocks and shares ISAs, bonds, Premium Bonds, NS&I, or other banking/savings mentioned. This total also serves as their emergency fund.",
+  "health_client_1": {
+    "current_state_of_health": "Good overall",
+    "state_of_health_explanation": "High blood pressure, managed with medication/tablets.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care, mobility, dementia, or similar issues.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place and believed to be current.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each other primarily, with their eldest daughter as backup attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good overall",
+    "state_of_health_explanation": "Mild arthritis in hands.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care, mobility, dementia, or similar issues.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place and believed to be current.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each other primarily, with their eldest daughter as backup attorney."
+  },
+  "objectives": "Retired couple seeking cash management advice first, with possible later review of Susan's Aviva pension. Main objectives are to keep retirement income secure, make cash savings work harder, and avoid taking significant risk. They want flexibility and access to funds for home repairs (roof, boiler, windows, possible future bathroom), occasional support for adult children/family, and general emergencies. Preferred timescale is short to medium term, with around £10,000-£15,000 remaining easy access and the remainder potentially in notice/fixed-term arrangements if suitable. Risk tolerance described as low/cautious, with only limited tolerance for volatility. No rush to make decisions."
+}

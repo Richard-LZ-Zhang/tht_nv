@@ -1,0 +1,197 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "James",
+    "middle_names": "R.",
+    "last_name": "Holloway",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1956",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "Male",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "617-555-0101",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Eleanor",
+    "middle_names": "",
+    "last_name": "Holloway",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1953",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "Female",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "617-555-0101",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "24",
+    "street_name": "Maple Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Boston",
+    "county": "",
+    "country": "",
+    "move_in_date": "1995",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Professor Emeritus",
+    "employer": "Northeast State University",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired in 2021. Occasionally does guest lectures, but no regular earned income."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "School administrator",
+    "employer": "City school district",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired now."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State University pension",
+      "amount": "$14,400",
+      "frequency": "annual",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "School district defined benefit pension",
+      "amount": "$10,800",
+      "frequency": "annual",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Social Security",
+      "amount": "$18,000",
+      "frequency": "annual",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Pension and Social Security payments are received monthly, but clients typically use annual totals for planning. No other regular earned income; James has occasional lecture fees only, amount unspecified.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes and insurance",
+        "amount": "$4,200",
+        "frequency": "annual",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and home maintenance",
+        "amount": "$350",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Medicare / Medigap / Part D premiums",
+        "amount": "$250",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Church donations",
+        "amount": "$100",
+        "frequency": "monthly",
+        "priority": "discretionary",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined Benefit",
+      "provider": "State University pension",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined Benefit",
+      "provider": "School district pension",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both pensions are defined benefit plans with survivor benefits. James's pension has a small cost-of-living adjustment; Eleanor's is mostly fixed with only small increases. Exact provider paperwork/statements to be obtained later.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": "",
+      "value": "$6,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Traditional IRA",
+      "provider": "Local bank (possibly Meridian; exact name unconfirmed)",
+      "value": "$18,200"
+    }
+  ],
+  "savings_and_investments_notes": "No stocks, brokerage accounts, 401(k), 403(b), Roth accounts, or other significant investments. IRA is not currently being drawn; clients live off pensions and Social Security. Clients prefer low-risk, liquid, jointly accessible emergency savings.",
+  "health_client_1": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Managed hypertension; on daily medication and blood pressure is under control.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care support needed at present. No long-term care insurance.",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place. Mutual estate planning is intended to be straightforward, with assets split evenly between children Michael Holloway and Sarah Jenkins. Executors are named. Some funeral wishes are noted but not fully formalised.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Eleanor Holloway has power of attorney for James; James has reciprocal power of attorney for Eleanor."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Occasional arthritis flare-ups in the knees, but otherwise good health.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care support needed at present. No long-term care insurance.",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place. Mutual estate planning is intended to be straightforward, with assets split evenly between children Michael Holloway and Sarah Jenkins. Executors are named. Some funeral wishes are noted but not fully formalised.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "James Holloway has power of attorney for Eleanor; Eleanor has reciprocal power of attorney for James."
+  },
+  "objectives": "Maintain a secure monthly budget from pensions and Social Security; avoid debt and any new borrowing; increase emergency cash reserves by about $8,000-$10,000 and target roughly 3-6 months of expenses in liquid funds; keep emergency savings jointly accessible; prefer low-risk, liquid, FDIC-insured or similarly low-volatility options such as high-yield savings, short-term CDs, or short-term Treasuries; avoid stock market volatility and aggressive investments; plan for rising healthcare costs; keep estate affairs straightforward for their children, including equal division of assets and considering provision for funeral costs."
+}

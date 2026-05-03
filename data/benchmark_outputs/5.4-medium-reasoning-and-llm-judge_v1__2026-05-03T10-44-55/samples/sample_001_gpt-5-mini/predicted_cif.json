@@ -1,0 +1,233 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Clara",
+    "middle_names": "Evelyn",
+    "last_name": "Harrington",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1993-06-14",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Daniel",
+    "middle_names": "James",
+    "last_name": "Brooks",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1986-11-02",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Jointly owned",
+    "postcode": "SW3 4BX",
+    "house_name_or_number": "12",
+    "street_name": "Cromwell Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "United Kingdom",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United Kingdom",
+    "resident_for_tax": "United Kingdom",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "",
+    "occupation": "Senior Associate Solicitor",
+    "employer": "Langley & Co",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "45%",
+    "notes": "On partner track. Basic salary £110,000 with estimated discretionary bonus of £25,000. Workplace pension with employer and employee contributions. Has restricted share/share option awards vesting next year and over the following three years. Interested in salary sacrifice vs pension top-up around bonus season."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United Kingdom",
+    "resident_for_tax": "United Kingdom",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "",
+    "occupation": "Operations Director",
+    "employer": "Coastline Hospitality Ltd",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Self-employed, drawing mainly director's drawings/profits from the business. Accountant handles personal and business tax returns. Makes personal SIPP contributions, especially when business performs well."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment income",
+      "amount": "£110,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Discretionary bonus",
+      "amount": "£25,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Director's drawings / business profits",
+      "amount": "£85,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from two buy-to-let properties",
+      "amount": "£48,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends",
+      "amount": "£12,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Clara's bonus is usually around December and is predominantly paid in cash, with occasional share awards. Daniel's income is mainly taken as drawings. Rental income figure is gross before agent fees and mortgage interest. Clara may have a medium-term income increase if she makes partner.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Main residence mortgage",
+        "amount": "£2,400",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage 1",
+        "amount": "£1,200",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage 2",
+        "amount": "£950",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax and utilities",
+        "amount": "£620",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace DC",
+      "provider": "",
+      "value": "£280,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SIPP",
+      "provider": "",
+      "value": "£160,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Deferred pension (possibly DB, to confirm)",
+      "provider": "Aviva",
+      "value": "£120,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Clara's workplace pension receives employer and employee contributions. Daniel also makes personal contributions to his SIPP. The Aviva deferred pension is from Daniel's previous employer and may be defined benefit; paperwork needed to confirm scheme type and any protected benefits. Pension nominations exist, with each other as beneficiaries, but have not been reviewed recently. No detailed carry forward planning has been done yet.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "",
+      "value": "£180,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "ISAs and general investment portfolios",
+      "provider": "",
+      "value": "£620,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Buy-to-let properties (combined market value)",
+      "provider": "",
+      "value": "£1,150,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Private equity / VC stakes",
+      "provider": "",
+      "value": "£95,000"
+    }
+  ],
+  "savings_and_investments_notes": "Around £80,000 of the cash savings is considered readily available emergency cash; the rest is earmarked for renovations and other planned uses. Investment portfolios include mostly stocks and shares ISAs, some general investment accounts, and a small cash ISA. Some assets are managed by a discretionary manager (name sounded like Bluebridge / Bluebridge Capital) and some are DIY. Desired portfolio characteristics include medium risk with attention to volatility and some ESG tilt. Private equity holdings are direct stakes, not EIS, and are mostly illiquid. Main residence is jointly owned with approximately £320,000 mortgage outstanding. Buy-to-let mortgages have approximately £180,000 and £130,000 outstanding respectively.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions; routine screening.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "Long-term care planning has not been considered yet.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place, updated approximately three years ago. Some bequests earmarked to family, residuary split between siblings, and charitable legacy is under consideration.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No LPA currently in place. Likely preference would be to appoint each other and possibly a sibling as successor."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "All good; no health issues disclosed.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "Long-term care planning has not been considered yet.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place, updated approximately three years ago. Some bequests earmarked to family, residuary split between siblings, and charitable legacy is under consideration.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No LPA currently in place. Likely preference would be to appoint each other and possibly a sibling as successor."
+  },
+  "objectives": "Preserve and grow wealth for retirement; optimise tax efficiency across pensions, bonuses, investments and property; review pension contributions including salary sacrifice/top-up options and carry forward for Clara's higher marginal rate; consider purchasing another buy-to-let within 3-5 years if viable, potentially using a mix of cash and remortgaging existing properties; review estate planning and inheritance tax strategy, including wills, gifting, LPAs and possible family investment company / property company structures; review investment portfolios after recent market volatility with a medium to medium-high growth approach but caution around drawdowns, liquidity and downside risk; stress-test cashflow and market drawdown scenarios; review adequacy of life cover and protection."
+}

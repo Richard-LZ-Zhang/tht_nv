@@ -1,0 +1,215 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Robert",
+    "middle_names": "Alan",
+    "last_name": "Whitaker",
+    "known_as": "Robert",
+    "pronouns": "",
+    "date_of_birth": "18 April 1957",
+    "place_of_birth": "Chicago, Illinois",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "312 555 0148",
+    "email_address": "robert.whitaker@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Linda",
+    "middle_names": "Marie",
+    "last_name": "Whitaker",
+    "known_as": "Linda",
+    "pronouns": "",
+    "date_of_birth": "2 September 1965",
+    "place_of_birth": "Milwaukee, WI",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "312 555 0196",
+    "email_address": "linda.whitaker@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "Illinois",
+    "country": "USA",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Emily",
+      "date_of_birth": "",
+      "dependent_until": "Currently financially dependent; college tuition and books mentioned."
+    },
+    {
+      "name": "Jacob",
+      "date_of_birth": "",
+      "dependent_until": "Currently financially dependent; day-to-day support mentioned."
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "70",
+    "occupation": "Senior Compliance Officer",
+    "employer": "Great Lakes Bank",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Plans gradual transition to part-time in around 1.5-2 years before retiring at 70."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Manufacturing Project Engineer",
+    "employer": "Midwest Industrial Systems",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Target retirement age 67; could potentially retire a little earlier if circumstances allow."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Dividend income",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Household income is mainly from both salaries, with modest dividend income mostly from the joint brokerage account. No rental income, side business income, or pensions in payment currently. No inheritances are being planned around.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "Approximately 8 months remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Home maintenance",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "",
+      "value": "$420,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$265,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Robert has one main current workplace 401(k); older account(s) were rolled in. Linda has one workplace 401(k). Robert's plan provider/administrator was unclear and needs confirmation from statements. No annuities or other pensions mentioned.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Series I Bonds",
+      "provider": "",
+      "value": "$20,000-$25,000"
+    }
+  ],
+  "savings_and_investments_notes": "Clients described themselves as conservative investors. Joint taxable brokerage account is mostly index funds with a little cash and generates modest dividends. Amounts for the high-yield savings account and joint brokerage were discussed but mixed up and need confirmation; one account was described as roughly in the $70,000-$80,000 range and the brokerage may be around $78,000.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major medical conditions; only normal age-related aches and pains mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No immediate long-term care concern.",
+    "will_exists": "Yes",
+    "information_about_will": "Will is in place and was updated recently.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Linda Whitaker (spouse)"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Nothing major reported medically.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No immediate long-term care concern.",
+    "will_exists": "Yes",
+    "information_about_will": "Will is in place and up to date.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Robert Whitaker (spouse)"
+  },
+  "objectives": "Primary objectives are retirement readiness and retirement income planning, including mapping sustainable tax-efficient drawdown options from cash, brokerage, and 401(k) assets. Robert wants a gradual transition to part-time work before retiring around age 70; Linda targets retirement at 67. They want to continue supporting Emily and Jacob through college/launches without compromising their own retirement. Key concerns mentioned were inflation, longevity/running out of money, and keeping a suitable cash buffer so they are not forced to sell investments at the wrong time."
+}

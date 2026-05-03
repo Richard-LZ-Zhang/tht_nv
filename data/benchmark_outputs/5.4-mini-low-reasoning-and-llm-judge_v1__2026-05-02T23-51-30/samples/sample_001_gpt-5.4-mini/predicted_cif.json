@@ -1,0 +1,202 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Oliver",
+    "middle_names": "James",
+    "last_name": "Harrington",
+    "known_as": "Ollie",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Sophie",
+    "middle_names": "Anne",
+    "last_name": "Harrington",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owner occupier with a mortgage",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Wimbledon",
+    "county": "London",
+    "country": "UK",
+    "move_in_date": "2021",
+    "previous_addresses": "Previously rented in Clapham before buying the current home."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "Around early sixties",
+    "occupation": "Senior Associate Solicitor",
+    "employer": "Blythe & Co. LLP",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Monthly gross salary £9,250. Variable annual bonus. Salary sacrifice option available but used only a little, if at all. Likely receives full employer match."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "Around early sixties",
+    "occupation": "Operations Manager",
+    "employer": "Harbour House Hotels Ltd",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Monthly gross salary £5,400. Variable annual bonus. Salary sacrifice option may be available; exact setup unclear. Likely receives full employer match."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£9,250",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£5,400",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Buy-to-let rental income",
+      "amount": "£2,650",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Both clients also receive variable annual bonuses, amounts not specified.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "£2,150",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£298",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and broadband",
+        "amount": "£340",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution pension",
+      "provider": "Aviva",
+      "value": "£180,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace defined contribution pension",
+      "provider": "Legal & General",
+      "value": "£125,000",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP",
+      "provider": "AJ Bell",
+      "value": "£130,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client 1 and client 2 each may also have small old workplace pensions from previous employers, but providers and values are uncertain and not confirmed.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "£150,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General investment account",
+      "provider": "Interactive Investor",
+      "value": "£85,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Barclays",
+      "value": "£65,000"
+    }
+  ],
+  "savings_and_investments_notes": "ISA and GIA are mainly invested, with some cash. Cash savings are held partly as an emergency fund and partly for future flexibility or property/pension decisions.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No long-term health issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Reciprocal lasting power of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No long-term health issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Reciprocal lasting power of attorney in place."
+  },
+  "objectives": "Review pension contribution strategy, property structure, inheritance tax planning, estate planning, and how to balance liquidity with tax efficiency for retirement and the passing of assets. Clients want flexibility later and to reduce the risk of being trapped in illiquid property."
+}

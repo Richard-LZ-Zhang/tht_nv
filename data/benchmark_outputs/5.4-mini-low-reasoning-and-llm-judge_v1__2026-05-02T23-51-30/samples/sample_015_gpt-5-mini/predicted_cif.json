@@ -1,0 +1,207 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Margaret",
+    "middle_names": "E.",
+    "last_name": "Turner",
+    "known_as": "Maggie",
+    "pronouns": null,
+    "date_of_birth": "18 April 1959",
+    "place_of_birth": "Croydon",
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Separated",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Council tenant",
+    "postcode": "SE12 8AB",
+    "house_name_or_number": "12",
+    "street_name": "Highfield Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "London",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Oliver Turner",
+      "date_of_birth": "3 September 2011",
+      "dependent_until": "2028"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": null,
+    "occupation": "School administrative assistant",
+    "employer": "London Borough of Lewisham",
+    "employment_started": "Age 62",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Works about 18 hours a week."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£9,600",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£8,640",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Child Benefit",
+      "amount": "£1,915",
+      "frequency": "annually",
+      "net_or_gross": null,
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£120",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "2 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£600",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£1,200",
+        "frequency": "annually",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "client1",
+        "name": "Gas and electric",
+        "amount": "£250",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "£350",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "client1",
+        "name": "Mobile phone",
+        "amount": "£10",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "LGPS defined benefit",
+      "provider": "London Borough of Lewisham",
+      "value": "£14,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client also mentioned a possible small workplace pension elsewhere but was unsure.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings",
+      "provider": "Current account",
+      "value": "£1,200"
+    }
+  ],
+  "savings_and_investments_notes": "No ISA. No life insurance. Owns a car used for school runs and shopping.",
+  "health_client_1": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Mild hypertension, controlled with medication.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Basic will exists; sister named as guardian for Oliver.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Keep housing stable, cover Oliver's schooling costs, build a small emergency buffer, avoid high-risk investments, check entitlement to pension credit and council tax reduction, and explore low-risk ways to top up pension income."
+}

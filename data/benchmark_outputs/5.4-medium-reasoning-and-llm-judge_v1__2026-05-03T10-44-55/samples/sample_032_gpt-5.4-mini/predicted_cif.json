@@ -1,0 +1,240 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Ethan",
+    "middle_names": "James",
+    "last_name": "Carter",
+    "known_as": "Ethan",
+    "pronouns": "",
+    "date_of_birth": "14 August 1991",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright (mortgage-free)",
+    "postcode": "",
+    "house_name_or_number": "1208",
+    "street_name": "Lake Shore Drive",
+    "address_line_3": "Apt 34B",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "Illinois",
+    "country": "United States",
+    "move_in_date": "2022",
+    "previous_addresses": "Austin; Seattle"
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "60",
+    "occupation": "Senior Mechanical Engineer",
+    "employer": "Riverton Aerospace Systems, Inc.",
+    "employment_started": "2018",
+    "highest_rate_of_tax_paid": "37% federal",
+    "notes": "Leads product development and manufacturing optimization for commercial aerospace components. Role described as stable."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$185,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "$32,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "average current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "$18,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income",
+      "amount": "$3,400",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "All income stated as US-based. Rental income is total gross from two Chicago residential investment properties.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Investment property mortgage",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Margin loan interest",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property taxes",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Home insurance",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "HOA charges",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$418,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Rollover IRA",
+      "provider": "Vanguard",
+      "value": "$265,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Schwab",
+      "value": "$96,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Frozen former employer plan",
+      "provider": "",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Frozen former employer plan exists but value not confirmed; client said it may be low five figures and will provide later. No pension income currently being taken.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "",
+      "value": "$612,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings",
+      "provider": "",
+      "value": "$138,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Self-directed stock and ETF portfolio",
+      "provider": "",
+      "value": "$785,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Property equity",
+      "provider": "",
+      "value": "$1,240,000"
+    }
+  ],
+  "savings_and_investments_notes": "Property equity relates to primary residence plus two Chicago residential investment properties. Primary home is mortgage-free. Taxable brokerage and self-directed portfolio are separate. Client mentioned only a negligible amount of cryptocurrency, not treated as material.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No issues really.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Updated will completed in 2024.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Megan Carter is named as financial power of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Retire around age 60. Wants a tax-efficient financial plan and help reducing concentration risk, particularly across property exposure and a self-directed stock/ETF portfolio. Seeks diversification, better asset location and sequencing, and a more disciplined, balanced growth approach without triggering unnecessary tax costs. Concerned about market volatility and overconcentration but still comfortable taking moderate to moderately adventurous investment risk."
+}

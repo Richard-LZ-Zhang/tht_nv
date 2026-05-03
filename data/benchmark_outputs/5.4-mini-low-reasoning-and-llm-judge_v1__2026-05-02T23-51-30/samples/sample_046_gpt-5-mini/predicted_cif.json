@@ -1,0 +1,197 @@
+{
+  "client_1": {
+    "title": "Dr",
+    "first_name": "Laura",
+    "middle_names": "M.",
+    "last_name": "Hughes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "May 12, 1988",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": "R.",
+    "last_name": "Moreno",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "November 3, 1976",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "Walnut Street",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Boston",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Full time",
+    "desired_retirement_age": "65",
+    "occupation": "Associate professor",
+    "employer": "Wellington-Bates University",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Contributes 6% to a university 403(b) with employer match up to 5% (uncertain)."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Full time",
+    "desired_retirement_age": "65",
+    "occupation": "Fleet supervisor",
+    "employer": "NorthStar Logistics",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Contributes 4% to a 401(k) with employer match up to 3% (approx.)."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Net salary",
+      "amount": "$6,200",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Net salary",
+      "amount": "$4,100",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Occasional extra income (adjunct teaching and overtime)",
+      "amount": "$6,000",
+      "frequency": "annually",
+      "net_or_gross": null,
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car loan",
+        "amount": "$420",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "3 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "$2,100",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "22 years remaining"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance and property tax",
+        "amount": "$450",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "University pension",
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "403(b)",
+      "provider": "Vanguard",
+      "value": "$68,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$42,300",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Laura contributes 6% to the 403(b); Dan contributes 4% to the 401(k). Laura's pension has a spouse survivor option. Client mentioned possibly having one small older employer pension account worth a couple thousand, but details are unconfirmed.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield emergency savings account",
+      "provider": "Ally Bank",
+      "value": "$15,800"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "$9,400"
+    }
+  ],
+  "savings_and_investments_notes": "Joint emergency fund is intended to cover 3 to 6 months of expenses. Client1 prefers low-carbon options if possible. They are considering consolidating smaller retirement accounts, including possibly rolling the IRA into a 403(b) or rollover IRA and consolidating older 401(k)s.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will stored with lawyer and copies at home.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable POA in place; each spouse named the other."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will stored with lawyer and copies at home.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable POA in place; each spouse named the other."
+  },
+  "objectives": "Build retirement savings to supplement pension; accelerate mortgage repayment / reduce term; maintain a 3 to 6 month emergency fund; review beneficiaries; consolidate smaller retirement accounts. Also considering a future kitchen renovation, keeping cashflow flexible in retirement, and reviewing market volatility / sequence-of-returns risk."
+}

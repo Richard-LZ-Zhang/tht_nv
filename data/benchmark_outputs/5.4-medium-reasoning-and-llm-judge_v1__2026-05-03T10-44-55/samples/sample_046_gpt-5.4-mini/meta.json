@@ -1,0 +1,22 @@
+{
+  "sample_id": "sample_046_gpt-5.4-mini",
+  "generator_model": "gpt-5.4-mini",
+  "generator_seed": "run-2026-05-02:46",
+  "scenario": {
+    "country": "US",
+    "household": "couple_no_dependants",
+    "client_1_age_bracket": "35-44",
+    "wealth_tier": "middle (stable job, some pension, modest savings)",
+    "client_1_occupation_sector": "education / academia",
+    "client_2_age_bracket": "45-54",
+    "client_2_occupation_sector": "transport / logistics"
+  },
+  "style_example_source": "synthetic_transcript2",
+  "input_sample_dir": "data/synthetic_data/v0_50_each_model/sample_046_gpt-5.4-mini",
+  "input_files": {
+    "cif": "data/synthetic_data/v0_50_each_model/sample_046_gpt-5.4-mini/cif.json",
+    "transcript": "data/synthetic_data/v0_50_each_model/sample_046_gpt-5.4-mini/transcript.json",
+    "narrative": "data/synthetic_data/v0_50_each_model/sample_046_gpt-5.4-mini/narrative.txt",
+    "meta": "data/synthetic_data/v0_50_each_model/sample_046_gpt-5.4-mini/meta.json"
+  }
+}

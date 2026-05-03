@@ -1,0 +1,197 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Sophie",
+    "middle_names": "",
+    "last_name": "Marshall",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "12 April 1986",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Daniel",
+    "middle_names": "James",
+    "last_name": "Rowe",
+    "known_as": "Dan",
+    "pronouns": "",
+    "date_of_birth": "29 November 1983",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "",
+    "house_name_or_number": "14",
+    "street_name": "Clifton Park Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Bristol",
+    "county": "",
+    "country": "",
+    "move_in_date": "Summer 2018 (July/August)",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "66",
+    "occupation": "Store Manager",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Works full-time in retail. Employer is a smaller local supermarket chain; exact employer name to be provided. Contributes to workplace DC pension via payroll at minimum/auto-enrolment level. Pension scheme joined around 2016."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "60",
+    "occupation": "Police Constable",
+    "employer": "Avon and Somerset Police",
+    "employment_started": "2011",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Participates in police defined benefit pension scheme. Contributions are automatic through the scheme. Approximate service stated as about 14 years."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£28,500",
+      "frequency": "yearly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£36,800",
+      "frequency": "yearly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Savings interest",
+      "amount": "£120",
+      "frequency": "yearly",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Both salaries are paid monthly. Dan occasionally receives overtime and Sophie occasionally receives a small store bonus, but neither is regular. No benefits or credits reported.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "£850",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£130",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and broadband",
+        "amount": "£160",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Mobile phones",
+        "amount": "£80",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution workplace pension",
+      "provider": "",
+      "value": "£9,200",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit police pension scheme",
+      "provider": "Avon and Somerset Police",
+      "value": "£42,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Sophie's pension is an auto-enrolment DC workplace scheme in the default fund, with minimum employee/employer contributions. Dan's police pension is DB; the £42,000 figure is the transfer value/equivalent shown on the statement, not annual pension income. Sophie may also have a small old pension pot from a previous part-time job worth only a few hundred pounds; details to follow.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": "£6,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General savings account",
+      "provider": "",
+      "value": "£3,200"
+    }
+  ],
+  "savings_and_investments_notes": "Cash ISA provider unclear and to be confirmed later (possibly NatWest or Santander). Combined liquid savings are £9,600, with preference to draw from general savings first in an emergency and preserve the ISA if possible. Clients are cautious/low-medium risk and may consider splitting future contributions between cash and stocks & shares.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No ongoing health problems reported.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Minor knee injury in 2019; fully recovered.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place, completed a few years ago.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build an emergency fund to cover six months of essential expenses (target discussed at about £10,800); make modest mortgage overpayments when possible (around £50-£100 per month); review and improve pension planning ahead of retirement, including projection/consolidation for Sophie and understanding Dan's DB benefits at age 60; increase Cash ISA contributions and consider a future split between cash and stocks & shares while keeping risk cautious. Secondary items noted: possible holiday fund in around two years (~£3,000), future kitchen update, consider powers of attorney, and obtain ballpark life cover costs."
+}

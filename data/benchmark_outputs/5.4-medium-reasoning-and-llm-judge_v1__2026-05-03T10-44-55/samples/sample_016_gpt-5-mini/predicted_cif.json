@@ -1,0 +1,228 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Aisha",
+    "middle_names": "Maria",
+    "last_name": "Ramirez",
+    "known_as": "Aisha",
+    "pronouns": "",
+    "date_of_birth": "May 14, 1993",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": "aisha.ramirez@gmail.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renter",
+    "postcode": "78704",
+    "house_name_or_number": "1402",
+    "street_name": "Crockett Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Austin",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "August 2021",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Maya",
+      "date_of_birth": "2016",
+      "dependent_until": ""
+    },
+    {
+      "name": "Ethan",
+      "date_of_birth": "2019",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes - US resident for tax",
+    "national_insurance_number": "",
+    "employment_status": "Employed full time",
+    "desired_retirement_age": "65",
+    "occupation": "Program Coordinator",
+    "employer": "Hope Community Foundation",
+    "employment_started": "2019",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Directly employed by employer, not union. Paid semi-monthly. Sole earner."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$52,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child tax credit",
+      "amount": "$3,200",
+      "frequency": "Annual",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Event stipends",
+      "amount": "$100-$400",
+      "frequency": "Sporadic",
+      "net_or_gross": "",
+      "timeframe": "A few times a year"
+    }
+  ],
+  "incomes_notes": "No regular child support. No other regular government benefits currently. Stipends are occasional and variable.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Federal student loan",
+        "amount": "$210",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,650",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and internet",
+        "amount": "$220",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "After-school childcare and babysitting",
+        "amount": "$300",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "$500",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Estimated"
+      },
+      {
+        "owner": "client1",
+        "name": "Transport",
+        "amount": "$100",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Estimated"
+      },
+      {
+        "owner": "client1",
+        "name": "Phone",
+        "amount": "$60",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Estimated"
+      },
+      {
+        "owner": "client1",
+        "name": "Streaming and subscriptions",
+        "amount": "$20-$30",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Estimated"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$12,400",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client contributes 5% currently. Employer match believed to be up to 3% of salary, to be confirmed from plan documents. Likely invested in a target date fund around 2055. No other retirement accounts.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings / emergency fund",
+      "provider": "Local credit union",
+      "value": "$6,800"
+    }
+  ],
+  "savings_and_investments_notes": "Held in one easy-access savings account. No Roth IRA, IRA, 529, HSA, stock plans, or other investments.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Healthy, attends routine care, no major medical issues disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care needs mentioned.",
+    "will_exists": "No",
+    "information_about_will": "No will in place; open to low-cost referral and guardianship planning.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Priority 1: build emergency fund to at least 3 months of expenses within 12 months (current savings $6,800; target roughly $9,000 based on ~ $2,900-$3,000 monthly essentials). Priority 2: review Vanguard 401(k) and increase contributions as needed to capture full employer match. Priority 3: save for a reliable used car within 2 years, target around $12,000, ideally bought mostly or fully in cash. Client is concerned about rising rent and living costs in Austin and wants a scenario plan for possible rent increases. Also wants help automating savings, checking 401(k) beneficiary, and getting a basic will/estate planning checklist."
+}

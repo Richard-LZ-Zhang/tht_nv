@@ -1,0 +1,220 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Laura",
+    "middle_names": "",
+    "last_name": "Hernandez",
+    "known_as": "Laura",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "US citizen",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Divorced",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Rented",
+    "postcode": "78212",
+    "house_name_or_number": "412",
+    "street_name": "E Houston",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Antonio",
+    "county": "",
+    "country": "USA",
+    "move_in_date": "June 2020",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Mateo",
+      "date_of_birth": "2012",
+      "dependent_until": ""
+    },
+    {
+      "name": "Isabella",
+      "date_of_birth": "2016",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": "",
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": "65",
+    "occupation": "Registered Nurse",
+    "employer": "St. Luke's Community Hospital",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Works mostly evening shifts. Limits overtime due to childcare. Makes small pre-tax 401(k) contributions, approximately 2% to 3%. Thinks employer may match up to 3%."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Employment income",
+      "amount": "$3,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Child benefit",
+      "amount": "$250",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Total monthly net income approximately $3,450. Employment income can vary if additional shifts are picked up. No other household income or government assistance currently received.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "$275",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,150",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "$220",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Renter's insurance",
+        "amount": "$12",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "$350",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "After-school childcare",
+        "amount": "$100",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Phone bill",
+        "amount": "$60",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Streaming services",
+        "amount": "$20",
+        "frequency": "Monthly",
+        "priority": "Discretionary",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$6,800",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Only retirement account mentioned. Client uses default/conservative fund choices and is concerned about market volatility. Beneficiary details may need updating following divorce.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": "",
+      "value": "$1,200"
+    }
+  ],
+  "savings_and_investments_notes": "Liquid savings total $1,200. Client prefers to keep emergency fund in cash. No other savings or investment accounts mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good health, non-smoker, no chronic conditions.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Primary objective is to build an emergency fund to $5,000 within 3 years, ideally through automated monthly saving of around $100 to $150 into a separate cash account. Also wants to reduce small high-interest credit card debt, review and potentially improve Fidelity 401(k) contributions/allocation while checking employer match, and begin saving for children's college costs with a flexible option rather than locking money away. Client is concerned about market volatility, rising rent and living costs, and childcare pressures. Also open to exploring low-cost life or income protection, updating 401(k) beneficiaries after divorce, and putting a will in place."
+}

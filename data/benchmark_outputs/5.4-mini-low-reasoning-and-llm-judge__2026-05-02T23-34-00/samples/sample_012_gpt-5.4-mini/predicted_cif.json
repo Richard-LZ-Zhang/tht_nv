@@ -1,0 +1,180 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Robert",
+    "middle_names": null,
+    "last_name": "Henderson",
+    "known_as": "Bob",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "U.S.",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Linda",
+    "middle_names": null,
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "U.S.",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "Maple Avenue",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Cincinnati",
+    "county": null,
+    "country": "U.S.",
+    "move_in_date": "2018",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Two adult children",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "U.S.",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former teacher (high school maths)",
+    "employer": "Ohio Teachers Retirement System pension",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired; receives Social Security and teacher pension."
+  },
+  "employment_client_2": {
+    "country_domiciled": "U.S.",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former admin/library work",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired; receives Social Security only."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Social Security",
+      "amount": "£1,780",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Teacher pension",
+      "amount": "£640",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Social Security",
+      "amount": "£1,240",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "All income is described as monthly and paid into the joint account.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "£1,150",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "£165",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "Ohio Teachers Retirement System",
+      "value": "£640",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Bob receives an Ohio Teachers Retirement System pension of £640 gross per month.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": null,
+      "value": "£8,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Certificate of deposit",
+      "provider": "Bank",
+      "value": "£5,000"
+    }
+  ],
+  "savings_and_investments_notes": "Client also mentioned a tiny IRA for Linda and some old small accounts, but no details were provided.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Blood pressure, well managed with one tablet. No other major issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is the financial agent for the other."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Minor arthritis in the fingers, mainly in the morning. No major issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is the financial agent for the other."
+  },
+  "objectives": "Low-risk way to improve cash flow while keeping emergency money accessible and preserving liquidity; maintain security and avoid tying money up."
+}

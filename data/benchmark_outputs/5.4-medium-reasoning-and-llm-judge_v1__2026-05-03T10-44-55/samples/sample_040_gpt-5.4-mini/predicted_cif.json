@@ -1,0 +1,201 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Carter",
+    "known_as": "Dan",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Melissa",
+    "middle_names": "",
+    "last_name": "Carter",
+    "known_as": "Melissa",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "N Campbell Ave",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "",
+    "country": "",
+    "move_in_date": "2019",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Ethan",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Sophie",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "",
+    "occupation": "Marketing manager",
+    "employer": "BrightLine Media Group",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Paid monthly. Net income about $5,400 per month. Occasional small bonus, not relied on for budgeting."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "",
+    "occupation": "Freelance graphic designer",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Average gross income about $1,200 per month, variable/lumpy. Work volume and client payment timing both vary. Has a separate business account."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$5,400",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Freelance graphic design income",
+      "amount": "$1,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Average; variable month to month"
+    }
+  ],
+  "incomes_notes": "Daniel may receive occasional small bonuses, but these are not regular and not budgeted on. No other regular income reported.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "About 3 years remaining"
+      },
+      {
+        "owner": "client1",
+        "name": "Credit card minimum payments",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Ongoing; higher in winter"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$42,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "IRA",
+      "provider": "Vanguard",
+      "value": "$18,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Daniel's 401(k) contributions have been inconsistent recently, though he said he is contributing again and may be around employer match level. Melissa's Vanguard IRA is a regular IRA; contributions are inconsistent and sometimes around $200 in some months, other months nothing. No other old workplace pensions reported.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Standard savings account",
+      "provider": "",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "Two joint easy-access savings accounts (one high-yield and one standard) with combined balance around $6,000-$6,500. Savings are regularly dipped into for day-to-day cash flow, car costs, and children's expenses. Small checking buffer only. No other investments outside retirement accounts.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; completed a couple of years ago.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Melissa Carter"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; completed a couple of years ago.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Daniel Carter"
+  },
+  "objectives": "Create a practical budget plan, build a proper emergency fund so savings are not constantly used as a buffer, review debt consolidation or repayment options for the credit card (and possibly car loan), reduce monthly cash-flow pressure, and make sure retirement savings and protection/life cover-income protection are on track."
+}

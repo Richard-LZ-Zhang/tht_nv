@@ -1,0 +1,270 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Richard",
+    "middle_names": "",
+    "last_name": "Pembroke",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Dr",
+    "first_name": "Helen",
+    "middle_names": "",
+    "last_name": "Pembroke",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "Eaton Terrace",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "2016",
+    "previous_addresses": "Previously lived in Bristol, then Bath"
+  },
+  "dependants": [
+    {
+      "name": "",
+      "date_of_birth": "",
+      "dependent_until": "Adult child; early 30s; mostly independent"
+    },
+    {
+      "name": "",
+      "date_of_birth": "",
+      "dependent_until": "Adult child; late 20s; almost independent"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Former hospitality business owner; ongoing director roles",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Sold family hospitality business in 2022. Still receives director-fee income from a couple of largely honorary director roles."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired academic; occasional consultant/seminar work",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Retired from academia in 2021. Occasional seminar and advisory fees, mostly invoiced as consultancy with some casual university work."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Director-fee income",
+      "amount": "",
+      "frequency": "Ongoing",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Seminar/advisory/consultancy fees",
+      "amount": "",
+      "frequency": "Occasional",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Portfolio dividends and bond interest",
+      "amount": "",
+      "frequency": "Variable",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income - Bristol flat",
+      "amount": "",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Holiday let income - Cornwall",
+      "amount": "",
+      "frequency": "Seasonal",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Exact income amounts to be confirmed. Richard also referred to investment income generally. Rental income from Bristol covers the mortgage and a bit extra; Cornwall holiday let income is seasonal and variable.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage - Bristol rental flat (interest-only)",
+        "amount": "£1,100",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Equity release interest",
+        "amount": "",
+        "frequency": "Rolled up",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property maintenance, insurance and service charges",
+        "amount": "",
+        "frequency": "Ongoing",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Personal pension in drawdown",
+      "provider": "Aviva",
+      "value": "£340,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Teachers' Pension Scheme (in payment)",
+      "provider": "Teachers' Pension Scheme",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "SIPP",
+      "provider": "",
+      "value": "£600,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Richard's Aviva value described as approximately £340,000, possibly slightly higher; he has taken some tax-free lump sum and is drawing income. Helen's Teachers' Pension Scheme is already in payment and a retirement lump sum has been taken. No annuities. Any older personal pension appears to have been rolled in, but not fully confirmed.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": "£120,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": "",
+      "value": "£410,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable investment portfolio (shares, funds, gilts)",
+      "provider": "",
+      "value": "£1,200,000 to £1,300,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash accounts",
+      "provider": "Various banks",
+      "value": "£200,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Premium Bonds",
+      "provider": "",
+      "value": "£45,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Holiday let property equity - Cornwall",
+      "provider": "",
+      "value": "£450,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Rental property equity - Bristol flat",
+      "provider": "",
+      "value": "£300,000"
+    }
+  ],
+  "savings_and_investments_notes": "ISA/provider details not confirmed. Clients described finances as mostly shared, although some wrappers are in individual ISA names. Main residence in London is owned outright but no valuation was provided.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good health overall; only usual age-related creaks.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Up-to-date mirror wills; mainly for the children, with a small charitable gift mentioned.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Financial and health LPAs in place; attorney names not provided."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good health overall; nothing major noted.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Up-to-date mirror wills; mainly for the children, with a small charitable gift mentioned.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Financial and health LPAs in place; attorney names not provided."
+  },
+  "objectives": "Review retirement income and pension drawdown strategy; ensure pensions are being used sensibly; assess sustainable withdrawals; consider whether to draw from pensions or taxable investments first; inheritance tax and estate planning for a sizeable combined estate; pass assets efficiently to the children; retain flexibility for travel, helping children and possible later-life care costs."
+}

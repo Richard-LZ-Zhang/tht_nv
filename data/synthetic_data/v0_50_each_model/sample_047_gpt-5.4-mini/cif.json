@@ -1,0 +1,242 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Richard",
+    "middle_names": "",
+    "last_name": "Pembroke",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Dr",
+    "first_name": "Helen",
+    "middle_names": "",
+    "last_name": "Pembroke",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "Eaton Terrace",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "United Kingdom",
+    "move_in_date": "2016",
+    "previous_addresses": "Earlier ties to Bristol and Bath."
+  },
+  "dependants": [
+    {
+      "name": "",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired; receives state pension, investment income and director-fee income",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Sold the family hospitality business in 2022."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired from academia",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Receives a state pension and occasional seminar and advisory fees after retiring in 2021."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Investment income",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Director-fee income",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Seminar and advisory fees",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "occasional"
+    }
+  ],
+  "incomes_notes": "Their finances include substantial and diverse income sources.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Equity release interest",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property costs",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "",
+      "provider": "Aviva",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "",
+      "provider": "Teachers' Pension Scheme",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Self-invested personal pension",
+      "provider": "",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "They are reviewing pension drawdown as part of retirement planning.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment portfolio",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Holiday let property equity",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Rental property equity",
+      "provider": "",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "Includes a large investment portfolio and property holdings.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Up-to-date mirror wills are already in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Lasting powers of attorney are already in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Up-to-date mirror wills are already in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Lasting powers of attorney are already in place."
+  },
+  "objectives": "Preserve retirement income, review pension drawdown and inheritance tax planning, and pass assets efficiently to their children while keeping flexibility for travel and possible care costs."
+}

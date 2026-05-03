@@ -1,0 +1,1464 @@
+{
+  "transcript_turns": [
+    {
+      "speaker": "advisor",
+      "text": "Hi uh is this Alyssa? Aly? Hi I'm Mark from Beacon Financial — how are you?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah hi hi Mark. That's me. Alyssa Garcia. Morning.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And is Tom there as well? I have you down as a joint meeting.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Hey Mark, Tom Marshall here. Morning.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Uh before we start, just checking — you both can hear me okay? A little windy on my end.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep, fine here.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Cool. So this is a fact‑find chat, informal. We'll go through what you've got, goals, a few numbers, talk about the portfolio and that rebalancing thing you mentioned. Sound OK?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah that's perfect, thanks.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right so I'll just, I'll take notes as we go. Uh first thing — full names for the record please?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I'm Alyssa Marie Garcia — but everybody calls me Aly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Thomas E. Marshall, but Tom.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Thanks. And do you live at 42 Union Street in Cambridge? That's what I've got.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes 42 Union Street, Cambridge 02139.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep, that's right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Own with a mortgage?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes mortgage, yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And you also have two kids? I think I saw names—Mateo and Isla?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah Mateo, born 2014, and Isla born 2018.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay perfect. Ages four and eight? Wait — no hang on — 2014 makes Mateo about 11? Sorry, math brain. Um okay—",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mateo's ten, he'll be eleven this year.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right okay yes, thanks, ten and six? Isla is six.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Health — both of you in good health, no ongoing conditions? I think you ticked 'good' on the form but I just want to confirm.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, good. No issues.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same here. Just seasonal allergies for me.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Wills in place? Power of attorney?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes we've got wills.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Wills, yes. No POA set up yet.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay noted. Right, employment and incomes — Aly you are Director of Programs at HopeWorks Foundation? Salary about seventy eight thousand five hundred a year gross?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes that's right. About $78,500 gross.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Tom you're partner at Marshall & Cole — around two hundred ten K gross including bonuses?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep — that's the ballpark. There's variable bonuses so it's approximate.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And you also have rental income from a vacation condo — nine six hundred net annually?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah $9,600 net a year from the condo rental.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. Household expenses — mortgage payment is two six five zero monthly?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes $2,650 per month.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Auto lease about four twenty per month?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah it's $420 monthly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And property tax and insurance roughly nine fifty monthly?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes exactly $950 a month.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay thanks. Now pensions and retirement accounts — Aly you have a Vanguard 401(k) — about eighty four two hundred?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah Vanguard 401k, about $84,200.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And a Fidelity Roth IRA for about twenty six four hundred?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Right, Fidelity Roth IRA $26,400.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Tom you have a Charles Schwab 401(k) — about three ten K? Three hundred ten thousand?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah Charles Schwab 401k, roughly $310,000.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And a Vanguard Traditional IRA at about seventy two five hundred?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Correct $72,500.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "You also have a Vanguard 529 for college about thirty one two hundred — thirty one thousand two hundred?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah $31,200 in the 529.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Joint brokerage account about one forty two three hundred? One hundred forty two thousand three hundred?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes $142,300 in the taxable brokerage.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And emergency cash in a high‑yield savings around thirty six eight hundred? $36,800?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep that's our rainy day fund.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay that matches the form. Now objectives — you want to retire around sixty five to sixty seven, modest travel, fully fund the kids' education, keep six months' expenses in reserve, and you're considering rebalancing because Aly's been watching market volatility, right?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Exactly. I've been a bit nervous watching the markets lately.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We're thinking conservative‑growth overall but maybe tweak things.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Got it. We'll get into how your portfolios are positioned. Quick tangential — camera on today or phone?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Phone only.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay fine. Uh small talk — how are the kids? I saw a note about Mateo starting soccer?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Oh he just started soccer. He loves it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Isla's into drawing, always scribbling.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Nice. I have two kids too so I know how that goes. Right back to business — you said you maintain six months' household expenses in reserve. With your monthly outgo what's that number roughly?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Um our fixed bills including mortgage, cars, taxes, insurance I think are about four thousand something a month when you add everything.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "So six months would be about twenty four K to thirty K, something like that. Your emergency fund of thirty six eight hundred covers that comfortably, yes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes we feel comfortable with that buffer.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. You mentioned composition is conservative-growth — can you describe current asset allocation roughly? Stocks vs bonds?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Um we have a tilted allocation — more equities than bonds but not aggressive. Maybe like sixty percent equities, thirty bonds, ten cash? It's messy.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay that's helpful. You said Aly's been watching volatility — is that recent dips making you want to move to more cash or rebalance back to target?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I think I'm just anxious — like maybe we should take some profits or move to more conservative funds.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I lean to staying invested, but we want a plan.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Makes sense. We'll talk cash flow and sequence of returns risk. Quick check — retirement ages you two aim for 65–67?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes 65 to 67.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Now the Vanguard 401(k) and the Schwab 401(k) — are you both using target date or custom allocations?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mine's a target date but I think it's actually set to a conservative mix.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mine's a mix. I'm in a few index funds and some bond funds at Schwab.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay and you contribute regularly? Aly you said you put salary increases into the plan — is that still happening?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I did for the last two years, yeah. But I asked HR to stop giving me the raise into the 401k as of January because we wanted more cash.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "So you pulled some contributions back to take as cash?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah asked HR to redirect some to paycheck — so more take‑home.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay noted. Tom, any changes to your contributions?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I try to max as much as makes sense. With bonuses it's tricky but generally steady.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. On taxes — any large changes expected? You said bonuses variable so we'll treat as estimate.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No big changes expected.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. College funding — you want to fully fund the kids' education. Are you planning to pay all tuition from the 529 plus some additional, or a portion?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We want to try to cover most of it, at least tuition. Maybe room and board we'll see.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Is the Vanguard 529 intended for both kids combined or mostly for one child?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "It's for both. We haven't split it yet but it's in Tom's name.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay it's $31,200 currently.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And you plan to continue contributing? How much annually roughly?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Not huge amounts at the moment. Maybe a few thousand a year. We prioritize retirement.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Understood. Now liabilities — any other loans besides mortgage and auto lease?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, just those two.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Mortgage term remaining approx?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "About 20 years left.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Interest rate roughly?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "It's around 3.5% — fixed.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Auto lease — is that a monthly lease payment not financed loan?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes lease, ends next year.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Cool. Now the brokerage account — is that in taxable accounts across a couple of brokers or one place?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "It's one account joint at Fidelity and some ETFs.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Fidelity taxable $142,300 — good. How liquid do you want that — used for near term expenses or long term growth?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mostly growth but we may use some for down payments or big trips.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Emergency fund of $36,800 — where's that parked?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "High‑yield savings at Ally, I think.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Ally, okay. Good rate. Now sequence risk — Aly you said market volatility has you thinking. What would feel comfortable? More bonds? More cash? Partial rebalancing?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I'm leaning to partially de‑risking the taxable account, maybe rebalance 10% to bonds.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I don't want to time the market, but if we have a plan to take some gains that could be OK.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Makes sense. We can run projections — one option is to keep the retirement accounts as is and shift part of the taxable account into short duration bonds or cash as a safety bucket. Another is to rebalance everyone back to target allocations. Thoughts?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I like the idea of a safety bucket because we want six months reserve plus some extra for the short term.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay so maybe create a three‑year cash flow bucket in the taxable account in cash and short‑term paper, leaving longer term funds invested.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yeah that sounds sensible.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. Quick clarifying question — do you expect any large expenditures in next three years? New car, big remodel?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We might buy a new car in two years, maybe $25‑30k.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No remodel planned.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay put a note — potential car $20‑30k in two years.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And the rental income nine six hundred — is that stable? Any big capital expenses for the condo coming?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "It's been steady. Nothing big planned.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Now investments — what are the primary funds in the taxable? ETFs, mutual funds?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mostly ETFs — an S&P ETF, a total‑market, some muni bonds and a small REIT position.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay that's helpful. Aly is concerned about the equity portion — is she more worried about an immediate drop or long slow volatility?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Immediate drops. I keep checking my phone and it's making me nervous.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, that's common. We can set tactical thresholds so if volatility breaches something you automatically shift X% to safety.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I like the sound of that. Less emotion involved.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Now the Roth IRA $26,400 — are you keeping that in equities long term?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes mostly long term growth. I like the Roth for tax diversification.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Tom your Vanguard IRA $72,500 — pre tax, traditional — are you planning to convert or keep traditional?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Keep traditional for now. No immediate plans to Roth convert.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Now Social Security — we didn't go into claims yet. You'll be 65–67 so that's later. Did you want projections with claiming at 66 vs 67? We can do that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes please include that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Next, estate wishes — you have wills but any specific guardianship preferences for the kids in those wills?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes we named my sister as guardian in the will.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay thank you. Any trusts or special bequests?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No trusts, simple wills.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Noted. Now risk tolerance — on a scale one to five conservative to aggressive where would you rate?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I'm probably a three but lately feeling like two with the volatility.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I'm a four.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay so different profiles. We'll aim for a blended household plan that respects both.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That would be great.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Now quick admin — can I confirm DOBs? Aly you'll give me your birthdate again?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes I'm June 12, 1987.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And Tom?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "November 3, 1977.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect thanks. That helps for retirement ages and time horizon. You plan to retire at 65–67 — so Aly that gives you about 38 to 40 years of investment horizon, Tom about 28–30 years, roughly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Now on the practical side — any consolidated statements you can send me? 401(k) statements, Schwab login or PDFs, Vanguard logins, Fidelity statements?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We can send PDFs. I can give you the Vanguard and Fidelity PDFs. Tom can do Schwab.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. That will help me check exact holdings and fees.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We'll pull them after the call.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Thanks. Okay on the taxable brokerage you said it's at Fidelity — do you also have tax lots you'd like to harvest or avoid selling for gains?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We haven't done tax loss harvesting lately. Not sure.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "We can run a tax‑aware rebalancing analysis. If you want to move some into bonds, we can pick low cost basis lots to reduce taxable gains.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Sounds good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Now about the emergency fund — you said $36,800 — do you want to keep that intact or use part as a safety buffer and top up with taxable if needed?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We prefer to keep the emergency fund intact for true emergencies.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay then the safety bucket I'd recommend taking from the taxable account so emergency savings remains untouched.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes agree.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Now about annuities — any interest there? I didn't see any current annuity holdings.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No we haven't bought annuities.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay fine. Next question — are there any inheritances expected or gifts incoming that would change the plan?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, nothing expected.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Understood. Now liquidity needs — do you want a plan that produces cashflow early in retirement or that delays some access?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We want predictable cash flow but also flexibility.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "So a mix of guaranteed income and systematic withdrawals might be right — I'll run both scenarios.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "You mentioned modest travel as a retirement goal — any ballpark annual travel budget when retired?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Maybe $8k to $12k a year for travel.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great, I'll include that in the cashflow.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Quick aside — is the vacation condo in the family or rented through Airbnb? I ask because of maintenance costs.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We rent it out seasonally on a listing site and use a property manager.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay that explains the net figure.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Now let's talk investment style — do you prefer low cost index funds or active managers in any accounts?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We like index funds mostly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Same.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. That makes rebalancing easier. Now taxes — are you working with a CPA for annual returns?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes we have a CPA, Sarah at Marshall & Cole handles our taxes — not the firm though.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great, I may coordinate on tax‑aware strategies with them.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That's fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay a few items I'll need after the call: latest 401(k) statements for both, Roth IRA and taxable statements, Vanguard 529 statement, mortgage statement with current balance, and confirmation of the condo net income. Can you send those PDFs?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep we can get those to you.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. Also your wills PDF if comfortable, just to file.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We can send that too.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Now about timing — would you like a follow up meeting in two weeks once I review documents?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Two weeks works.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay I will prepare three scenarios: do nothing and rebalance to targets; create a three‑year safety bucket from taxable; and a partial de‑risk switch of 10% from equities to bonds across taxable. I'll include projected cashflows til retirement and Monte Carlo type probabilities. Any other scenario?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Maybe include a more conservative scenario where we cut equities by 25% in taxable, just to see the difference.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Sure I will add a conservative case. Good idea.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Thanks.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Now a couple of quick checks — do you have life insurance policies or disability coverage through work?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We have basic life through work, and Tom has short and long term disability.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Any amount? Employer life maybe one times salary or two times?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "It's one times salary at the moment.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay we can review adequacy later.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Sure.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Now you mentioned you might want some money after taxes from a liquidation, was that in the notes? Did you have an expected after‑tax cash need soon?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No not right now. The only thing was we might use some taxable account if something comes up.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Also you said earlier you asked HR to stop putting your pay raise into retirement — was that temporary or permanent?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Temporary, we might reinstate later.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay noted. Now fees — are you currently paying any advisor fees anywhere else?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No just the usual fund expense ratios and brokerage fees.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Good. Quick tangent — how's the weather in Cambridge? I heard rainy.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Oh it's gray and muggy here.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Cold too.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Same here — kids are stuck inside.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right back to the plan — would you prefer we do changes in steps or one big rebalance?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Steps probably better.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I agree with steps.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay step approach: first move safety bucket from taxable, second rebalance to target, third set tactical rules. Sound good?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Now do you have any charitable giving goals? Aly works for HopeWorks so I wondered.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We give a little to HopeWorks and local charities but no structured donor advised fund yet.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay we can consider tax efficient giving later.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Good idea.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Now timeline — I'll need the documents within a week ideally so I can analyze and get back in two weeks. That okay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep we'll upload them by Friday.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect thanks. One more question — you said conservative‑growth portfolio across the household. Do either of you have strong preferences for ESG or thematic funds?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I care about ESG a bit, but I'm not dogmatic.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "I don't prioritise it, but I'm open.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay noted. Now the kids — are you saving separately for extracurriculars or is that from monthly budget?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Monthly budget covers activities.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Now a technical note — when I look at the 401(k) investments I'll check glidepath and fees. Would you like me to propose a simplified reallocation inside the 401(k)s too?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes please check those.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "That would be helpful.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay I'll do that. Anything else important I missed?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Um not that I can think of.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Alright. Quick recap — I have Alyssa Marie Garcia born June 12 1987, Tom Marshall born November 3 1977, address 42 Union Street Cambridge 02139, mortgage $2,650/mo, auto lease $420/mo, prop tax/insurance $950/mo, rental income $9,600 net. Correct?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Accounts: Aly Vanguard 401k $84,200; Fidelity Roth IRA $26,400. Tom Schwab 401k $310,000; Vanguard Traditional IRA $72,500. Joint taxable brokerage $142,300; emergency savings $36,800; Vanguard 529 $31,200. Correct?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "That's right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Goals: retire 65–67, modest travel $8‑12k/yr, fully fund kids' education, keep six months expenses, review rebalancing due to volatility. Yes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes that's it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. I'll prepare scenarios and email you a checklist for the documents. Any preference for meeting time in two weeks — mornings or evenings?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Evenings are better for us.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay I'll send a calendar invite for an evening slot. Um would Tuesday or Thursday be better?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Thursday evening works.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great Thursday evening it is. Now quick question about the taxable brokerage — do you prefer dividend reinvestment or cash dividends?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Reinvest for now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay we'll leave DRIP enabled.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Cool.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "One more thing — do you have any pensions outside the US or foreign assets? I ask for tax reporting.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, all domestic.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Now on next steps I'll do: run cashflow, run three scenarios, check 401(k) glidepath and fees, propose safety bucket funded from taxable, propose step rebalancing plan, and prepare a short presentation. Anything to add?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No that sounds great.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. I'll also include tax‑aware selling ideas with your CPA in mind.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Thanks.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Oh and do you both prefer email for docs or secure portal upload?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Portal upload is fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Portal for us.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay I'll send portal link. Please upload by Friday. Also I'll send a short questionnaire about risk tolerance to formalize — can you fill that out?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes we will.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Anything else on the kids' college funding — do you want me to run cost projections at public vs private schools?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes please, that would be useful.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay I'll include both and show how the 529 growth at different contribution rates will look.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Awesome.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Now before we finish, any immediate worries that keeping you up at night besides market volatility?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mainly that and making sure we don't run out of money in retirement.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "For me it's legacy planning and ensuring kids' tuition is covered.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good notes — we'll address both in the cashflow and estate sections.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Thanks.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay I'm going to wrap up with a couple administrative items — I'll send fee disclosure and engagement letter, you can sign electronically. Any questions about fees now?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Not right now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay fine. I'll also send some educational materials about sequence of returns and about setting a safety bucket — short videos.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Please send those, I like videos.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Will do. Uh small side note — when you send statements please make sure account numbers are partially redacted if you prefer, but I need enough to identify the accounts.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We'll redact the middle digits.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. Okay anything else before we sign off?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Nope.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "All good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Alright thanks both. I'll email the checklist in about 10 minutes and the calendar invite for Thursday evening. Looking forward to the documents.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Thanks Mark.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Thanks a lot.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Thanks, have a good day — say hi to Mateo and Isla for me.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Will do, bye.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Bye.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Bye.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "—",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Um wait — one thing, taxes on the rental — should we be doing something different?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Quick — do you report it on Schedule E? You said the net $9,600 is after manager fees?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes manager deducts fees so the $9,600 is net.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay I'll flag that with the tax guy to make sure depreciation is handled. Good catch.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Thanks.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "No problem. Alright now I'm really done. Bye.",
+      "timestamp": null
+    }
+  ],
+  "speakers": [
+    "advisor",
+    "client1",
+    "client2"
+  ]
+}

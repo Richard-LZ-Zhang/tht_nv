@@ -1,0 +1,209 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Robert",
+    "middle_names": "A.",
+    "last_name": "Henderson",
+    "known_as": "Bob",
+    "pronouns": "he/him",
+    "date_of_birth": "1965-08-14",
+    "place_of_birth": "Chicago, IL",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "M",
+    "marital_status": "Single",
+    "home_phone": "(312) 555-0147",
+    "mobile_phone": "(312) 555-0199",
+    "email_address": "robert.henderson@example.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owns multiple properties",
+    "postcode": "60611",
+    "house_name_or_number": "1450",
+    "street_name": "North Lake Shore Drive",
+    "address_line_3": "Unit 21B",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "Cook County",
+    "country": "USA",
+    "move_in_date": "2015-09-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "US resident",
+    "national_insurance_number": "",
+    "employment_status": "Partner (law firm)",
+    "desired_retirement_age": "67",
+    "occupation": "Partner, corporate law",
+    "employer": "Whitfield & Crane LLP",
+    "employment_started": "1998-07-01",
+    "highest_rate_of_tax_paid": "37%",
+    "notes": "Senior partner specialising in M&A and corporate transactions."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary (law firm partnership draw)",
+      "amount": "$420,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income (2 properties)",
+      "amount": "$72,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income (investments)",
+      "amount": "$36,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Primary income from partnership draw; additional passive income from two residential rentals and a diversified investment portfolio.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Margin loan (investment account)",
+        "amount": "$45,000",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Condo association fees",
+        "amount": "$1,200",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Property taxes (primary residence estimate)",
+        "amount": "$18,400",
+        "frequency": "annually",
+        "priority": "high",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution (401k)",
+      "provider": "Fidelity",
+      "value": "$1,250,000",
+      "policy_number": "FEL-401K-98342"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit (former firm pension accrual)",
+      "provider": "Whitfield & Crane Pension Plan",
+      "value": "$720,000",
+      "policy_number": "WCP-DB-2047"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Individual Retirement Account (IRA)",
+      "provider": "Vanguard",
+      "value": "$620,000",
+      "policy_number": "VGD-IRA-55671"
+    }
+  ],
+  "pensions_notes": "Aggregate pension and retirement savings established through long legal career; plans to draw pensions alongside phased retirement.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account (equities & bonds)",
+      "provider": "Merrill Lynch",
+      "value": "$3,200,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Private equity fund interests",
+      "provider": "Harbor Capital Partners",
+      "value": "$950,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Certificates of deposit / cash reserves",
+      "provider": "Chase",
+      "value": "$240,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Second home (vacation property) - equity value",
+      "provider": "Real estate",
+      "value": "$1,100,000"
+    }
+  ],
+  "savings_and_investments_notes": "Diversified holdings including public equities, private equity stakes and real estate equity across multiple properties.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions; attends annual check-ups. Takes statin for cholesterol control.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will updated 2022; executor appointed, charitable bequests included.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Attorney-in-fact: Michael R. Lane (Colleague), contact via firm"
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve capital and provide sustainable retirement income while supporting philanthropic commitments. Wishes to downshift billable hours over next five years and crystallise some private equity positions to rebalance into income-producing assets."
+}

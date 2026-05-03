@@ -1,0 +1,174 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Robert",
+    "middle_names": "",
+    "last_name": "Henderson",
+    "known_as": "Bob",
+    "pronouns": "",
+    "date_of_birth": "1954-08-17",
+    "place_of_birth": "Ohio",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "(513) 555-0148",
+    "mobile_phone": "(513) 555-0192",
+    "email_address": "robert.henderson@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Linda",
+    "middle_names": "",
+    "last_name": "Henderson",
+    "known_as": "Linda",
+    "pronouns": "",
+    "date_of_birth": "1956-02-03",
+    "place_of_birth": "Indiana",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "(513) 555-0148",
+    "mobile_phone": "(513) 555-0176",
+    "email_address": "linda.henderson@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "45211",
+    "house_name_or_number": "1842",
+    "street_name": "Maple Avenue",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Cincinnati",
+    "county": "Hamilton County",
+    "country": "USA",
+    "move_in_date": "2018-09-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "66",
+    "occupation": "Retired high school teacher",
+    "employer": "Cincinnati Public Schools (retired)",
+    "employment_started": "1980-08-25",
+    "highest_rate_of_tax_paid": "12%",
+    "notes": "Receives a small teacher pension and Social Security."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired administrative assistant",
+    "employer": "Formerly St. Elizabeth Medical Center",
+    "employment_started": "1982-04-12",
+    "highest_rate_of_tax_paid": "12%",
+    "notes": "Fully retired."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Social Security retirement benefit",
+      "amount": "$1,780",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Teacher pension",
+      "amount": "$640",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Social Security retirement benefit",
+      "amount": "$1,240",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Income is mainly fixed retirement income.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$1,150",
+        "frequency": "monthly",
+        "priority": "Essential",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Electricity and gas",
+        "amount": "$165",
+        "frequency": "monthly",
+        "priority": "Essential",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "Ohio Teachers Retirement System",
+      "value": "$118,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "No active workplace pensions other than the teacher pension.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": "Fifth Third Bank",
+      "value": "$8,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Certificate of deposit",
+      "provider": "US Bank",
+      "value": "$5,000"
+    }
+  ],
+  "savings_and_investments_notes": "Limited emergency savings.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally well managed with blood pressure medication.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will prepared in 2019.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse is listed as financial agent."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse is listed as financial agent."
+  },
+  "objectives": "Maintain enough monthly income to cover rent, utilities, and day-to-day expenses without drawing down savings too quickly. They would like to review whether any low-risk option could improve their cash flow while keeping access to emergency funds."
+}

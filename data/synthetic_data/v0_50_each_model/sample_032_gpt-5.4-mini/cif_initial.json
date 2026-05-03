@@ -1,0 +1,225 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Ethan",
+    "middle_names": "James",
+    "last_name": "Carter",
+    "known_as": "Ethan",
+    "pronouns": "he/him",
+    "date_of_birth": "1991-08-14",
+    "place_of_birth": "Chicago, IL",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "(312) 555-0148",
+    "email_address": "ethan.carter@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owns mortgage-free",
+    "postcode": "60611",
+    "house_name_or_number": "1208",
+    "street_name": "Lake Shore Drive",
+    "address_line_3": "Apt 34B",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "Cook County",
+    "country": "United States",
+    "move_in_date": "2022-09-01",
+    "previous_addresses": "Prior residence: 2 years in Austin, TX; previous apartment in Seattle, WA."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "60",
+    "occupation": "Senior Mechanical Engineer",
+    "employer": "Riverton Aerospace Systems, Inc.",
+    "employment_started": "2018-05-21",
+    "highest_rate_of_tax_paid": "37% federal income tax bracket",
+    "notes": "Leads product development and manufacturing optimization for commercial aerospace components."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$185,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "$32,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "$18,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income",
+      "amount": "$3,400",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Income includes salary from engineering role, equity dividends, and net rental cash flow from two investment properties.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Investment property mortgage",
+        "amount": "$3,150",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Margin loan interest",
+        "amount": "$420",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property taxes",
+        "amount": "$1,450",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Home insurance and HOA",
+        "amount": "$620",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity Investments",
+      "value": "$418,000",
+      "policy_number": "K-882144"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Rollover IRA",
+      "provider": "Vanguard",
+      "value": "$265,000",
+      "policy_number": "IRA-440281"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Charles Schwab",
+      "value": "$96,000",
+      "policy_number": "R-109337"
+    }
+  ],
+  "pensions_notes": "Client also has a frozen former employer plan from a previous manufacturing role.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Fidelity Investments",
+      "value": "$612,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings",
+      "provider": "J.P. Morgan Chase",
+      "value": "$138,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Individual stocks and ETFs",
+      "provider": "Self-directed portfolio",
+      "value": "$785,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Investment property equity",
+      "provider": "Various Chicago holdings",
+      "value": "$1,240,000"
+    }
+  ],
+  "savings_and_investments_notes": "Owns two condos in Chicago used as rental properties and maintains a diversified equity portfolio.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No significant medical issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Updated will completed in 2024.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Sister, Megan Carter, named as financial POA."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Review retirement planning for a target retirement age of 60, optimize tax-efficient investing, and assess whether the current property portfolio should be rebalanced or partially sold to fund additional diversified assets."
+}

@@ -1,0 +1,228 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Janet",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Janet",
+    "pronouns": "",
+    "date_of_birth": "1957",
+    "place_of_birth": "Liverpool",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "",
+    "marital_status": "Divorced",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "Stanley Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Liverpool",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "September 2019",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Ella",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Thomas",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": "67",
+    "occupation": "School administrator",
+    "employer": "Liverpool City Council",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Works three days per week. Straightforward PAYE. No other jobs or self-employment. Thinks tax position is under or close to the edge of basic rate but is unsure."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£1,420",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Child benefit",
+      "amount": "£156",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "No bonuses. Occasional overtime but not relied upon. No rental income, maintenance, tax credits, or other benefits.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Catalogue payment",
+        "amount": "£25",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Credit card payment",
+        "amount": "£60",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£830",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£142",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "£200+",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "£400+",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Mobile phone",
+        "amount": "£30",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Broadband / TV",
+        "amount": "£50",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "School costs",
+        "amount": "£50+",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Variable"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit (LGPS)",
+      "provider": "Local Government Pension Scheme",
+      "value": "£38,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client says LGPS is the main pension and is still contributing through payroll. Value is around £38,000, but client is unsure whether this is transfer value or projected value. No other confirmed pensions. Expects to receive State Pension but has not checked the amount.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings (easy access)",
+      "provider": "",
+      "value": "£1,250"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency fund held in a basic savings account. No ISAs, shares, investment accounts, or premium bonds. Client would like to build emergency savings to around £2,000 initially, ideally more over time.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Nothing major going on.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Keep bills manageable, build an emergency fund without upsetting the monthly budget, and understand retirement income/options from the LGPS around age 67. Also note gaps around having no will and no power of attorney."
+}

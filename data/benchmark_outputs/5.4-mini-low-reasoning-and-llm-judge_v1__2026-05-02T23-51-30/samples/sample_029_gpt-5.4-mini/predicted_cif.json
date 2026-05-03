@@ -1,0 +1,195 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Emily",
+    "middle_names": "Rose",
+    "last_name": "Hart",
+    "known_as": "Emily",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renter",
+    "postcode": null,
+    "house_name_or_number": "Apartment 14B",
+    "street_name": "E Ontario Street",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Chicago",
+    "county": null,
+    "country": "US",
+    "move_in_date": "August 2021",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes, US",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "Around 62-65",
+    "occupation": "Senior Associate Attorney",
+    "employer": "Keller & Finch LLP",
+    "employment_started": "About 3 years ago",
+    "highest_rate_of_tax_paid": "Federal 32% bracket",
+    "notes": "Commercial litigation; partner-track ambition. Salary paid monthly gross plus yearly bonus; also receives some dividends from investments."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£18,750",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "£32,000",
+      "frequency": "Yearly",
+      "net_or_gross": "Gross",
+      "timeframe": "Typical"
+    }
+  ],
+  "incomes_notes": "Also receives irregular dividends from investments, described as only a few hundred per year and not relied upon.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Student loan",
+        "amount": "£780",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£3,250",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and internet",
+        "amount": "£310",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "£186,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "£74,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Charles Schwab",
+      "value": "£41,200",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client said the retirement accounts are the main ones; no old pensions from prior employers. Uses backdoor Roth pieces in the past.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings",
+      "provider": null,
+      "value": "£38,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings account",
+      "provider": null,
+      "value": "£24,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage",
+      "provider": null,
+      "value": "£96,000"
+    }
+  ],
+  "savings_and_investments_notes": "Brokerage described as mostly diversified funds with some individual names; no employer stock or crypto. Emergency savings and high-yield are separate buckets. Some high-yield savings may be earmarked mentally for a future house purchase.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major ongoing health issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Basic will done in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Health care proxy and durable power of attorney are with her sibling."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Buy a first home in Chicago in the next 2-3 years, build a separate house fund without raiding emergency savings, stay on track for retirement, and create a more structured tax-efficient contribution and investment plan while managing market volatility."
+}

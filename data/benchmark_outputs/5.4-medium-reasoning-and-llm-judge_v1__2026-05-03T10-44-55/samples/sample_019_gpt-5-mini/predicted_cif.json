@@ -1,0 +1,225 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Sophie",
+    "middle_names": "",
+    "last_name": "Marshall",
+    "known_as": "Sophie",
+    "pronouns": "she/her",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": "sophie.marshall@brightlayer.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "",
+    "house_name_or_number": "12",
+    "street_name": "Clifton Hill",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Bristol",
+    "county": "Avon",
+    "country": "",
+    "move_in_date": "2016",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Oliver Marshall",
+      "date_of_birth": "2013-09-02",
+      "dependent_until": ""
+    },
+    {
+      "name": "Maya Marshall",
+      "date_of_birth": "2016-03-21",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "",
+    "occupation": "Senior Software Engineer",
+    "employer": "BrightLayer Software Ltd",
+    "employment_started": "February 2016",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Hybrid working arrangement; works remotely three days a week. Eligible for company stock option plan. No freelance income. Likely workplace pension contributions around 5% employee / 5% employer, to be confirmed."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£58,500",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "£4,200",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Client is eligible for a company stock option plan; options are currently small and uncertain, with some vesting expected next year. No other income sources disclosed.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage",
+        "amount": "£1,150",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£160",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and broadband",
+        "amount": "£220",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "£400",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "School costs",
+        "amount": "£60",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Children's activities/outings",
+        "amount": "£100",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Childcare",
+        "amount": "£150",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Subscriptions, phone and gym",
+        "amount": "£90",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution",
+      "provider": "Aviva",
+      "value": "£42,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Workplace pension via BrightLayer. Approximate current value from latest statement. Client states this is her only pension and has no personal pension or SIPP.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£9,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "General Investment Account",
+      "provider": "Hargreaves Lansdown",
+      "value": "£6,800"
+    }
+  ],
+  "savings_and_investments_notes": "Nationwide Cash ISA is intended as emergency fund. Hargreaves Lansdown GIA is invested mainly in trackers (including FTSE/global tracker), a tech ETF, and some older active funds. No direct shares held. Client prefers simple, low-cost passive investing and may consider consolidating or reducing platform costs. Employee share options may vest next year but value is uncertain.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will updated in 2020; assets left to children. Sister named as guardian and executor.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build and maintain an emergency fund of around £12,000-£15,000 with easy access cash; gradually increase workplace pension contributions by around 2%-3% subject to cashflow modelling; save for children's education with a target of around £10,000 each, potentially using a mix of Junior ISA and flexible savings/investments; keep investments simple, low-cost and mostly passive, ideally with limited funds and possible ESG/low-carbon tilt; review Hargreaves Lansdown holdings and fees; consider small mortgage overpayments while balancing investing flexibility; maintain a cautious-to-moderate risk approach due to concern about market volatility."
+}

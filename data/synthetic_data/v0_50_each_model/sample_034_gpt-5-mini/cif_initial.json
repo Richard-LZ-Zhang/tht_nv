@@ -1,0 +1,180 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Alyssa",
+    "middle_names": "M.",
+    "last_name": "Reyes",
+    "known_as": "Aly",
+    "pronouns": "she/her",
+    "date_of_birth": "1997-03-12",
+    "place_of_birth": "San Antonio, TX",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "F",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "210-555-0147",
+    "email_address": "alyssa.reyes@email.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "78207",
+    "house_name_or_number": "411",
+    "street_name": "Navasota St",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Antonio",
+    "county": "Bexar County",
+    "country": "USA",
+    "move_in_date": "2023-08-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Mateo Reyes",
+      "date_of_birth": "2018-06-22",
+      "dependent_until": "2036-06-22"
+    },
+    {
+      "name": "Isla Reyes",
+      "date_of_birth": "2021-11-05",
+      "dependent_until": "2039-11-05"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Active duty",
+    "desired_retirement_age": "",
+    "occupation": "Military Police Specialist",
+    "employer": "United States Army",
+    "employment_started": "2018-07-15",
+    "highest_rate_of_tax_paid": "22%",
+    "notes": "PCS orders expected within next 18 months; relying on base support services."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base pay (after allowances estimated)",
+      "amount": "$3,200",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Child Tax Credit (estimated, split monthly)",
+      "amount": "$250",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "2025"
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car loan",
+        "amount": "$320",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,100",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities & internet",
+        "amount": "$210",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Thrift Savings Plan (TSP)",
+      "provider": "TSP",
+      "value": "$7,400",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": "Local credit union",
+      "value": "$1,250"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions; routine care only.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build an emergency fund to cover 3 months of essential expenses, reduce high-interest debt, and save for childrens' daycare/education costs."
+}

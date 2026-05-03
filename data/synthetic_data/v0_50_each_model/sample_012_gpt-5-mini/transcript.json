@@ -1,0 +1,1714 @@
+{
+  "transcript_turns": [
+    {
+      "speaker": "advisor",
+      "text": "Hi, hello, is this James Holloway?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, yes this is James.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Morning James, uh — this is Mark from Harbor Financial, how are you today?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Oh hi Mark, yeah we're fine thanks, I'm here with my wife Eleanor.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Lovely, and you are both on the line, great — can you confirm your names for me please?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "James R. Holloway.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Eleanor Holloway.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. And just to check, address for the file — is it 24 Maple Street, Boston?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, 24 Maple Street, Boston, yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We've lived there for ages, since 1995.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, lived there since 1995 — and you own it outright?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, it's owned outright.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great, that's helpful. Uh, quick intro — I'm going to run through some questions about pensions, income, savings, and your goals, um, just to make sure we've got everything captured.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Sure, no problem.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We're retired, so you know, nothing complicated on the work front.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, you both retired — can you tell me briefly what you did before retirement?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I was a professor — Professor Emeritus at Northeast State University.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And I was a school administrator, city school district, retired now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good, and James you said you retired in 2021?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, 2021 was when I stopped full time, yeah.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And you still do guest lectures sometimes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yeah, occasionally, like one or two a semester — nothing regular.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, I will note occasional guest lectures.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "They're fun for him, keeps him busy.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Right, let's go through income — can you confirm the pensions and Social Security amounts?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "My State University pension, it's about fourteen thousand four hundred dollars a year.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "14,400, okay.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And my defined benefit pension from the school district is about ten thousand eight hundred a year.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Ten thousand eight hundred, got it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "And between us our Social Security is around eighteen thousand a year.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "So combined Social Security eighteen thousand annum, yep.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We don't, um, have earned income beyond the odd lecture fee.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, so total household income from those three sources — I'll make a note of that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Do you receive those as monthly payments or annually?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "They come as monthly, but we usually just total them annually for planning.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, understood.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Doesn't really change much that way.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. Could I check your ages or years of birth for records?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "I'm born in 1956.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And I'm 1953.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "So James 1956 and Eleanor 1953, thank you.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Uh — James R., yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. Now, savings and investments — what liquid savings do you have, roughly?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We've got a joint savings account with about six thousand five hundred dollars.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "6,500 in joint savings, ok.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "And I have a Traditional IRA, it's about eighteen thousand two hundred.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Eighteen two hundred in your IRA, okay, is that right — eighteen thousand two hundred?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Eighteen thousand two hundred, yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, good. Any other investments or taxable accounts?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, nothing significant, no stocks or brokerage accounts.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, just the IRA and savings basically.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Alright. Any mortgages or loans?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, no loans, house is paid off.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great, so no debt — that helps.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, we wanted to avoid debt.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Tell me about your annual housing costs — property taxes, insurance, utilities — how much are we looking at?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Property taxes and insurance combined are about four thousand two hundred a year.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Four thousand two hundred a year, okay.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "And utilities and maintenance are around three hundred fifty dollars a month.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Three fifty per month, got it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "That's including gas, electric, water — repairs on the house as they come up.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, so the monthly utilities / maintenance of $350 is noted.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Um, health wise — I'm managing hypertension.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "James, you have managed hypertension, okay, are you on medication?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, daily meds, blood pressure under control.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good, and Eleanor you said occasional arthritis?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Just the odd flare in the knees, but otherwise good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay health states noted: James fair, Eleanor good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We both don't smoke.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Non-smokers, yeah, that's good to know.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We have wills in place and we've given each other power of attorney.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect, wills exist and POA between you — Eleanor is POA for James and James for Eleanor?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, Eleanor is my attorney and I'm hers.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great, I'll log that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We've kept things pretty straightforward.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "That's helpful. Now, what are your main objectives — what brought you to speak with us?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We want to make sure our monthly budget is secure from the pensions and Social Security.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, maintain secure income, avoid debt, and, um, maybe top up our emergency fund a bit.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Top up emergency cash, avoid taking on new debt, and ensure affairs in order for estate planning — okay.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "And we're a bit worried about the market, you know, volatility.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Also, rising healthcare costs — that nags at us.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Understood, market volatility and healthcare costs are concerns — low risk solutions preferred?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, low-risk, nothing too aggressive.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. How big a buffer would you like in emergency funds — any ballpark?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We'd like maybe three to six months of expenses, I suppose.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We'd feel comfortable with, maybe, uh, eight to ten thousand additional in cash.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Eight to ten thousand — okay, good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We don't want it tied up in stocks.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right, so liquid, low-risk — savings account or short-term bonds perhaps.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes something like that, or a higher-yield savings.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Quick tangent — do you have long-term care insurance?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No we don't.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay no LTC insurance.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We thought about it but it's expensive and we're not sure it's worth it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "I hear that, it's a big premium for many people.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We have family close by but we don't want to be a burden on them either.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Understood. Back to income — are any of these pensions guaranteed defined benefit amounts?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mine is a defined benefit from the State University — yes it's guaranteed.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "So James's State University pension is a DB plan paying $14,400 a year, correct?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And Eleanor's is also a defined benefit from the school district paying $10,800 a year?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes that's right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, I'll note both as defined benefit pensions.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We didn't grab the provider names, it's just the State system and the district.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "That's fine, we'll record as State University pension and school district pension.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Is it important to have the exact provider name?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "For some actions it's useful but not urgent today — we can get paperwork later.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Do you get annual statements for these pensions?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, we get statements every year in the mail.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect, that will help with exact figures and any survivor options.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We do have survivor benefits, yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay good to note. Now about the IRA — James, is that a Traditional IRA only?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, it's a Traditional IRA.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And is it with a particular broker or bank?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "It's with, uh, I think it's with, hmm, a local bank — I can't remember the name, might sound like 'Meridian'?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Meridian, okay, might be Meridian Bank — it's fine if you don't have it to hand.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "The ASR sometimes reads it as 'Merridan'.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yeah, ASR, mhm.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Anyway it's around eighteen thousand two hundred.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Do you take any distributions from the IRA currently?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, not regular ones. We live off the pensions and Social Security.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, so IRA is untapped as of now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We might use it later if needed but not now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Got it. Any other retirement accounts — 401k, 403b, Roths?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, just the IRA; I rolled some stuff into the university scheme before.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We do keep some cash for day-to-day.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. About expenses — do you have any big one-off costs coming up?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Nothing major planned.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Maybe a new roof in a few years, but that's a maybe.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay roof in the future maybe — you mentioned utilities and maintenance at $350 per month, that's your ongoing variable.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Do you pay for any medical insurance premiums out of pocket — Medicare, supplemental plans?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We're on Medicare and have a Medigap policy and Part D, so yes we do pay premiums.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Do you know roughly how much per month for those?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "It's a couple hundred between the two of us, maybe two hundred fifty?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Two fifty a month for Medicare extras, okay I will add that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Healthcare costs worry us because they seem to tick up every year.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Sure, that's common. We can model rising healthcare costs into plans.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "That would be good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Right. Tell me about beneficiaries — do you have beneficiaries named on the IRA and accounts?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, beneficiaries are named, we've got our kids as beneficiaries.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, children are beneficiaries — could you name them for the record?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We have two children, Michael Holloway and Sarah Jenkins.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Michael and Sarah, okay.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Sarah got married, her last name's Jenkins now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, noted.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We want things in order so they don't get tied up when we're gone.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Understood — wills and POAs in place already helps.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Anything else you want to flag about estate wishes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mostly we want everything to be straightforward and split evenly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, even split, that's clear.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We also want to make sure funeral costs are covered so the kids aren't stuck.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good to note — funeral arrangements or a set-aside emergency fund for that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We haven't pre-paid anything but we could set aside some funds.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "We can include that in cash planning.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mark, you mentioned short-term bonds earlier — are those safe?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Short-term bonds carry less volatility than equities but not zero risk; high-yield savings or short-term treasuries can be very low risk.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We'd prefer FDIC insured where possible.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Sure, FDIC-insured accounts are the lowest risk for capital.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We just don't want to see big drops and panic.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Totally, that's why low-risk is sensible. We can look at a laddered CD strategy or high-yield savings, depending on rates.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "And tax implications — if we move some IRA to cash, is there tax?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "If it's a Traditional IRA, distributions are taxable as ordinary income when withdrawn.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "So we probably won't touch the IRA unless necessary.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "That makes sense.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We'd rather not create extra tax.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Quick check — do you have any pensions that increase with inflation?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Mine has some cost-of-living adjustment, small.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mine's fairly fixed, small increases but not large.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay COLA modest for James, minor for Eleanor.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Do either of you pay for any long-term support now — home care, part-time help?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, not at the moment.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. You mentioned not wanting to take on debt — any plans for big purchases?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No big purchases planned.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. Um — sorry, quick repeat — you said joint savings six thousand five hundred, IRA eighteen thousand two hundred, State pension 14,400 and school pension 10,800, and Social Security combined 18,000 — is that right?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, that's right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay I'll read that back into the notes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Sometimes we mix numbers up — thanks for repeating.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "No problem at all. Are you comfortable with me sending a summary of today's notes by post or email?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We don't have regular email — we prefer post, please.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, postal summary it is.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We do have a landline but it's fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Could you confirm a contact phone number for the file?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Our home phone is 617-555-0101.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "617-555-0101, thank you.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "That's the number we've always had.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Quick aside, I noticed Maple Street — I used to teach in Boston years ago.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Oh really?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yeah, I, I — no hang on — it was actually a conference, never mind, sorry.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Small world.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yeah, small world. Back to pensions — do you get P60 or tax form statements?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We get annual pension statements and Social Security letters.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. On the estate front, wills in place — any trusts?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, no trusts.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, wills only.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We like the simplicity.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Makes sense. For emergency funds — would you like suggestions now or for me to draft a plan?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Maybe some suggestions now would be good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Sure — high-yield savings accounts, FDIC-insured accounts, or laddered CDs. Also, short-term Treasury bills are very safe but less liquid depending on the holding.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "A laddered CD sounds okay, if it's not too long.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "We can do short maturities, like six to twelve months laddered, to keep liquidity.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Would that beat our bank savings?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Sometimes banks offer higher yields for CDs, but rates change — I'd look at current yields when we set it up.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We don't want to lock it away for years.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Understood, short term only.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Also, are there penalties if we need money earlier?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yes CDs have early withdrawal penalties, that's why laddering helps.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Any preferences for keeping funds in joint names?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes, keep emergency savings jointly accessible.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Does anyone else live with you or depend on you?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No dependants, kids are independent.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay no dependants.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Our daughter lives nearby, but she has a family of her own.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good to know proximity but independent.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We sometimes babysit the grandchildren, but not regularly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Lovely, sounds lively.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "It keeps us young.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "One small question — do either of you have any business interests or property elsewhere?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, just 24 Maple Street.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. About taxes — are you comfortable with how taxes are handled on the pensions and Social Security?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We file taxes, yes, nothing unusual.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, nothing complex there.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We don't pay a lot after deductions.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Let me just check I'm not missing anything — health, pensions, savings, no debt, wills and POAs, emergency fund goal of 8–10k, worried about market volatility and rising healthcare costs — is that a fair summary?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, that's it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "That's right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Any appetite for small income-generating, low-risk investments — CDs with step-up rates, short-term treasuries?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We'd consider small things, low risk.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "But nothing that could drop a lot in value.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Understood. For planning, do you want me to prepare a short written plan with options?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes please.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "I'll prepare a written plan by post with three options: keep everything in savings, a laddered CD approach for 8–10k, and a short-term treasury ladder.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That sounds good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "I'll also include illustrations for how healthcare cost inflation might affect your cash needs.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "That would be useful.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Alright. A couple of practical things — do you want me to contact your pension administrators for exact statements?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, that'd be helpful.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We can sign a forms or whatever.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "I'll send consent paperwork via post for signatures then.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Is there any other income we haven't captured — rental, trust, inheritance?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, nothing else.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No rental income.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. About the Social Security — do you know if that's individual amounts combined, or are you each taking separate benefits totalling 18,000?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "It's both of ours combined, individual benefits add up to about eighteen thousand.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "So combined Social Security roughly eighteen thousand a year — good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Sometimes the letters are a bit confusing.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Yes, Social Security statements can be tricky.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We could send you copies if you need.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "If it's convenient, copies of the latest statements would be helpful.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We'll include them with the signed consent packet.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Perfect. Anything else that worries you day-to-day?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Just the rising costs, mostly food and healthcare.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "And, uh, the markets — we saw our neighbour lose money in stocks and we don't want that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "I get that, we'll stick to low-volatility ideas.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Would an annuity be sensible?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Annuities provide guaranteed income but have trade-offs, fees and less flexibility; given you already have DB pensions, probably not necessary but we can consider a small immediate annuity if you want guaranteed extra income.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Probably not, I'm wary of losing control of funds.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Understood. We'd consider guaranteed solutions only after weighing costs and flexibility.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "About your wills — do they name executors and have funeral wishes included?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, executors named, and some notes on funeral wishes but not formalised.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. We can add a recommendation to formalize final wishes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "That might be helpful for the kids.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. A couple of clarifying questions — you said property taxes and insurance are about $4,200 annually, is that combined?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes combined.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And utilities and maintenance $350 a month, does that include the Medicare extras we discussed?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, Medicare extras are separate, that two fifty we mentioned earlier.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, so $350 for utilities/maintenance plus $250 for Medigap/Part D equals about $600 a month on those items.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes that sounds right.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "I'll include that in the cashflow assumptions.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Do you need our SSN numbers?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Not on this call, we'll request any sensitive details securely later.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Are there any charitable gifts or regular donations?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We give a little to the church, maybe a hundred a month.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay $100 a month to charity.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We'd like to keep that.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Noted. Quick check — any outstanding tax liabilities?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, none.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Do either of you have any credit cards with balances?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, we pay cards off.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. I might ask you to sign a consent form to let me request pension statements directly from the administrators — is that okay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, that's fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay I'll post that out.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Do you need a phone number for Eleanor separately?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "If you have a mobile we can note it, otherwise the home number is fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We don't use mobiles much, home is fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay will use home phone. One more thing — are there any cognitive issues we should be aware of when sending documents?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "No, we're both fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay that's good. Would you like me to include a simple cashflow table with monthly inflows and outflows?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes please, that would be helpful.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "I'll base it on pensions plus Social Security annual totals converted to monthly — does that work?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, that's what we do.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Do you prefer conservative estimates for pension amounts?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Yes conservative please.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Any other assets we haven't covered? Jewelry, vehicles, etc.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Just a car, nothing high value.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay. Do you have any preferences about which child inherits which asset?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "We decided to do an equal split.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Equal split noted.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "We trust them to sort it fairly.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Good. I'll include that in the estate notes. Now, would you like an in-person meeting or are you happy to handle this by post and phone?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Phone and post is easier for us.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes, we don't get out much so that's fine.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, we'll proceed remotely then. I'll prepare three options and a recommended action for emergency cash.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Thank you.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Before we finish, any questions from you?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Will moving money to CDs affect our taxes?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Interest earned in taxable accounts is taxable; CDs in joint names will generate interest taxed to you, so we'll show the tax impact.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "And if we withdraw from the IRA?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "IRA withdrawals are taxed as ordinary income.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Alright.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Okay, I'll draft the plan and post it with consent forms and a summary.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "When will we get it?",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "I'll aim to send within five business days.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Great.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "And once you sign the consent we can pull pension statements and firm up numbers.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Sounds good.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "One last check — do you want me to include a recommendation on potentially pre-paying any funeral expenses?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Yes include it, but not necessary to pre-pay.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Alright, I'll include it as an option.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Thank you for being thorough.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "No problem at all. I'll send a letter to 24 Maple Street, Boston with the plan and consent forms, and follow up with a phone call after you receive them.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Okay, we'll look out for it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Any preferred days for a follow-up call?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Mondays are easiest.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Mondays noted. I'll call the following Monday after posting.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "That works.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "Great. Anything else before we wrap?",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "No, that's everything.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Thanks for your help, Mark.",
+      "timestamp": null
+    },
+    {
+      "speaker": "advisor",
+      "text": "You're welcome — pleasure. I'll be in touch soon. Take care.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client2",
+      "text": "Bye.",
+      "timestamp": null
+    },
+    {
+      "speaker": "client1",
+      "text": "Goodbye.",
+      "timestamp": null
+    }
+  ],
+  "speakers": [
+    "advisor",
+    "client1",
+    "client2"
+  ]
+}

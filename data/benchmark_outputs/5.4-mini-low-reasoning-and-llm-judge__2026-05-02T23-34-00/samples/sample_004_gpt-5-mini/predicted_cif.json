@@ -1,0 +1,179 @@
+{
+  "client_1": {
+    "title": "Dr",
+    "first_name": "Eleanor",
+    "middle_names": "M",
+    "last_name": "Reed",
+    "known_as": "Ellen",
+    "pronouns": null,
+    "date_of_birth": "1958-09-14",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Alan",
+    "middle_names": "T",
+    "last_name": "Reed",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1959-04-03",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright / mortgage free",
+    "postcode": null,
+    "house_name_or_number": "42 Willow Street",
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Boston",
+    "county": null,
+    "country": null,
+    "move_in_date": "1998",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Retired Professor",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former civil engineer",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "University pension",
+      "amount": "£28,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Social Security",
+      "amount": "£30,600",
+      "frequency": "Annual",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "IRA withdrawals",
+      "amount": "£10,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "IRA withdrawals are variable and may change. Social Security is received jointly.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax, insurance and utilities",
+        "amount": "£8,300",
+        "frequency": "Annual",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit / occupational pension",
+      "provider": "University",
+      "value": "£28,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Occupational pension",
+      "provider": null,
+      "value": "£9,800",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client 1 pension has a survivor benefit. Client 2 pension likely has a survivor element; exact details to be confirmed.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Traditional IRA",
+      "provider": null,
+      "value": "£78,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Vanguard",
+      "value": "£24,500"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings / high-yield savings",
+      "provider": null,
+      "value": "£12,300"
+    }
+  ],
+  "savings_and_investments_notes": "Vanguard account is joint and currently holds a mix of investments, roughly 60% equities and 40% bonds. Client preference is to reduce risk and keep some cash available.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Managing hypertension on medication; blood pressure stable.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No immediate need",
+    "long_term_care_explanation": "No long-term care planned explicitly at present.",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; spouse is beneficiary.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Mutual power of attorney between spouses."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Type 2 diabetes and some mobility issues / knee problems.",
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No immediate need",
+    "long_term_care_explanation": "May consider later home adaptations; no immediate need identified.",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Mutual power of attorney between spouses."
+  },
+  "objectives": "Capital preservation, low-risk reliable income, modest travel budget, ensure estate passes equally to adult children Claire and Mark, maintain liquidity for healthcare and possible home adaptations, improve tax efficiency, and reduce investment volatility while keeping some inflation protection."
+}

@@ -1,0 +1,195 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Alan",
+    "middle_names": "",
+    "last_name": "Price",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1958-04-10",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Marie",
+    "middle_names": "",
+    "last_name": "Price",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1959-09-22",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned jointly with mortgage",
+    "postcode": "SW4",
+    "house_name_or_number": "12",
+    "street_name": "Arlington Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "",
+    "move_in_date": "1995",
+    "previous_addresses": "No previous addresses in the last 3 years; living at current address since 1995."
+  },
+  "dependants": [
+    {
+      "name": "Oliver",
+      "date_of_birth": "2013-03-17",
+      "dependent_until": "2031"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Admin officer",
+    "employer": "HM Revenue & Customs",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired recently, stated as last year around March/April; receiving state pension and Civil Service pension."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed / part-time",
+    "desired_retirement_age": "",
+    "occupation": "Freelance graphic designer",
+    "employer": "Self-employed",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Income is variable month to month; average about £1,200 net monthly after business expenses. Files self-assessment tax returns."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "£9,840",
+      "frequency": "annual",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Civil Service pension",
+      "amount": "£11,200",
+      "frequency": "annual",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Freelance graphic design income",
+      "amount": "£1,200",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Alan stated the pension figures are approximate annual amounts received after tax ('net-ish'). State pension is paid weekly/Thursday into the bank; Civil Service pension is paid monthly. Marie's freelance income varies, typically around £900 to £1,500 per month, average £1,200 net after business expenses. No other benefits claimed apart from Alan's state pension.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage (capital and interest)",
+        "amount": "£450",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£150",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "£200",
+        "frequency": "monthly",
+        "priority": "essential",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Civil Service Pension Scheme",
+      "provider": "Civil Service Pension Scheme",
+      "value": "",
+      "policy_number": "CSP-1958-AP"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Personal pension",
+      "provider": "Standard Life",
+      "value": "£6,000",
+      "policy_number": "SL-1970-MP"
+    }
+  ],
+  "pensions_notes": "Alan's Civil Service pension is already in payment and may include survivor benefits for Marie; paperwork to be confirmed. No ongoing pension contributions. Marie's Standard Life pension is a small pot, no regular contributions currently, and she does not intend to access it this year.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Current account cash",
+      "provider": "Lloyds",
+      "value": "£2,500"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£1,200"
+    }
+  ],
+  "savings_and_investments_notes": "Lloyds current account is mainly in Alan's name, though both use it. Nationwide cash ISA was described as joint as far as Marie remembered; to be confirmed from paperwork. Clients prefer low-risk cash-based holdings and do not want stock market exposure.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No health concerns mentioned; client said he was fine.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place with Green & Co, Bristol; set up a few years ago, possibly around 2015/2016.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No health concerns mentioned; client said she was okay.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place with Green & Co, Bristol; set up a few years ago, possibly around 2015/2016.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Joint advice. Primary objectives are to maintain the home and cover essential living costs, then build a small emergency fund of around £2,000 to £3,000 within about 6 months, and support Oliver's school activities/extracurricular costs. Clients want capital preservation, liquidity, and low-risk cash-based options such as savings accounts, cash ISAs, NS&I or short-term fixed products, and want to avoid high-risk or stock market investments."
+}

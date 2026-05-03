@@ -1,0 +1,203 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Andrew",
+    "middle_names": null,
+    "last_name": "Hargreaves",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1976-06-15",
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Catherine",
+    "middle_names": "Louise",
+    "last_name": "Brookes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1974-02-08",
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": null,
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": "Mayfair",
+    "address_line_4": null,
+    "town_city": "London",
+    "county": "Greater London",
+    "country": "UK",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Engineering Director",
+    "employer": "Thames Mechanical Systems Ltd",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Leads R&D and manufacturing ops. Current salary about £145,000 gross with bonus/LTIP of around £40,000-£45,000 annually. Still contributing to Aviva pension via employer contributions and salary sacrifice."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": "63",
+    "occupation": "Senior Policy Adviser",
+    "employer": "Ministry of Defence",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Salary about £82,000. Civil Service pension is active and still accruing."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£145,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus / LTIP",
+      "amount": "£45,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current (estimate)"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£82,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from countryside property",
+      "amount": "£28,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Private equity distributions were mentioned as irregular and not regular income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage on countryside property",
+        "amount": "£2,150",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Service charge on Mayfair flat",
+        "amount": "£420",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution",
+      "provider": "Aviva",
+      "value": "£420,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Deferred final salary",
+      "provider": "Previous employer scheme",
+      "value": "£360,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit",
+      "provider": "Civil Service",
+      "value": "£610,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Andrew is still contributing to the Aviva DC pot. Catherine's Civil Service pension is active and still accruing. Andrew's deferred final salary scheme is expected to be payable from age 65. They also want to compare taking the deferred DB pension versus transfer/drawdown options.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "ISA and general investment portfolio",
+      "provider": "Hargreaves Lansdown and another broker",
+      "value": "£1,250,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Private equity and venture holdings",
+      "provider": null,
+      "value": "£480,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": null,
+      "value": "£150,000"
+    }
+  ],
+  "savings_and_investments_notes": "The joint investment portfolio is across an ISA and general brokerage account. They also hold some cash for liquidity and some of that was moved to cash when markets dipped. Andrew's private equity holdings include some lock-ups and secondary market exposure; possible future distribution next year of about £50,000-£100,000 was mentioned as uncertain.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No long-term health issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will exists and was updated a few years ago; appears straightforward and may include IHT clauses, but not trust-based to the client's recollection.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "They are each other's primary attorneys and have deputies named beyond that."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No long-term health issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will exists and was updated a few years ago; appears straightforward and may include IHT clauses, but not trust-based to the client's recollection.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "They are each other's primary attorneys and have deputies named beyond that."
+  },
+  "objectives": "Preserve capital, achieve tax-efficient retirement income, plan succession for business holdings and properties, mitigate inheritance tax, maintain flexibility, and manage market volatility. They are considering downsizing the Mayfair flat to free up liquidity and simplify estate planning. Target retirement income discussed was roughly £80,000-£100,000 net per year between them, with Andrew aiming to retire at 65 and Catherine at 63, potentially moving to part-time work or phased retirement."
+}

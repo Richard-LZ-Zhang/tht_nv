@@ -1,0 +1,193 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Daniel",
+    "middle_names": "Thomas",
+    "last_name": "Mercer",
+    "known_as": "Dan",
+    "pronouns": "",
+    "date_of_birth": "1966-05-03",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single (divorced)",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned; primary residence; mortgage-free",
+    "postcode": "",
+    "house_name_or_number": "14",
+    "street_name": "East 72nd Street",
+    "address_line_3": "Apartment 9B",
+    "address_line_4": "Manhattan",
+    "town_city": "New York",
+    "county": "New York",
+    "country": "USA",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed / partner",
+    "desired_retirement_age": "67",
+    "occupation": "Corporate and M&A attorney",
+    "employer": "Law firm partnership",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Based in New York. Partnership structure with own book of business and draw. Flexible retirement rather than a hard stop; may scale back, consult, or take board roles."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Partnership draw",
+      "amount": "$42,500",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Board and consulting fees",
+      "amount": "$48,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Partnership draw is variable and moves with firm profits. Board fees are fairly regular; one board pays quarterly and consulting income can be sporadic.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Palm Beach condo mortgage (approx. outstanding balance)",
+        "amount": "$670,000",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property carrying costs / housing costs",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "",
+      "value": "$1,200,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "",
+      "value": "$850,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit cash balance plan",
+      "provider": "",
+      "value": "$900,000 (approx.)",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Not currently drawing benefits. Cash balance plan is through the partnership/firm and continues accruing while employed there. Providers to be verified; IRA may be at Vanguard and 401(k) may be at Fidelity or Schwab.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable portfolio",
+      "provider": "",
+      "value": "$3,500,000-$4,000,000 (approx.)"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Municipal bond portfolio",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash and near-cash reserves",
+      "provider": "",
+      "value": "$500,000-$600,000 (approx.)"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Private equity fund",
+      "provider": "",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "Diversified taxable assets including U.S. equities, some international exposure, municipal bond funds, and cash reserves. Municipal bonds are primarily for tax efficiency and may sit in a managed account under the broader taxable umbrella for reporting. Small private equity exposure; no crypto. Assets are split across custodians. Earlier cash reserve estimate was around $400,000, with broader cash and near-cash estimated at $500,000-$600,000.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues. Walks regularly, has standard annual checkups, blood pressure is fine, and had appendix removed years ago.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No current need",
+    "long_term_care_explanation": "No current long-term care need, but wants to plan ahead and maintain liquidity for possible future care needs.",
+    "will_exists": "Yes",
+    "information_about_will": "Will exists and was updated in 2022.",
+    "power_of_attorney": "Yes, durable power of attorney",
+    "details_of_individual_with_power_of_attorney": "Laura Mercer (sister), based in Boston, named on the financial side. Client believes a medical power of attorney/health proxy may also exist but this needs to be verified."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Preserve lifestyle; maintain regular charitable giving in a more structured way; improve tax efficiency; review property ownership/structure for the New York home, Palm Beach condo, and Nantucket vacation property; and maintain sufficient liquidity for possible future care needs. Immediate priorities are property structure and tax efficiency, followed by liquidity planning."
+}

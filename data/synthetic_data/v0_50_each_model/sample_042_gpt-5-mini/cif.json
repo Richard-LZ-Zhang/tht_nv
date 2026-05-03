@@ -1,0 +1,210 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "Andrew",
+    "last_name": "Harrison",
+    "known_as": "David",
+    "pronouns": null,
+    "date_of_birth": "1958-10-12",
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": null,
+    "marital_status": "Widowed",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "SW1V 3QQ",
+    "house_name_or_number": "12",
+    "street_name": "St. James's Gate",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "London",
+    "county": "Greater London",
+    "country": "United Kingdom",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired (formerly civil servant)",
+    "desired_retirement_age": null,
+    "occupation": "Retired Senior Policy Advisor",
+    "employer": "Civil Service (formerly senior policy advisor)",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Civil Service Pension",
+      "amount": null,
+      "frequency": "annually",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": null,
+      "frequency": "annually",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Private SIPP drawdown (planned modest withdrawals)",
+      "amount": null,
+      "frequency": null,
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income (portfolio)",
+      "amount": null,
+      "frequency": "annually",
+      "net_or_gross": null,
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Client wishes to take modest drawdown from SIPP to maintain comfortable lifestyle and cover travel.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Council Tax",
+        "amount": null,
+        "frequency": "annually",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "client1",
+        "name": "Building & Contents Insurance",
+        "amount": null,
+        "frequency": "annually",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "client1",
+        "name": "Service charge (leasehold)",
+        "amount": null,
+        "frequency": "annually",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Civil Service Defined Benefit",
+      "provider": "DWP Pension Service",
+      "value": "£650,000",
+      "policy_number": "CS-19851234"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Personal SIPP (drawdown)",
+      "provider": "AJ Bell",
+      "value": "£220,000",
+      "policy_number": "SIPP-458712"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Final Salary (previous local government)",
+      "provider": "Local Government Pension Scheme",
+      "value": "£310,000",
+      "policy_number": "LGPS-77219"
+    }
+  ],
+  "pensions_notes": "Client receives guaranteed defined benefit income and maintains SIPP for flexible withdrawals.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "£185,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "General Investment Account",
+      "provider": "Interactive Investor",
+      "value": "£120,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£45,000"
+    }
+  ],
+  "savings_and_investments_notes": "Portfolio allocated to generate some income; client prefers low to medium risk.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally fit, occasional arthritis in knees; attends routine check-ups.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place dated 2019; executor is named solicitor",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve capital and generate sustainable income to maintain travel and lifestyle. Review SIPP drawdown strategy and estate planning to pass assets tax-efficiently to two adult children."
+}

@@ -1,0 +1,201 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1957-04-18",
+    "place_of_birth": "Leeds",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07123 456789",
+    "email_address": "david.hughes@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Susan",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1959-09-02",
+    "place_of_birth": "Bradford",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07123 654321",
+    "email_address": "susan.hughes@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owns outright",
+    "postcode": "LS15 8QH",
+    "house_name_or_number": "24",
+    "street_name": "Beechwood Crescent",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "West Yorkshire",
+    "country": "UK",
+    "move_in_date": "2004-06-14",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Emily Hughes",
+      "date_of_birth": "1998-11-07",
+      "dependent_until": "2026-06-30"
+    },
+    {
+      "name": "Thomas Hughes",
+      "date_of_birth": "2001-03-21",
+      "dependent_until": "2028-07-31"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 12 34 56 C",
+    "employment_status": "Retired",
+    "desired_retirement_age": "66",
+    "occupation": "Former local authority housing manager",
+    "employer": "Leeds City Council",
+    "employment_started": "1982-09-06",
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Retired in 2023; now receives public sector pension and State Pension."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 65 43 21 D",
+    "employment_status": "Retired",
+    "desired_retirement_age": "65",
+    "occupation": "Former HGV fleet coordinator",
+    "employer": "Northern Freight Services Ltd",
+    "employment_started": "1981-05-11",
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Retired in 2024; occasional part-time consultancy for a local transport firm."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Local Government Pension",
+      "amount": "£1,450",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Occupational Pension",
+      "amount": "£980",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "State Pension",
+      "amount": "£1,550",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Income is sufficient to cover day-to-day living costs, with modest surplus for savings and holidays.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£220",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "until 2027"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£168",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and broadband",
+        "amount": "£240",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": "West Yorkshire Pension Fund",
+      "value": "£265,000",
+      "policy_number": "LG-482719"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined contribution",
+      "provider": "Aviva",
+      "value": "£168,000",
+      "policy_number": "AV-993204"
+    }
+  ],
+  "pensions_notes": "Both clients are drawing pension income; no additional contributions planned.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£24,500"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Easy-access savings account",
+      "provider": "Barclays",
+      "value": "£18,200"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency savings held mainly in cash for flexibility.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally fit, with managed high blood pressure.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills prepared in 2022.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is appointed attorney for the other; daughter Emily named as replacement attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good overall health; mild arthritis in hands.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills prepared in 2022.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is appointed attorney for the other; daughter Emily named as replacement attorney."
+  },
+  "objectives": "We want to make sure our income is secure throughout retirement and keep some savings available for home repairs and helping the children where needed. We are also interested in reviewing whether our cash savings should be kept as they are or placed more efficiently for the short to medium term."
+}

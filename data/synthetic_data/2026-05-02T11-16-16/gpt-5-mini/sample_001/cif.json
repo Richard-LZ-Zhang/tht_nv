@@ -1,0 +1,224 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Sophie",
+    "middle_names": "A.",
+    "last_name": "Reynolds",
+    "known_as": "Sophie",
+    "pronouns": "she/her",
+    "date_of_birth": "1993",
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Morris",
+    "known_as": "Dan",
+    "pronouns": "he/him",
+    "date_of_birth": "1986",
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged primary residence (since 2018); own 2 buy-to-let properties",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Chelsea, London",
+    "county": "Greater London",
+    "country": "United Kingdom",
+    "move_in_date": "2018",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Associate, Corporate Law",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Frequently travels for work."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Operations Manager",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Occasional vaper."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£120,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£55,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income (2 BTL)",
+      "amount": "£18,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage 1",
+        "amount": "£1,200",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage 2",
+        "amount": "£950",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Primary residence mortgage",
+        "amount": "£2,750",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax & utilities (estimate)",
+        "amount": "£450",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace defined contribution",
+      "provider": "Aviva",
+      "value": "£420,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Personal SIPP",
+      "provider": "Hargreaves Lansdown",
+      "value": "£320,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace pension",
+      "provider": "Standard Life",
+      "value": "£85,000",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Former employer DB transfer value (consolidated)",
+      "provider": null,
+      "value": "£250,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Investment portfolio (UK & global equities, bonds)",
+      "provider": "Fidelity",
+      "value": "£1,200,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Hargreaves Lansdown",
+      "value": "£125,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Equity property portfolio (2 buy-to-let)",
+      "provider": "Private",
+      "value": "£1,100,000"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Cash ISA / emergency fund",
+      "provider": "Unknown",
+      "value": "£45,000"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "",
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "Occasional vaper",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "",
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Preserve capital with tax-efficient growth, reduce concentrated property exposure (consider selling one buy-to-let as a hedge against market volatility), consolidate pensions into more tax-efficient wrappers, update estate planning to reflect current holdings and review wills. Plan for retirement around age 65."
+}

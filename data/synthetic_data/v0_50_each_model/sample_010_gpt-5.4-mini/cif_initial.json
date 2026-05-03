@@ -1,0 +1,198 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Dave",
+    "pronouns": "",
+    "date_of_birth": "1962-08-14",
+    "place_of_birth": "Manchester",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07 9123 4567",
+    "email_address": "david.hughes@example.co.uk"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Helen",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1956-03-22",
+    "place_of_birth": "Leeds",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07 9988 7766",
+    "email_address": "helen.hughes@example.co.uk"
+  },
+  "current_address": {
+    "ownership_status": "Private rented",
+    "postcode": "M14 5GD",
+    "house_name_or_number": "24",
+    "street_name": "Oakwood Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Manchester",
+    "county": "Greater Manchester",
+    "country": "UK",
+    "move_in_date": "2019-09-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 12 34 56 C",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Senior software support analyst",
+    "employer": "Northstar Systems Ltd",
+    "employment_started": "2020-05-18",
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Works hybrid; role focused on internal systems support and small automation projects."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "NA 65 43 21 D",
+    "employment_status": "Retired",
+    "desired_retirement_age": "64",
+    "occupation": "Former local authority administrator",
+    "employer": "Leeds City Council",
+    "employment_started": "1980-09-01",
+    "highest_rate_of_tax_paid": "Basic rate",
+    "notes": "Receives a small local government pension and occasional part-time bookkeeping work."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Net salary",
+      "amount": "£2,850",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Local government pension",
+      "amount": "£680",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Part-time bookkeeping",
+      "amount": "£220",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "variable"
+    }
+  ],
+  "incomes_notes": "Household income is modest and closely matches monthly outgoings.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Credit card minimum payments",
+        "amount": "£85",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "£1,050",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£162",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Gas and electricity",
+        "amount": "£165",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Aviva",
+      "value": "£22,400",
+      "policy_number": "AV-7749201"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": "Greater Manchester Pension Fund",
+      "value": "£71,500",
+      "policy_number": "GMPF-118204"
+    }
+  ],
+  "pensions_notes": "Pension provision is limited for client 1; client 2 has a small defined benefit income in payment.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Barclays",
+      "value": "£1,900"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": "NS&I",
+      "value": "£500"
+    }
+  ],
+  "savings_and_investments_notes": "Low emergency savings; no significant investments or ISAs identified.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy; mild lower back stiffness from desk work.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place, reviewed in 2021.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Managed high blood pressure, under GP review.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will drafted with spouse as sole beneficiary.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "They would like help budgeting month to month, reducing reliance on credit cards, and understanding whether they can build a small emergency fund before retirement."
+}

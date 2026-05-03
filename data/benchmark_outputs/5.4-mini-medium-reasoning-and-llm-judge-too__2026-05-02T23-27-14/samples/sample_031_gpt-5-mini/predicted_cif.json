@@ -1,0 +1,195 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": "R.",
+    "last_name": "Hernandez",
+    "known_as": "Dan",
+    "pronouns": null,
+    "date_of_birth": "1976-04-12",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Margaret",
+    "middle_names": "L.",
+    "last_name": "Foster",
+    "known_as": "Maggie",
+    "pronouns": null,
+    "date_of_birth": "1968-11-03",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": null,
+    "house_name_or_number": "1423",
+    "street_name": "Lakeside Drive",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "San Antonio",
+    "county": null,
+    "country": "United States",
+    "move_in_date": "2015",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Isabella Hernandez",
+      "date_of_birth": "2011",
+      "dependent_until": null
+    },
+    {
+      "name": "Lucas Hernandez",
+      "date_of_birth": "2008",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Early sixties",
+    "occupation": "Elementary school teacher",
+    "employer": "San Antonio Independent School District",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Gross salary $52,800 per year. Contributing about 5% to a Vanguard 403(b) through payroll. School offers employer pension contributions/match, exact percentage unknown."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": null,
+    "occupation": "Paralegal",
+    "employer": "Garcia & Bloom LLP",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Gross salary around $28,500 per year. Contributing about 3% to a workplace Fidelity 401(k). Employer offers a small match, exact percentage unknown."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$52,800",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$28,500",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "joint",
+      "name": "Child tax credit / children-related credit",
+      "amount": "$1,200",
+      "frequency": "Annual",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car loan",
+        "amount": "$320",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "$1,250",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance and property tax / escrow",
+        "amount": "$300",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "403(b)",
+      "provider": "Vanguard",
+      "value": "$18,400",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$12,200",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Employer plans; policy/account numbers not available during the call. Beneficiary details and up-to-date plan information to be checked.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Emergency savings account",
+      "provider": null,
+      "value": "$3,200"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency savings held in a regular savings account with liquid access. Couple also discussed starting a 529 college savings plan, but no account exists yet.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": null,
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "High blood pressure managed with medication.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": null,
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build an emergency fund to around $6,000-$8,000, pay down the $2,000 credit card debt, start college savings for the children (likely via a 529 plan), review retirement readiness and pension contributions, and arrange wills and powers of attorney."
+}

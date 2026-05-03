@@ -1,0 +1,194 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Jennifer",
+    "middle_names": "Anne",
+    "last_name": "Harris",
+    "known_as": "Jenny",
+    "pronouns": null,
+    "date_of_birth": "1977-03-10",
+    "place_of_birth": "United States",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": null,
+    "marital_status": "Divorced",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Columbus",
+    "county": "Ohio",
+    "country": "United States",
+    "move_in_date": "2021-06",
+    "previous_addresses": "Previously lived in a different part of Columbus."
+  },
+  "dependants": [
+    {
+      "name": "Ethan",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Mia",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": null,
+    "employment_status": "Full time employed",
+    "desired_retirement_age": null,
+    "occupation": "Quality control engineer",
+    "employer": "MidWest Auto Components, Inc.",
+    "employment_started": "2019",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Day shift."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£6,250",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child support",
+      "amount": "£450",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Annual bonus",
+      "amount": "",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Occasional"
+    }
+  ],
+  "incomes_notes": "Occasional annual bonus is variable and not guaranteed.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "£385",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "About 2 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£1,650",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "£300-£350",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Seasonal variation"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "£48,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client also mentioned a possible small old workplace pension pot from a previous warehouse job, provider and value unknown.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings",
+      "provider": "Savings account",
+      "value": "£12,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "£8,300"
+    }
+  ],
+  "savings_and_investments_notes": "Client also referred to the 401(k) above and said she has no other investments such as brokerage, crypto, or stocks. Deposit fund for a future home is mentally ringfenced but not kept in a separate account.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally good health; no major ongoing conditions or medication mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care needs mentioned.",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place after divorce, naming sister first and brother as backup guardians for the children.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Protect the family and children, keep retirement on track, and save for a house deposit over the next three to five years. Wants sensible protection without paying too much."
+}

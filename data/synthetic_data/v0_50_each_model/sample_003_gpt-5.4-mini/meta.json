@@ -1,0 +1,13 @@
+{
+  "sample_id": "sample_003_gpt-5.4-mini",
+  "seed": "run-2026-05-02:3",
+  "model": "gpt-5.4-mini",
+  "scenario": {
+    "country": "US",
+    "household": "single_parent",
+    "client_1_age_bracket": "25-34",
+    "wealth_tier": "high_net_worth (multiple properties, significant investments, sizeable pensions)",
+    "client_1_occupation_sector": "non-profit / charity"
+  },
+  "style_example_source": "synthetic_transcript1"
+}

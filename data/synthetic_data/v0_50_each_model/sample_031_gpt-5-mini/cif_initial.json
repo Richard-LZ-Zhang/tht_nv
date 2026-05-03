@@ -1,0 +1,195 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "R.",
+    "last_name": "Hernandez",
+    "known_as": "Dan",
+    "pronouns": "he/him",
+    "date_of_birth": "1976-04-12",
+    "place_of_birth": "San Antonio, TX",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "M",
+    "marital_status": "Married",
+    "home_phone": "(210) 555-0142",
+    "mobile_phone": "(210) 555-0198",
+    "email_address": "dan.hernandez@example.com"
+  },
+  "client_2": {
+    "title": "Ms",
+    "first_name": "Margaret",
+    "middle_names": "L.",
+    "last_name": "Foster",
+    "known_as": "Maggie",
+    "pronouns": "she/her",
+    "date_of_birth": "1968-11-03",
+    "place_of_birth": "Austin, TX",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "F",
+    "marital_status": "Married",
+    "home_phone": "(210) 555-0142",
+    "mobile_phone": "(512) 555-0234",
+    "email_address": "margaret.foster@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "78212",
+    "house_name_or_number": "1423",
+    "street_name": "Lakeside Drive",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Antonio",
+    "county": "Bexar County",
+    "country": "United States",
+    "move_in_date": "2015-08-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Isabella Hernandez",
+      "date_of_birth": "2011-06-21",
+      "dependent_until": "2029-06-01"
+    },
+    {
+      "name": "Lucas Hernandez",
+      "date_of_birth": "2008-02-14",
+      "dependent_until": "2026-06-01"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Public School Teacher (Elementary)",
+    "employer": "San Antonio Independent School District",
+    "employment_started": "2003-09-02",
+    "highest_rate_of_tax_paid": "22%",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Part-time",
+    "desired_retirement_age": "67",
+    "occupation": "Paralegal",
+    "employer": "Garcia & Bloom LLP",
+    "employment_started": "1999-05-15",
+    "highest_rate_of_tax_paid": "24%",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Annual Salary",
+      "amount": "$52,800",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Part-time Salary",
+      "amount": "$28,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Child Tax Credit / Support",
+      "amount": "$1,200",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan (Toyota Camry)",
+        "amount": "$320",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "$1,250",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance / property tax (estimate)",
+        "amount": "$300",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "403(b)",
+      "provider": "Vanguard",
+      "value": "$18,400",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$12,200",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account (emergency)",
+      "provider": "Chase",
+      "value": "$3,200"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Occasional seasonal allergies, otherwise fit.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "High blood pressure managed with medication.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build a small emergency fund, reduce consumer debt and set aside college savings for children. Review retirement savings to ensure basic income in retirement."
+}

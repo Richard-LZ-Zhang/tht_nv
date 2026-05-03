@@ -1,0 +1,201 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Robert",
+    "middle_names": "",
+    "last_name": "Henderson",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "USA",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "617-555-0123",
+    "email_address": "robert.henderson@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Angela",
+    "middle_names": "",
+    "last_name": "Henderson",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "USA",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "617-555-0456",
+    "email_address": "angela.henderson@gmail.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned with a mortgage",
+    "postcode": "02116",
+    "house_name_or_number": "42",
+    "street_name": "Commonwealth Avenue",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Boston",
+    "county": "",
+    "country": "USA",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Emily Henderson",
+      "date_of_birth": "",
+      "dependent_until": "June 30, 2026"
+    },
+    {
+      "name": "James Henderson",
+      "date_of_birth": "",
+      "dependent_until": "June 30, 2034"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": "",
+    "employment_status": "Semi-retired",
+    "desired_retirement_age": "65",
+    "occupation": "Consultant; formerly bank executive",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Semi-retired. Does consulting on the side. Plans to continue consulting around retirement age. Consulting income is variable."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "67",
+    "occupation": "Process Engineer",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Contributes to employer 401(k) and receives employer match; exact rate not confirmed."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Company pension",
+      "amount": "$28,500",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Consulting income",
+      "amount": "$7,200",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$85,000",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from condo",
+      "amount": "$6,000",
+      "frequency": "Annual",
+      "net_or_gross": "Net-ish",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Robert's consulting income is variable; $7,200 was last year's figure and may be higher or lower. Rental income is from a condo and is managed by a property manager; lease ends next June but renewal is expected.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "$1,250",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax and insurance",
+        "amount": "$650",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit / company pension",
+      "provider": "",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "",
+      "value": "$62,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Robert has a defined benefit company pension paying $28,500 annually; pot value/provider not available. Angela's 401(k) provider may be Vanguard, but this was not confirmed and statements will be requested.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": "",
+      "value": "$18,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage account",
+      "provider": "",
+      "value": "$34,250"
+    }
+  ],
+  "savings_and_investments_notes": "Brokerage account holds a mix of equities, individual stocks, and funds. Clients want a modest de-risking toward lower volatility/capital preservation, with flexibility to draw in retirement if needed. They prefer diversified funds/ETFs and have a soft preference to avoid tobacco and high-carbon investments.",
+  "health_client_1": {
+    "current_state_of_health": "Generally good health",
+    "state_of_health_explanation": "No major health issues disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "Nothing at the moment.",
+    "will_exists": "Yes",
+    "information_about_will": "Wills in place; spouse first, then children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Angela Henderson has power of attorney for Robert."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Generally good health",
+    "state_of_health_explanation": "No major health issues disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "Nothing at the moment.",
+    "will_exists": "Yes",
+    "information_about_will": "Wills in place; spouse first, then children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Robert Henderson has power of attorney for Angela."
+  },
+  "objectives": "Top up retirement income while preserving capital; pay off the mortgage within 10 years if possible; fund college/education costs for the children, especially Emily in the near term; modestly reduce downside risk in the joint brokerage account; maintain liquidity/emergency reserves; keep the plan simple and low cost, with a balanced approach that does not aggressively sell investments to clear the mortgage."
+}

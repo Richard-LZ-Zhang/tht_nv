@@ -1,0 +1,204 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Jessica",
+    "middle_names": "",
+    "last_name": "Martinez",
+    "known_as": "Jess",
+    "pronouns": "",
+    "date_of_birth": "1991-08-14",
+    "place_of_birth": "San Antonio, TX",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Divorced",
+    "home_phone": "",
+    "mobile_phone": "(210) 555-0147",
+    "email_address": "jessica.martinez@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "78207",
+    "house_name_or_number": "214",
+    "street_name": "W Commerce St",
+    "address_line_3": "Apt 3B",
+    "address_line_4": "",
+    "town_city": "San Antonio",
+    "county": "Bexar County",
+    "country": "US",
+    "move_in_date": "2023-04-01",
+    "previous_addresses": "Moved from an apartment in the same area after divorce."
+  },
+  "dependants": [
+    {
+      "name": "Lily Martinez",
+      "date_of_birth": "2017-06-23",
+      "dependent_until": "2036-06-30"
+    },
+    {
+      "name": "Ethan Martinez",
+      "date_of_birth": "2019-11-05",
+      "dependent_until": "2037-11-30"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "62",
+    "occupation": "Police officer",
+    "employer": "San Antonio Police Department",
+    "employment_started": "2018-09-10",
+    "highest_rate_of_tax_paid": "12%",
+    "notes": "Works rotating shifts; overtime is variable and not guaranteed each month."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$3,850",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Overtime pay",
+      "amount": "$450",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "average"
+    },
+    {
+      "owner": "joint",
+      "name": "Child support",
+      "amount": "$300",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Income is enough to cover essentials, but budgeting is tight and savings are limited.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "$325",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Credit card minimum payment",
+        "amount": "$85",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,450",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "$210",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "average"
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries and household bills",
+        "amount": "$750",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "average"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "City of San Antonio Deferred Compensation Plan",
+      "value": "$12,400",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Contributes at a low level when cash flow allows.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Savings account",
+      "provider": "Ally Bank",
+      "value": "$1,850"
+    }
+  ],
+  "savings_and_investments_notes": "Small emergency fund only; no other investments currently.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major medical issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Wants to build a small emergency fund, reduce credit card debt, and save for the children’s education while keeping monthly payments affordable."
+}

@@ -1,0 +1,181 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Robert",
+    "middle_names": "James",
+    "last_name": "Harris",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1954-08-19",
+    "place_of_birth": "Boston, MA",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(617) 555-0184",
+    "email_address": "robert.harris@example.com"
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Linda",
+    "middle_names": "Marie",
+    "last_name": "Harris",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1956-03-02",
+    "place_of_birth": "Providence, RI",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(617) 555-0139",
+    "email_address": "linda.harris@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Own outright",
+    "postcode": "02138",
+    "house_name_or_number": "24",
+    "street_name": "Maple Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Cambridge",
+    "county": "Middlesex County",
+    "country": "United States",
+    "move_in_date": "2002-06-14",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "65",
+    "occupation": "Former high school history teacher",
+    "employer": "Cambridge Public Schools (retired)",
+    "employment_started": "1980-09-01",
+    "highest_rate_of_tax_paid": "22%",
+    "notes": "Receives a small teacher pension and part-time tutoring income."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "66",
+    "occupation": "Former library administrator",
+    "employer": "Boston Public Library (retired)",
+    "employment_started": "1982-05-10",
+    "highest_rate_of_tax_paid": "22%",
+    "notes": "Retired in 2020."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State teacher pension",
+      "amount": "$2,450",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Public sector pension",
+      "amount": "$1,650",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "current"
+    },
+    {
+      "owner": "joint",
+      "name": "Social Security benefits",
+      "amount": "$3,200",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Robert also earns around $4,000 per year tutoring local students and helping with exam preparation.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax",
+        "amount": "$625",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance and maintenance",
+        "amount": "$310",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "Massachusetts Teachers' Retirement System",
+      "value": "$310,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": "City of Boston Retirement System",
+      "value": "$245,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both pensions are already in payment.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings account",
+      "provider": "Citizens Bank",
+      "value": "$68,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "IRA",
+      "provider": "Fidelity",
+      "value": "$142,000"
+    }
+  ],
+  "savings_and_investments_notes": "Mostly cash savings and moderate retirement accounts; no significant borrowing.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills prepared in 2019.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is named as attorney for the other, with daughter as backup."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills prepared in 2019.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse is named as attorney for the other, with daughter as backup."
+  },
+  "objectives": "Review retirement income sustainability and keep a portion of savings accessible for home upkeep and travel. They would also like to confirm beneficiary nominations and make sure their wills and powers of attorney are up to date."
+}

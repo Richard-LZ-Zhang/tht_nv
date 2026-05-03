@@ -1,0 +1,196 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Sarah",
+    "middle_names": "",
+    "last_name": "Miller",
+    "known_as": "Sarah",
+    "pronouns": "",
+    "date_of_birth": "1976-09-14",
+    "place_of_birth": "Leeds",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Separated",
+    "home_phone": "",
+    "mobile_phone": "07714 582391",
+    "email_address": "sarah.miller84@example.co.uk"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Private rent",
+    "postcode": "LS9 7QB",
+    "house_name_or_number": "24",
+    "street_name": "Grove Terrace",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "West Yorkshire",
+    "country": "UK",
+    "move_in_date": "2021-06-18",
+    "previous_addresses": "Rented flat in Bradford; previously lived with parents in Wakefield"
+  },
+  "dependants": [
+    {
+      "name": "Emily Miller",
+      "date_of_birth": "2011-03-22",
+      "dependent_until": "2029-06-30"
+    },
+    {
+      "name": "Jacob Miller",
+      "date_of_birth": "2014-11-05",
+      "dependent_until": "2032-06-30"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 18 46 72 C",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "67",
+    "occupation": "HGV driver",
+    "employer": "Northern Freight Logistics Ltd",
+    "employment_started": "2018-04-09",
+    "highest_rate_of_tax_paid": "20% basic rate",
+    "notes": "Regular overtime available but inconsistent due to delivery volumes."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Take-home pay",
+      "amount": "£2,150",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child maintenance",
+      "amount": "£320",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Income is just enough to cover essentials; client relies on careful budgeting and occasional overtime.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£248",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Store card minimum payment",
+        "amount": "£42",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£925",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£164",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Gas and electricity",
+        "amount": "£168",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "The People's Pension",
+      "value": "£6,400",
+      "policy_number": "PP-481927"
+    }
+  ],
+  "pensions_notes": "Small pot only; contributions were paused briefly during a period of reduced hours.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings",
+      "provider": "Barclays",
+      "value": "£850"
+    }
+  ],
+  "savings_and_investments_notes": "Very limited emergency savings held in a current account-linked savings pot.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build a small emergency fund, reduce monthly outgoings where possible, and make sure the children are protected financially if anything happens to me."
+}

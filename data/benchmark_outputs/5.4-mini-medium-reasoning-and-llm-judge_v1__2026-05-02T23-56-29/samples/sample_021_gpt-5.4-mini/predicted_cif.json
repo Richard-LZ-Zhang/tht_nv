@@ -1,0 +1,184 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Andrew",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Andy",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Helen",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "2004",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Software engineer",
+    "employer": "Various employers",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired in 2024."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Primary school teacher",
+    "employer": "Various schools",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired; worked in primary education. Uses Teachers' Pensions."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "",
+      "frequency": "4 weekly",
+      "net_or_gross": "",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Teachers' Pensions",
+      "amount": "£16,000",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Savings interest",
+      "amount": "around £300",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Andy receives state pension income. Helen receives Teachers' Pensions defined benefit income. They also receive modest savings interest from cash holdings, described as nearer a few hundred pounds a year.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£340",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "12 months"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "House maintenance/repairs",
+        "amount": "",
+        "frequency": "irregular",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution",
+      "provider": "Legal & General",
+      "value": "£42,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit",
+      "provider": "Teachers' Pensions",
+      "value": "£16,000 p.a. gross",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Andy has a workplace defined contribution pension with Legal & General, currently not being drawn from. Helen has a Teachers' Pensions defined benefit pension in payment and took the standard lump sum at retirement.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA and savings account",
+      "provider": "",
+      "value": "£58,000-£59,000"
+    }
+  ],
+  "savings_and_investments_notes": "Cash is held jointly in a Cash ISA and savings account. No other investments, shares, bonds, premium bonds, or investment risk appetite were reported.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care concerns reported.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills, updated in 2022. Everything to each other first, then to the children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Both clients have lasting powers of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No complaints reported.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care concerns reported.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills, updated in 2022. Everything to each other first, then to the children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Both clients have lasting powers of attorney in place."
+  },
+  "objectives": "Review retirement income sustainability, cash positioning, and estate planning/inheritance tax. They want to know if their cash can be used more efficiently without taking on investment risk, and whether the current wills and planning still make sense."
+}

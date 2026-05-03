@@ -1,0 +1,188 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Natalie",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Nat",
+    "pronouns": "",
+    "date_of_birth": "14 May 1984",
+    "place_of_birth": "Leeds",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Separated",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Private rent",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "Moor Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "",
+    "country": "United Kingdom",
+    "move_in_date": "2021",
+    "previous_addresses": "Previously lived in a smaller flat in Bramley, Leeds, after the separation."
+  },
+  "dependants": [
+    {
+      "name": "Elliot",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Mia",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United Kingdom",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "65",
+    "occupation": "Police Sergeant",
+    "employer": "West Yorkshire Police",
+    "employment_started": "Early 2000s",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Directly employed by West Yorkshire Police. Exact employment start year not remembered."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£3,250",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Overtime",
+      "amount": "£250",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Average / variable ongoing"
+    }
+  ],
+  "incomes_notes": "Main earned income only. Client mentioned child benefit exists but no amount was provided. Child maintenance is informal/unreliable and client does not want to depend on it.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£210",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "18 months remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£895",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£168",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Gas and electric",
+        "amount": "£145",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Current average / ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution workplace pension",
+      "provider": "West Yorkshire Pension Fund",
+      "value": "£28,400",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client stated this is the only meaningful confirmed pension pot. No transfers in or out. Standard workplace contributions only; no AVCs. Client mentioned there may be tiny old pension bits from past jobs but nothing known or meaningful.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Barclays",
+      "value": "£7,800"
+    }
+  ],
+  "savings_and_investments_notes": "Barclays cash ISA is the main emergency savings pot and is instant access. No other meaningful savings or investments in client's name. Children's small accounts contain birthday money and are not counted by client.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Client reports good general health with no long-term conditions, no major medical history, and no significant absences. Tired/stressed due to work and parenting but nothing diagnosed. Past C-section with Mia noted. No hazardous hobbies.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "No will in place. Client wants the children looked after properly and money to go to them. Likely guardians would be sister, or mother and sister together. Client does not want ex-partner to be the main decision-maker.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Priority order: protection first, then pension, then savings. Client wants life cover and income protection so the children would be financially okay if anything happened to her or if illness/injury stopped her working. She wants a pension review to check whether she is on track for retirement around age 65, to build a larger emergency cash buffer targeting roughly three months of bills initially and eventually six months, and to start planning for university costs/help for both Elliot and Mia."
+}

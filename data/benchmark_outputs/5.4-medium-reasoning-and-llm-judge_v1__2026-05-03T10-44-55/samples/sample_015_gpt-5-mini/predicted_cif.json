@@ -1,0 +1,207 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Margaret",
+    "middle_names": "E.",
+    "last_name": "Turner",
+    "known_as": "Maggie",
+    "pronouns": "",
+    "date_of_birth": "18 April 1959",
+    "place_of_birth": "Croydon",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Separated",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Council tenant",
+    "postcode": "SE12 8AB",
+    "house_name_or_number": "12",
+    "street_name": "Highfield Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Oliver Turner",
+      "date_of_birth": "3 September 2011",
+      "dependent_until": "2028"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": "",
+    "occupation": "School administrative assistant",
+    "employer": "London Borough of Lewisham",
+    "employment_started": "Started at age 62",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Works about 18 hours a week; part-time to help with childcare and supplement state pension income."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£9,600",
+      "frequency": "Annual",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Part-time salary",
+      "amount": "£8,640",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child Benefit",
+      "amount": "£1,915",
+      "frequency": "Annual",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Client does not receive Universal Credit, disability benefits, or carers payments. She believes she may be entitled to Pension Credit but has not applied. She may receive a small council tax reduction, amount unknown.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£120",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "2 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Council rent",
+        "amount": "£600",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£1,200",
+        "frequency": "Annual",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Gas and electric",
+        "amount": "£250",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "£300-£400",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Mobile phone",
+        "amount": "£10",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Local Government Pension Scheme (LGPS)",
+      "provider": "London Borough of Lewisham",
+      "value": "£14,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client says LGPS is the main pension and is not yet drawing benefits from it. Statement figure may not clearly represent the eventual defined benefit value; adviser to request forecast. Client mentioned there might be a small earlier workplace pension somewhere but was unsure.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings / current account",
+      "provider": "",
+      "value": "£1,200"
+    }
+  ],
+  "savings_and_investments_notes": "Accessible cash held in a normal current account. No ISA. Client prefers low-risk easy-access cash savings and does not want stocks or high-risk investments.",
+  "health_client_1": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Mild hypertension, controlled with medication.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic/simple will in place; client says her sister is named to take care of Oliver if something happened.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Keep housing stable; cover Oliver's schooling costs including uniforms and travel; build a small emergency buffer of around one to two months' outgoings; avoid high-risk investments and use low-risk easy-access savings instead; check benefit entitlements including Pension Credit, council tax reduction, discretionary housing payments and local/uniform grants; understand LGPS benefits and whether any safe pension top-up options are available; consider updating will/LPA arrangements."
+}

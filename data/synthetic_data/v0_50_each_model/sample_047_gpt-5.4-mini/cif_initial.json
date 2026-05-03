@@ -1,0 +1,228 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Richard",
+    "middle_names": "",
+    "last_name": "Pembroke",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1957-04-18",
+    "place_of_birth": "Bristol",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07721 458932",
+    "email_address": "richard.pembroke@example.com"
+  },
+  "client_2": {
+    "title": "Dr",
+    "first_name": "Helen",
+    "middle_names": "",
+    "last_name": "Pembroke",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1959-09-03",
+    "place_of_birth": "Leeds",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07784 216507",
+    "email_address": "helen.pembroke@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "SW3 4TS",
+    "house_name_or_number": "18",
+    "street_name": "Eaton Terrace",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "United Kingdom",
+    "move_in_date": "2016-08-12",
+    "previous_addresses": "Former main residence in Bristol; holiday apartment in Bath."
+  },
+  "dependants": [
+    {
+      "name": "Sophie Pembroke",
+      "date_of_birth": "1996-02-14",
+      "dependent_until": "2025-06-30"
+    },
+    {
+      "name": "Thomas Pembroke",
+      "date_of_birth": "1999-11-27",
+      "dependent_until": "2026-09-30"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ 12 34 56 C",
+    "employment_status": "Retired",
+    "desired_retirement_age": "66",
+    "occupation": "Former hotel and restaurant business owner",
+    "employer": "",
+    "employment_started": "1984-05-01",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Sold a family hospitality group in 2022; now receives investment income and director fees from a remaining property company."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "AB 98 76 54 D",
+    "employment_status": "Retired",
+    "desired_retirement_age": "65",
+    "occupation": "Former university lecturer",
+    "employer": "University of Manchester",
+    "employment_started": "1986-09-01",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Retired from academia in 2021; occasional paid seminar work and advisory roles."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State pension",
+      "amount": "£1,020",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "State pension",
+      "amount": "£980",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Investment portfolio income",
+      "amount": "£42,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Additional income includes rental profits from two residential properties and occasional consultancy fees.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage",
+        "amount": "£1,850",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "5 years"
+      },
+      {
+        "owner": "joint",
+        "name": "Equity release interest",
+        "amount": "£420",
+        "frequency": "monthly",
+        "priority": "low",
+        "timeframe": "10 years"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Ground rent and service charge",
+        "amount": "£780",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "House insurance",
+        "amount": "£95",
+        "frequency": "monthly",
+        "priority": "low",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution",
+      "provider": "Aviva",
+      "value": "£860,000",
+      "policy_number": "AV-4482197"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit",
+      "provider": "Teachers' Pension Scheme",
+      "value": "£520,000",
+      "policy_number": "TPS-771204"
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Self-invested personal pension",
+      "provider": "Hargreaves Lansdown",
+      "value": "£310,000",
+      "policy_number": "HL-9064431"
+    }
+  ],
+  "pensions_notes": "Both clients also have preserved workplace pensions from earlier careers.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Nationwide",
+      "value": "£180,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": "Interactive Investor",
+      "value": "£520,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment portfolio",
+      "provider": "Rathbones",
+      "value": "£1,250,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Holiday let property equity",
+      "provider": "",
+      "value": "£980,000"
+    }
+  ],
+  "savings_and_investments_notes": "Includes two residential buy-to-let properties in addition to listed investments and cash reserves.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally well; mild osteoarthritis in knees.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Updated mirror wills in place, reviewed in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Each spouse named as attorney for the other, with eldest daughter as replacement attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Excellent overall; controlled hypertension.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills held with solicitor in London.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Same lasting powers of attorney as client 1."
+  },
+  "objectives": "Preserve wealth for retirement income, review pension drawdown and inheritance tax planning, and pass assets efficiently to children while retaining flexibility for travel and care costs."
+}

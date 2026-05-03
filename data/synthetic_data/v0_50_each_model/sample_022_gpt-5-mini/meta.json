@@ -1,0 +1,15 @@
+{
+  "sample_id": "sample_022_gpt-5-mini",
+  "seed": "run-2026-05-02:22",
+  "model": "gpt-5-mini",
+  "scenario": {
+    "country": "US",
+    "household": "retired_couple",
+    "client_1_age_bracket": "65-74",
+    "wealth_tier": "modest (tight monthly budget; little savings)",
+    "client_1_occupation_sector": "finance / banking",
+    "client_2_age_bracket": "65-74",
+    "client_2_occupation_sector": "retired"
+  },
+  "style_example_source": "synthetic_transcript1"
+}

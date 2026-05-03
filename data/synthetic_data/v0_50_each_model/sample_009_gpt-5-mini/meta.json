@@ -1,0 +1,13 @@
+{
+  "sample_id": "sample_009_gpt-5-mini",
+  "seed": "run-2026-05-02:9",
+  "model": "gpt-5-mini",
+  "scenario": {
+    "country": "UK",
+    "household": "solo",
+    "client_1_age_bracket": "45-54",
+    "wealth_tier": "high_net_worth (multiple properties, significant investments, sizeable pensions)",
+    "client_1_occupation_sector": "skilled trades / construction"
+  },
+  "style_example_source": "synthetic_transcript1"
+}

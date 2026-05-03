@@ -1,0 +1,203 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Ethan",
+    "middle_names": "Michael",
+    "last_name": "Garcia",
+    "known_as": "Ethan",
+    "pronouns": "he/him",
+    "date_of_birth": "July 15, 1994",
+    "place_of_birth": "San Francisco, California",
+    "nationality": "",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "+1 415 555 0184",
+    "email_address": "ethan.garcia@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned, primary residence",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "7th Street",
+    "address_line_3": "SoMa",
+    "address_line_4": "",
+    "town_city": "San Francisco",
+    "county": "California",
+    "country": "United States",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Senior manufacturing engineer",
+    "employer": "AeroTech Manufacturing",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher tax bracket",
+    "notes": "California state tax filer. Job described as stable with possible small raises and occasional bonuses. Receives occasional RSUs, but these are not a major part of compensation."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "$220,000",
+      "frequency": "annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "$28,000",
+      "frequency": "annually",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income (two properties)",
+      "amount": "$4,500",
+      "frequency": "monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Rental income is personal (not via LLC) and stated as net after mortgage payments and typical upkeep. Client also mentioned occasional RSUs and possible bonuses, but neither is guaranteed.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Investment property mortgage 1",
+        "amount": "$2,100",
+        "frequency": "monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Investment property mortgage 2",
+        "amount": "$1,850",
+        "frequency": "monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Home property tax and utilities",
+        "amount": "$1,150",
+        "frequency": "monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$250,000",
+      "policy_number": "F-401-98765"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "$85,000",
+      "policy_number": "V-RIRA-3321"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Charles Schwab",
+      "value": "$120,000",
+      "policy_number": "CS-401-2233"
+    }
+  ],
+  "pensions_notes": "Client is still contributing to the Fidelity 401(k). Open to rolling the old Charles Schwab 401(k) into Fidelity or an IRA if tax-efficient and lower cost. Retirement accounts are intended to remain aggressively invested.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Family trust",
+      "provider": "Private Trustee Services",
+      "value": "$900,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "Morgan Stanley",
+      "value": "$1,200,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings account",
+      "provider": "Ally",
+      "value": "$150,000"
+    }
+  ],
+  "savings_and_investments_notes": "Ally account is in client's personal name and not part of the trust. Client prefers to keep at least $100,000 as an emergency buffer. Morgan Stanley account is a taxable brokerage with no margin balance, mostly equities and ETFs with some concentrated tech positions. Client described overall allocation as roughly 85% equities, 10% alternatives, 5% fixed income.",
+  "health_client_1": {
+    "current_state_of_health": "Good health",
+    "state_of_health_explanation": "Generally healthy.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care plans or concerns at present.",
+    "will_exists": "Yes",
+    "information_about_will": "Wills are up to date and coordinated with the trust. Client is working with an attorney and trust documents are in progress.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Maria Garcia (mother), +1 213 555 0122"
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Primary objectives are to preserve and grow capital, improve tax-efficient retirement and investment planning, and complete estate planning so assets pass into the family trust smoothly. Client wants to buy another income-producing/multi-family rental property within 24 months, ideally in 12 to 18 months, with a likely down payment of about $160,000 to $240,000. Requested analysis of liquidity planning, glidepath/cash-bucket strategy, selling equities versus using high-yield savings, tax-efficient sale strategies, securities-backed line as backup liquidity, rollover options for the old 401(k), beneficiary review to align accounts with the trust, and coordination with estate attorney. Client also requested term life insurance quotes and short-term bond/cash management options."
+}

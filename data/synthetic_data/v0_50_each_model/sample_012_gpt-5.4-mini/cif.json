@@ -1,0 +1,174 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Robert",
+    "middle_names": "",
+    "last_name": "Henderson",
+    "known_as": "Bob",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Linda",
+    "middle_names": "",
+    "last_name": "Henderson",
+    "known_as": "Linda",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "Maple Avenue",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Cincinnati",
+    "county": "",
+    "country": "USA",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Receives Social Security and a teacher pension."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Receives Social Security."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Social Security retirement benefit",
+      "amount": "$1,780",
+      "frequency": "monthly",
+      "net_or_gross": "",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Teacher pension",
+      "amount": "$640",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Social Security retirement benefit",
+      "amount": "$1,240",
+      "frequency": "monthly",
+      "net_or_gross": "",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Income is mainly fixed retirement income.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$1,150",
+        "frequency": "monthly",
+        "priority": "Essential",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "$165",
+        "frequency": "monthly",
+        "priority": "Essential",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit pension",
+      "provider": "Ohio Teachers Retirement System",
+      "value": "$640",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": "",
+      "value": "$8,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Certificate of deposit",
+      "provider": "",
+      "value": "$5,000"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency savings are limited.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Well-managed blood pressure.",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as financial agent."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Spouse named as financial agent."
+  },
+  "objectives": "They are looking for a low-risk way to improve cash flow while preserving access to their emergency funds. Bob has been thinking about how best to balance everyday bills with the need to keep some money readily available."
+}

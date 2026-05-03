@@ -1,0 +1,189 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Helen",
+    "middle_names": "A.",
+    "last_name": "Chamberlain",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "16 April 1959",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "helen dot chamberlain at gmail"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Alan",
+    "middle_names": "J.",
+    "last_name": "Reeves",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "3 September 1958",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "alan dot reeves at hotmail"
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "BN2",
+    "house_name_or_number": "12",
+    "street_name": "Marine Parade",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Brighton",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Self-employed part-time",
+    "desired_retirement_age": null,
+    "occupation": "Marketing and communications consultant",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Works part-time and completes self-assessment."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receiving a local government pension in payment and no other income."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Self-employment income",
+      "amount": "£1,800",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Local government pension",
+      "amount": "£1,900",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "State Pension",
+      "amount": "£560",
+      "frequency": "weekly",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Helen’s self-employment income is net of tax after self-assessment. The State Pension is received jointly.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£150",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities (gas and electric)",
+        "amount": "£120",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Building and contents insurance",
+        "amount": "£35",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "Aviva",
+      "value": "£48,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit",
+      "provider": "Local authority pension scheme",
+      "value": "£220,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Alan’s local authority defined benefit pension is in payment and includes spouse’s/protected benefits. Helen’s Aviva SIPP is untouched.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Halifax",
+      "value": "£25,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and shares ISA",
+      "provider": null,
+      "value": "£8,200"
+    }
+  ],
+  "savings_and_investments_notes": "The Halifax Cash ISA is flexible and used as an emergency pot. The stocks and shares ISA holds a mix of funds and individual holdings, mainly for growth.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major health issues; just annual check-ups.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Both have wills in place and leave assets to each other, then to charities.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Generally good",
+    "state_of_health_explanation": "High blood pressure, managed with medication; otherwise fine and active.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Both have wills in place and leave assets to each other, then to charities.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Maintain steady retirement income; protect Alan’s defined benefit pension and its spouse’s benefits; keep estate planning simple; aim for modest tax-efficient growth with low volatility and capital preservation; consider simplifying/consolidating accounts where appropriate; arrange a home meeting and review in April/May next year; set up annual reviews."
+}

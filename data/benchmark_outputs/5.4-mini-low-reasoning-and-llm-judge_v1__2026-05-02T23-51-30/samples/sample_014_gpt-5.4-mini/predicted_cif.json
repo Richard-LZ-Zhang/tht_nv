@@ -1,0 +1,167 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "18 April 1957",
+    "place_of_birth": "Leeds",
+    "nationality": "UK",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Susan",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "2 September 1959",
+    "place_of_birth": "Bradford",
+    "nationality": "UK",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": "24",
+    "street_name": "Beechwood Crescent",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Leeds",
+    "county": null,
+    "country": "UK",
+    "move_in_date": "1994",
+    "previous_addresses": "Meanwood"
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK resident",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former local government / council work (admin and management)",
+    "employer": "Leeds City Council",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "No",
+    "notes": "Retired; local government pension in payment."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK resident",
+    "national_insurance_number": null,
+    "employment_status": "Retired",
+    "desired_retirement_age": null,
+    "occupation": "Former occupational health admin/coordination",
+    "employer": "Health service related",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": "No",
+    "notes": "Retired; occupational pension in payment."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Local government pension",
+      "amount": "£1,450",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Occupational pension",
+      "amount": "£980",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "State Pension",
+      "amount": "£1,550",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "No other regular income mentioned.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "£220",
+        "frequency": "Monthly",
+        "priority": "Joint",
+        "timeframe": "Until mid-2027"
+      }
+    ],
+    "housing_expenses": []
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": "Leeds City Council / local government scheme",
+      "value": "£265,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined contribution",
+      "provider": "Aviva",
+      "value": "£168,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client 2 said the Aviva pot is still invested / in accumulation mode. No other pensions mentioned.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings",
+      "provider": "Nationwide cash ISA and Barclays easy access account",
+      "value": "£42,700"
+    }
+  ],
+  "savings_and_investments_notes": "Mostly joint savings. Used as emergency cash / for flexibility, repairs, and possible help for children. No other investments, premium bonds, or ISAs mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "High blood pressure, managed with medication.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Power of attorney in place; each other mainly, with eldest daughter as backup."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Mild arthritis in hands.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Power of attorney in place; each other mainly, with eldest daughter as backup."
+  },
+  "objectives": "Keep retirement income secure, make cash work a bit harder without taking much risk, retain easy access for repairs and emergencies, and potentially review the Aviva pension later. Preference for low risk / cautious approach and some funds available quickly (within days or weeks)."
+}

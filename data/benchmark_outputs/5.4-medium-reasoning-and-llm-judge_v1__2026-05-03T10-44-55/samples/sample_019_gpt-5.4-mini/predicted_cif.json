@@ -1,0 +1,194 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Emily",
+    "middle_names": "Rose",
+    "last_name": "Harrington",
+    "known_as": "Em",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "Manchester",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "",
+    "marital_status": "Divorced",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Private tenant",
+    "postcode": "M14",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Manchester",
+    "county": "",
+    "country": "",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Oliver",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Sophie",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Employed full time",
+    "desired_retirement_age": "60s (roughly)",
+    "occupation": "Senior Software Engineer",
+    "employer": "NorthStar Digital Ltd",
+    "employment_started": "April 2018",
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Hybrid working; usually two days in the office. Occasional freelance coding, not regular income."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£4,150",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "£4,000",
+      "frequency": "Annually",
+      "net_or_gross": "",
+      "timeframe": "Typical, not guaranteed"
+    }
+  ],
+  "incomes_notes": "No other regular household income. No maintenance received. Occasional freelance coding is irregular and not relied upon.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£285",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "14 months remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£1,250",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£168",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and broadband",
+        "amount": "£215",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "",
+      "value": "£32,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "NorthStar Digital workplace pension. Employee contribution 5% and employer contribution 5%. Client thinks it may be salary sacrifice but not confirmed. No other known pension arrangements.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": "£8,400"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Instant access savings",
+      "provider": "",
+      "value": "£3,200"
+    }
+  ],
+  "savings_and_investments_notes": "Cash holdings used as emergency fund and for school/child-related costs. No stocks and shares investments, rental property, crypto, or other investments mentioned.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No medical issues disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place after divorce; names guardians for the children (sister and brother-in-law). Children are mentioned by name. Client feels it may be sensible to review it.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Main priority is to ensure the children would be financially secure if something happened to client. Wants to review any employer death-in-service/life cover and consider additional life cover, likely via trust, plus income protection due to being the sole regular household earner. Also wants to start a modest long-term investment plan, likely a mix of pension and ISA, with around a couple of hundred pounds per month if affordable. Risk attitude appears cautious to low-moderate (around 2 to low 3 out of 5)."
+}

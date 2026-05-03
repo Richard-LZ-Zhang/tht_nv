@@ -1,0 +1,188 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Aisha",
+    "middle_names": "M.",
+    "last_name": "Ramirez",
+    "known_as": "Aisha",
+    "pronouns": "she/her",
+    "date_of_birth": "1993-05-14",
+    "place_of_birth": "Austin, TX",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "+1 (512) 555-8142",
+    "email_address": "aisha.ramirez@email.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renter",
+    "postcode": "78704",
+    "house_name_or_number": "1402",
+    "street_name": "Crockett Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Austin",
+    "county": "Travis",
+    "country": "US",
+    "move_in_date": "2021-08-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Maya Ramirez",
+      "date_of_birth": "2016-09-03",
+      "dependent_until": "2034-09-03"
+    },
+    {
+      "name": "Ethan Ramirez",
+      "date_of_birth": "2019-11-21",
+      "dependent_until": "2037-11-21"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "XXX-XX-4287",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Program Coordinator",
+    "employer": "Hope Community Foundation (non-profit)",
+    "employment_started": "2019-06-03",
+    "highest_rate_of_tax_paid": "22%",
+    "notes": "Works full time with occasional evening events; eligible for employer 401(k) match."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$52,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Child Tax Credit (estimate)",
+      "amount": "$3,200",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Primary income is salary from non-profit; receives periodic small stipends for community events.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Student Loan",
+        "amount": "$210",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$1,650",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities & Internet",
+        "amount": "$220",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Childcare (after-school / occasional babysitting)",
+        "amount": "$300",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard (through employer)",
+      "value": "$12,400",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings (emergency fund)",
+      "provider": "Local credit union",
+      "value": "$6,800"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions; attends annual check-ups.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build a 3–6 month emergency fund, continue contributing to employer 401(k) to capture full match, and save toward a reliable used car within two years."
+}

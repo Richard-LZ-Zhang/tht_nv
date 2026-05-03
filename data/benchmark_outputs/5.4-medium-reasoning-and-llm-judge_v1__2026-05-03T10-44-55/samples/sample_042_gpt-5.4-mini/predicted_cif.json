@@ -1,0 +1,204 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Dave",
+    "pronouns": "",
+    "date_of_birth": "17 April 1958",
+    "place_of_birth": "Birmingham, UK",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Oxford",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "2001",
+    "previous_addresses": "Previously lived in a smaller property in Oxford before buying current home in 2001."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Retired; part-time self-employed consultant",
+    "desired_retirement_age": "",
+    "occupation": "Former local government finance manager; part-time finance consultancy",
+    "employer": "Self-employed; formerly Oxford City Council",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired a few years ago. Formerly worked mainly for Oxford City Council in local government finance. Currently does part-time consultancy on a self-employed invoicing basis."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£11,900",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Local Government Pension",
+      "amount": "£18,600",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Part-time consultancy",
+      "amount": "£7,200",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "State pension and local government pension are paid monthly. Consultancy income is irregular, invoiced on a self-employed basis, and may taper off over time. Client estimated monthly spending at around £2,500 to £3,000 depending on the month.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Credit card repayment",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Broadband",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined Benefit",
+      "provider": "Oxford City Council / Local Government Pension Scheme",
+      "value": "£410,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Personal Pension",
+      "provider": "Aviva",
+      "value": "£96,500",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Defined benefit scheme value of £410,000 was described as the cash equivalent transfer value. Client is not planning to transfer. Aviva personal pension is mostly untouched at present.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": "£62,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stocks and Shares ISA",
+      "provider": "",
+      "value": "£148,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": "",
+      "value": "£25,000"
+    }
+  ],
+  "savings_and_investments_notes": "Client keeps the Cash ISA as the main emergency/cash buffer. Investment approach described as sensible, steady, and moderate/cautious rather than high risk.",
+  "health_client_1": {
+    "current_state_of_health": "Good overall",
+    "state_of_health_explanation": "Good health overall apart from mild arthritis in the right knee; no major heart, blood pressure, or other health issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care needs, but client is concerned about future care costs and wants to plan ahead.",
+    "will_exists": "Yes",
+    "information_about_will": "Current will reviewed in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Sister Janet holds both financial and health powers of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Primary objective is sustainable income in retirement. Client wants tax-efficient withdrawals across pensions and ISAs, to preserve capital and maintain flexibility for possible future care costs, avoid having to sell assets or the home at the wrong time, and leave an inheritance if possible (mainly for sister Janet and potentially nieces and nephews). Priority order stated as income sustainability first, then care provision, then inheritance."
+}

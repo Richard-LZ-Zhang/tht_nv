@@ -1,0 +1,200 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Avery",
+    "middle_names": "Jordan",
+    "last_name": "Whitaker",
+    "known_as": "Avery",
+    "pronouns": "she/her",
+    "date_of_birth": "1984-05-14",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Own with mortgage",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "San Francisco",
+    "county": "California",
+    "country": "United States",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": "",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "62",
+    "occupation": "Creative Director and Brand Consultant",
+    "employer": "Whitaker Brand Studio LLC",
+    "employment_started": "2017",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Sole owner of Whitaker Brand Studio LLC. Launched after leaving a corporate role. Income varies year to year and client expects to wind down gradually rather than stop work abruptly at retirement."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Consulting and retainer fees",
+      "amount": "",
+      "frequency": "Variable",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividends",
+      "amount": "",
+      "frequency": "Variable",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Short-term rental income",
+      "amount": "",
+      "frequency": "Variable",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Income is mixed and varies significantly year to year. Client thinks about income mostly on a gross basis. Consulting/retainer income is expected to continue for at least the next few years. Dividends are mostly from the taxable brokerage holdings. Short-term rental income is lumpy and the property is managed by a third-party manager.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Mortgage - primary residence",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Mortgage - investment property",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": []
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$430,000 (approx.)",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "$150,000 (approx.)",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SEP IRA",
+      "provider": "Schwab",
+      "value": "$200,000+ (approx.)",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "401(k) originated from prior employer. Traditional IRA at Vanguard and SEP IRA at Schwab are part of current retirement savings. SEP IRA still receives contributions when cash flow allows. Overall retirement allocation described as balanced, leaning somewhat conservative.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Municipal bond ladder",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash reserves / money market",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Private equity interest (via fund)",
+      "provider": "",
+      "value": ""
+    }
+  ],
+  "savings_and_investments_notes": "Taxable brokerage is described as significant, roughly six figures or a bit more, with a mixed allocation and dividends. Municipal bond ladder is held for income and capital preservation and is staggered across maturities. Client also holds cash reserves and money market balances as a buffer. Private equity interest is held through a fund, is a smaller non-core holding, and may be simplified over time.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No significant health issues.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "Not at present.",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will in place; client believes it needs review/update due to property and investment holdings.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Financial/general durable power of attorney in place naming brother Daniel Whitaker."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Retire at age 62 if possible, simplify finances, improve tax efficiency, and review estate planning. Client wants less administrative complexity, streamlined assets, and a cleaner setup over the next few years. Priorities mentioned were income first, preservation second, with tax efficiency very close behind."
+}

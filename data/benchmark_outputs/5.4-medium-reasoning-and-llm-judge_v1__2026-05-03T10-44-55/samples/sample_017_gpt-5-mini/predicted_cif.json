@@ -1,0 +1,230 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Emily",
+    "middle_names": "Rose",
+    "last_name": "Carter",
+    "known_as": "Emily",
+    "pronouns": "",
+    "date_of_birth": "15 June 1994",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Samuel",
+    "middle_names": "David",
+    "last_name": "Khan",
+    "known_as": "Sam",
+    "pronouns": "",
+    "date_of_birth": "2 November 1996",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Joint owners with mortgage",
+    "postcode": "",
+    "house_name_or_number": "14",
+    "street_name": "Kensington Park Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "2019",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Company director",
+    "desired_retirement_age": "",
+    "occupation": "Director",
+    "employer": "Carter Hospitality Ltd",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher tax band",
+    "notes": "Main shareholder in Carter Hospitality Ltd. Director's salary and dividends drawn from business. No immediate retirement plans."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "",
+    "occupation": "Director of Fundraising",
+    "employer": "GreenFuture Trust",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher tax band",
+    "notes": "Full-time employment. Employer offers a basic pension contribution. No immediate retirement plans."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Director's salary",
+      "amount": "£120,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividends from Carter Hospitality Ltd",
+      "amount": "£150,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary - GreenFuture Trust",
+      "amount": "£48,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from two buy-to-let properties",
+      "amount": "£36,000",
+      "frequency": "annual",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Household income is primarily Emily's salary and dividends, Sam's salary, and joint rental income. No regular portfolio drawdown; occasional withdrawals only for tax payments or large expenses.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Business loan (equipment)",
+        "amount": "£1,200",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment - family home",
+        "amount": "£3,500",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Household bills",
+        "amount": "£1,200",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "",
+      "value": "£420,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "",
+      "value": "£95,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Workplace pension",
+      "provider": "",
+      "value": "£78,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Preserved final salary / DB pension",
+      "provider": "Previous employer",
+      "value": "£310,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Clients want pension consolidation and simpler retirement planning. Emily is considering consolidating the workplace pension into the SIPP subject to charges/benefits review. Sam wants DB transfer analysis on the preserved final salary scheme and has a valuation letter to provide.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Managed investment portfolio",
+      "provider": "Third-party platform; manager name unclear (Argentum/Argenta - to be confirmed)",
+      "value": "£850,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Instant access cash savings",
+      "provider": "",
+      "value": "£100,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Buy-to-let property",
+      "provider": "East London terrace",
+      "value": "£720,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Buy-to-let property",
+      "provider": "Northern property",
+      "value": "£495,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Shareholding in Carter Hospitality Ltd",
+      "provider": "Carter Hospitality Ltd",
+      "value": "£650,000"
+    }
+  ],
+  "savings_and_investments_notes": "Original cash figure discussed was £120,000, later clarified as approximately £100,000 personal cash savings and about £20,000 business float. The managed portfolio is reviewed for de-risking; mostly UK/global funds and ETFs, no offshore bonds, with some ISA holdings included within the portfolio. Buy-to-lets are jointly owned, managed via an agent, mortgaged, and cashflow positive overall; approximate mortgages outstanding are £300,000 on the larger property and £220,000 on the smaller property. Both properties are held personally, not in a company structure. Emily's business stake is held personally and no formal recent tax valuation has been completed.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No health issues noted.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place, including business succession provisions. Sister and nieces named as beneficiaries. Open to will review and trust/IHT planning.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No health issues noted.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place and currently being reviewed for tax planning.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Capital preservation and reduced volatility in the joint managed portfolio following recent market falls; cautious-to-moderate risk approach with some growth. Review and de-risk investments as a priority, including ESG-friendly options. Tax optimisation of Emily's dividends and the couple's rental income, including pension contribution planning and possible review of property holding structures. Pension consolidation for simpler retirement planning, especially reviewing Emily's workplace pension into SIPP, plus DB transfer analysis for Sam's preserved final salary scheme. Estate planning to pass buy-to-let properties and Emily's business stake to the next generation, with IHT mitigation, trust options, solicitor referral, and LPAs to be arranged. Protection review also requested."
+}

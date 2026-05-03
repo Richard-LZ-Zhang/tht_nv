@@ -1,0 +1,190 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Sophie",
+    "middle_names": "",
+    "last_name": "Marshall",
+    "known_as": "Sophie",
+    "pronouns": "she/her",
+    "date_of_birth": "1986-04-12",
+    "place_of_birth": "Bristol, UK",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07458 912345",
+    "email_address": "sophie.marshall@email.com"
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "James",
+    "last_name": "Rowe",
+    "known_as": "Dan",
+    "pronouns": "he/him",
+    "date_of_birth": "1983-11-29",
+    "place_of_birth": "Cardiff, UK",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07712 334455",
+    "email_address": "daniel.rowe@email.com"
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "BS8 1TH",
+    "house_name_or_number": "14",
+    "street_name": "Clifton Park Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Bristol",
+    "county": "City of Bristol",
+    "country": "United Kingdom",
+    "move_in_date": "2018-07-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ123456C",
+    "employment_status": "Employed",
+    "desired_retirement_age": "66",
+    "occupation": "Store Manager (Retail)",
+    "employer": "Holloway & Co. Retail",
+    "employment_started": "2015-06-01",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Full-time, flexible hours including weekends."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ654321B",
+    "employment_status": "Employed",
+    "desired_retirement_age": "60",
+    "occupation": "Police Constable",
+    "employer": "South West Police",
+    "employment_started": "2010-03-15",
+    "highest_rate_of_tax_paid": "20%",
+    "notes": "Shift work, eligible for police pension scheme."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£28,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Salary (Police)",
+      "amount": "£36,800",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Savings interest",
+      "amount": "£120",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "£850",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£130",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities & broadband",
+        "amount": "£160",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension (auto-enrolment)",
+      "provider": "StandardLife Workplace",
+      "value": "£9,200",
+      "policy_number": "WL-045672"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Police pension scheme (defined benefit)",
+      "provider": "Home Office / Police Pension",
+      "value": "£42,000",
+      "policy_number": "PP-112233"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "High Street Bank",
+      "value": "£6,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General savings account",
+      "provider": "Metro Savings",
+      "value": "£3,200"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place; solicitor holds copy.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Minor knee injury from duty in 2019; fully recovered.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will arranged through police welfare scheme.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build emergency fund to cover 3–6 months' essential expenses, overpay mortgage when possible, and consolidate pensions planning ahead of retirement. Consider small increase to cash ISA contributions."
+}

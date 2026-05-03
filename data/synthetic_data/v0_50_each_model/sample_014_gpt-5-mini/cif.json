@@ -1,0 +1,212 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Alan",
+    "middle_names": null,
+    "last_name": "Holloway",
+    "known_as": "Alan",
+    "pronouns": "he/him",
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Margaret",
+    "middle_names": null,
+    "last_name": "Holloway",
+    "known_as": "Mags",
+    "pronouns": "she/her",
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": "14",
+    "street_name": "Clifton Hill",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Bristol",
+    "county": null,
+    "country": "United Kingdom",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "James Holloway",
+      "date_of_birth": null,
+      "dependent_until": "2028-12-31"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired (former public sector)",
+    "desired_retirement_age": null,
+    "occupation": "Former Local Authority Administrator",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired from a long career as a local authority administrator. Receives a local government pension and State Pension."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Part-time employed",
+    "desired_retirement_age": null,
+    "occupation": "Logistics Coordinator (part-time)",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Works part time and also receives a State Pension."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Local Government Pension",
+      "amount": "£14,800",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£9,600",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Part-time Salary",
+      "amount": "£8,400",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "State Pension",
+      "amount": "£8,960",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Rental Income (small room)",
+      "amount": "£2,400",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car Finance",
+        "amount": "£220",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": "2 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council Tax",
+        "amount": "£1,800",
+        "frequency": "annually",
+        "priority": "High",
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Home Insurance",
+        "amount": "£320",
+        "frequency": "annually",
+        "priority": "Medium",
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined Benefit (Local Government)",
+      "provider": null,
+      "value": "£15,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Personal Pension",
+      "provider": "Aviva",
+      "value": "£28,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash Savings (Easy Access)",
+      "provider": null,
+      "value": "£12,400"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": null,
+      "value": "£6,200"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally well; attends routine checks.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place naming spouse.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Mild arthritis; mobile with occasional pain.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Simple will in place naming spouse.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve retirement income; ensure support for their son over the next 3–5 years; maintain modest cash reserves for unexpected household costs; undertake small home repairs while being mindful of market volatility."
+}

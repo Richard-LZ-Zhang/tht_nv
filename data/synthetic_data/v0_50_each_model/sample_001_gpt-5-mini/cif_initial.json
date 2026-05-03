@@ -1,0 +1,233 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Clara",
+    "middle_names": "E.",
+    "last_name": "Harrington",
+    "known_as": "Clara",
+    "pronouns": "she/her",
+    "date_of_birth": "1993-06-14",
+    "place_of_birth": "Bristol, England",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "F",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+44 7701 234567",
+    "email_address": "clara.harrington@example.com"
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Brooks",
+    "known_as": "Dan",
+    "pronouns": "he/him",
+    "date_of_birth": "1986-11-02",
+    "place_of_birth": "Brighton, England",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "M",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "+44 7712 345678",
+    "email_address": "dan.brooks@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned - Mortgage (Investment properties owned also)",
+    "postcode": "SW3 4BX",
+    "house_name_or_number": "12",
+    "street_name": "Cromwell Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "United Kingdom",
+    "move_in_date": "2019-09-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ123456C",
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Associate Solicitor",
+    "employer": "Langley & Co Solicitors",
+    "employment_started": "2016-08-01",
+    "highest_rate_of_tax_paid": "45%",
+    "notes": "Working in corporate law, partner-track; receives discretionary bonuses."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ654321A",
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "63",
+    "occupation": "Hospitality Group Operations Director",
+    "employer": "Coastline Hospitality Ltd",
+    "employment_started": "2012-05-15",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Oversees a small chain of boutique hotels and restaurants."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Basic salary",
+      "amount": "£110,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus (estimated)",
+      "amount": "£25,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Director's drawings / trading profit",
+      "amount": "£85,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income (two investment properties)",
+      "amount": "£48,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Dividends (listed equity holdings)",
+      "amount": "£12,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage (Property A)",
+        "amount": "£1,200",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Buy-to-let mortgage (Property B)",
+        "amount": "£950",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Main mortgage",
+        "amount": "£2,400",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax and utilities",
+        "amount": "£620",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension (defined contribution)",
+      "provider": "Standard Life",
+      "value": "£280,000",
+      "policy_number": "SL-UK-987654"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Self-employed SIPP",
+      "provider": "AJ Bell",
+      "value": "£160,000",
+      "policy_number": "AJB-445210"
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Former employer pension (deferred)",
+      "provider": "Aviva",
+      "value": "£120,000",
+      "policy_number": "AV-332110"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings (instant access & notice)",
+      "provider": "Barclays / Nationwide",
+      "value": "£180,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Investment portfolio (ISAs & general)",
+      "provider": "Rathbones / Hargreaves Lansdown",
+      "value": "£620,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Buy-to-let properties (market value)",
+      "provider": "",
+      "value": "£1,150,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Venture capital / private equity stakes",
+      "provider": "",
+      "value": "£95,000"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions; attends annual health screening.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place appointing each other as executors.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No significant medical history.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Joint wills with legal advisor at Langley & Co.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Preserve and grow wealth for retirement, optimise tax efficiency across pensions and investment property holdings, consider additional buy-to-let acquisitions and estate planning including IHT mitigation."
+}

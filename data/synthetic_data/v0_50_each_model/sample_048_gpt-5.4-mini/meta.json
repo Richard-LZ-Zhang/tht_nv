@@ -1,0 +1,13 @@
+{
+  "sample_id": "sample_048_gpt-5.4-mini",
+  "seed": "run-2026-05-02:48",
+  "model": "gpt-5.4-mini",
+  "scenario": {
+    "country": "UK",
+    "household": "single_parent",
+    "client_1_age_bracket": "45-54",
+    "wealth_tier": "modest (tight monthly budget; little savings)",
+    "client_1_occupation_sector": "transport / logistics"
+  },
+  "style_example_source": "synthetic_transcript1"
+}

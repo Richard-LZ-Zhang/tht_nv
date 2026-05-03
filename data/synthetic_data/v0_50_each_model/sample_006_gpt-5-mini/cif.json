@@ -1,0 +1,203 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Andrew",
+    "middle_names": "James",
+    "last_name": "Hargreaves",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1976-06-15",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "M",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Ms",
+    "first_name": "Catherine",
+    "middle_names": "Louise",
+    "last_name": "Brookes",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1974-02-08",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "F",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Own - multiple properties",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "",
+    "address_line_3": "Mayfair",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "Greater London",
+    "country": "United Kingdom",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Engineering Director",
+    "employer": "Thames Mechanical Systems Ltd",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Leads R&D and manufacturing operations; significant senior executive remuneration including bonus and LTIP. Gross basic salary £145,000 pa plus an estimated £45,000 pa in bonus/LTIP and other executive remuneration."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Employed",
+    "desired_retirement_age": "63",
+    "occupation": "Senior Policy Adviser",
+    "employer": "Ministry of Defence",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Long career in central government; pensionable public sector role. Salary £82,000 pa."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary (basic)",
+      "amount": "£145,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus / LTIP (estimate)",
+      "amount": "£45,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Civil service salary",
+      "amount": "£82,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income (2nd property)",
+      "amount": "£28,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage - countryside property",
+        "amount": "£2,150",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Service charge - London flat",
+        "amount": "£420",
+        "frequency": "monthly",
+        "priority": "low",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution",
+      "provider": "Aviva",
+      "value": "£420,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Final salary (deferred)",
+      "provider": "",
+      "value": "£360,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Civil Service Pension (defined benefit)",
+      "provider": "",
+      "value": "£610,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Investment portfolio (ISA & general account)",
+      "provider": "",
+      "value": "£1,250,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Venture investments / private equity",
+      "provider": "",
+      "value": "£480,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings (access)",
+      "provider": "",
+      "value": "£150,000"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Preserve capital and provide tax-efficient income in retirement; plan for transition to part-time work (Andrew to age 65, Catherine to 63); ensure succession planning for business holdings and investment properties; mitigate inheritance tax and review pension drawdown strategies. Recently concerned about market volatility and considering downsizing the London flat as part of succession and liquidity planning."
+}

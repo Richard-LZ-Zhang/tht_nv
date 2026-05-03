@@ -1,0 +1,228 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Clara",
+    "middle_names": "E.",
+    "last_name": "Donovan",
+    "known_as": "Clara",
+    "pronouns": "she/her",
+    "date_of_birth": "1968-09-14",
+    "place_of_birth": "Boston, MA",
+    "nationality": "United States",
+    "gender": "Female",
+    "legal_sex": "F",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "202-555-0134",
+    "email_address": "clara.donovan@example.com"
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "Daniel",
+    "middle_names": "R.",
+    "last_name": "Donovan",
+    "known_as": "Dan",
+    "pronouns": "he/him",
+    "date_of_birth": "1975-06-02",
+    "place_of_birth": "Newark, NJ",
+    "nationality": "United States",
+    "gender": "Male",
+    "legal_sex": "M",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "202-555-0179",
+    "email_address": "daniel.donovan@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned with mortgage",
+    "postcode": "20008",
+    "house_name_or_number": "1423",
+    "street_name": "Maple Avenue NW",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Washington",
+    "county": "District of Columbia",
+    "country": "United States",
+    "move_in_date": "2015-07-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Eleanor Donovan",
+      "date_of_birth": "2010-11-05",
+      "dependent_until": "2028-06-30"
+    },
+    {
+      "name": "Max Donovan",
+      "date_of_birth": "2013-03-21",
+      "dependent_until": "2031-06-30"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Partner, Corporate Law",
+    "employer": "Harrison & Cole LLP",
+    "employment_started": "2005-09-01",
+    "highest_rate_of_tax_paid": "37%",
+    "notes": "Partner in charge of M&A practice; previously worked in Boston office."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "62",
+    "occupation": "Director, Institutional Sales",
+    "employer": "Summit Capital Partners",
+    "employment_started": "2010-04-15",
+    "highest_rate_of_tax_paid": "37%",
+    "notes": "Leads institutional client relationships, bonus-linked compensation."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$220,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Base Salary",
+      "amount": "$160,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Bonus (estimated)",
+      "amount": "$45,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income (seasonal condo)",
+      "amount": "$18,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "$3,250",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "client2",
+        "name": "Auto loan",
+        "amount": "$450",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes & insurance (average)",
+        "amount": "$1,100",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution 401(k)",
+      "provider": "Fidelity",
+      "value": "$820,000",
+      "policy_number": "FD-178234"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit (deferred LLP scheme)",
+      "provider": "Harrison & Cole Pension Plan",
+      "value": "$320,000",
+      "policy_number": "HC-DB-0459"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$410,000",
+      "policy_number": "VG-99021"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Joint brokerage account",
+      "provider": "Charles Schwab",
+      "value": "$240,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Traditional IRA",
+      "provider": "Fidelity",
+      "value": "$95,000"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "$58,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "529 college savings (two accounts)",
+      "provider": "Vanguard 529",
+      "value": "$72,000"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions; annual check-ups normal.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place with spouse as primary executor.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable POA appointed: Daniel Donovan"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Managed seasonal allergies; otherwise healthy.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; mirror provisions with spouse.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable POA appointed: Clara Donovan"
+  },
+  "objectives": "Preserve capital and continue funding children’s education. Reduce tax exposure in retirement and plan phased retirement between ages 62–67. Ensure estate planning is up to date and provide for dependent children."
+}

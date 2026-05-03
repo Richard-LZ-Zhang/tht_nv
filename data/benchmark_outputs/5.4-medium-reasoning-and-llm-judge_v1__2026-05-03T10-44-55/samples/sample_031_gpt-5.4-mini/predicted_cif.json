@@ -1,0 +1,193 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Harris",
+    "known_as": "Dave",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Laura",
+    "middle_names": "",
+    "last_name": "Harris",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "Ohio",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "214",
+    "street_name": "South High Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Columbus",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "June 2019",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Ethan",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Maya",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time, salaried",
+    "desired_retirement_age": "",
+    "occupation": "Facilities Coordinator",
+    "employer": "State of Ohio Department of Transportation",
+    "employment_started": "Around 6 years ago",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Occasional overtime, but nothing regular."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time, salaried",
+    "desired_retirement_age": "",
+    "occupation": "Paralegal",
+    "employer": "Miller & Shore Legal Services",
+    "employment_started": "Around 8 years ago",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Salary only; no commission."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$3,650",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "$4,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "No other regular income. No regular bonus, commission, rental income, or side income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": "$385",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$1,650",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and internet",
+        "amount": "$310",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Unknown (through employer)",
+      "value": "$18,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Unknown (through employer)",
+      "value": "$24,300",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both are workplace 401(k)s and both contribute the minimum needed to receive the employer match. No old pensions, rollovers, or IRAs.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": "",
+      "value": "$2,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Emergency fund",
+      "provider": "",
+      "value": "$1,100"
+    }
+  ],
+  "savings_and_investments_notes": "Cash held in joint pots. No other investments beyond pensions and cash savings.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good health overall; no issues disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will; Laura is the primary beneficiary.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good health overall; no issues disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build a larger accessible emergency buffer while keeping day-to-day bills manageable. They want help with budgeting/cash flow and where to hold spare cash once built up. Maintain current minimum 401(k) contributions to receive employer match rather than increasing pension contributions for now. Buying a home is not an immediate objective."
+}

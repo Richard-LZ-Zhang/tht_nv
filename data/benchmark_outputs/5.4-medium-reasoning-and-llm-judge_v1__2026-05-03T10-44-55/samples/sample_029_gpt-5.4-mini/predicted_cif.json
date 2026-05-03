@@ -1,0 +1,195 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Emily",
+    "middle_names": "Rose",
+    "last_name": "Hart",
+    "known_as": "Emily",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "American",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renter",
+    "postcode": "",
+    "house_name_or_number": "Apartment 14B",
+    "street_name": "E Ontario Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "",
+    "country": "United States",
+    "move_in_date": "August 2021",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "United States",
+    "national_insurance_number": "",
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Around 62-65",
+    "occupation": "Senior Associate Attorney",
+    "employer": "Keller & Finch LLP",
+    "employment_started": "Approximately 3 years ago",
+    "highest_rate_of_tax_paid": "32%",
+    "notes": "Works in commercial litigation. Partner-track is the long-term goal. Employment start date was described as approximate."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$18,750",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "$32,000",
+      "frequency": "Yearly",
+      "net_or_gross": "Gross",
+      "timeframe": "Typical / not guaranteed"
+    }
+  ],
+  "incomes_notes": "Client also receives irregular dividend income from investments, described as only a few hundred dollars or more per year and not relied upon.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Student loan",
+        "amount": "$780",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$3,250",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and internet",
+        "amount": "$310",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$186,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "$74,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Charles Schwab",
+      "value": "$41,200",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client is trying to max or get close to maxing 401(k) contributions. IRA balances are invested and include ongoing contributions; client has used backdoor Roth contributions in the past due to income. No other old pensions disclosed.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Emergency savings",
+      "provider": "",
+      "value": "$38,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings account",
+      "provider": "",
+      "value": "$24,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Taxable brokerage account",
+      "provider": "",
+      "value": "$96,000"
+    }
+  ],
+  "savings_and_investments_notes": "Emergency savings and high-yield savings are separate buckets. Some of the high-yield savings is mentally allocated toward a future house purchase. Taxable brokerage is mostly diversified funds with some individual holdings, no employer stock, and no crypto.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major ongoing health issues and no relevant prescriptions disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Basic will completed in 2023.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Sibling holds health care proxy and durable power of attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Client is a first-time buyer and wants to purchase a home in Chicago in the next 2-3 years, while keeping emergency savings intact and not derailing long-term investing. Wants guidance on retirement readiness, tax-efficient contribution planning across 401(k) and IRAs, and how to structure a safer near-term house fund versus growth-oriented long-term retirement assets. Also wants reassurance that she is genuinely on track and not just feeling on track because of a high income, and is mindful of market volatility."
+}

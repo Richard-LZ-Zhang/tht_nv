@@ -1,0 +1,211 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Andrew",
+    "middle_names": "James",
+    "last_name": "Hargreaves",
+    "known_as": "Andy",
+    "pronouns": "he/him",
+    "date_of_birth": "1976-06-15",
+    "place_of_birth": "Bristol",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "M",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07712 345678",
+    "email_address": "andrew.hargreaves@example.com"
+  },
+  "client_2": {
+    "title": "Ms",
+    "first_name": "Catherine",
+    "middle_names": "Louise",
+    "last_name": "Brookes",
+    "known_as": "Cathy",
+    "pronouns": "she/her",
+    "date_of_birth": "1974-02-08",
+    "place_of_birth": "Leicester",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "F",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "07798 765432",
+    "email_address": "catherine.brookes@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Own - multiple properties",
+    "postcode": "W1U 3RX",
+    "house_name_or_number": "12",
+    "street_name": "Regent Street",
+    "address_line_3": "Mayfair",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "Greater London",
+    "country": "United Kingdom",
+    "move_in_date": "2015-09-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "AB123456C",
+    "employment_status": "Employed",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Engineering Director",
+    "employer": "Thames Mechanical Systems Ltd",
+    "employment_started": "2008-04-15",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Leads R&D and manufacturing operations; significant senior executive remuneration including bonus and LTIP."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "CD987654E",
+    "employment_status": "Employed",
+    "desired_retirement_age": "63",
+    "occupation": "Senior Policy Adviser",
+    "employer": "Ministry of Defence",
+    "employment_started": "2006-11-01",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Long career in central government, pensionable public sector role."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary (basic)",
+      "amount": "£145,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus / LTIP (estimate)",
+      "amount": "£45,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Civil service salary",
+      "amount": "£82,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income (2nd property)",
+      "amount": "£28,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage - countryside property",
+        "amount": "£2,150",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Monthly utilities & upkeep (estimated)",
+        "amount": "£950",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Service charge - London flat",
+        "amount": "£420",
+        "frequency": "monthly",
+        "priority": "low",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution",
+      "provider": "Aviva",
+      "value": "£420,000",
+      "policy_number": "AV-ENG-99834"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Final salary (deferred)",
+      "provider": "Former Engineering Pension Scheme",
+      "value": "£360,000",
+      "policy_number": "FES-45721"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Civil Service Pension (defined benefit)",
+      "provider": "NHS/Civil Service Pension",
+      "value": "£610,000",
+      "policy_number": "CSP-22011"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Investment portfolio (ISA & general account)",
+      "provider": "Smith & Reid Wealth",
+      "value": "£1,250,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Venture investments / private equity",
+      "provider": "Private holdings",
+      "value": "£480,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings (access)",
+      "provider": "High Street Bank",
+      "value": "£150,000"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; professional executors appointed.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable POA arranged with solicitor - details held offline."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will updated 2020; trusts for family provision.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Attorney appointed; solicitor contact held."
+  },
+  "objectives": "Preserve capital and provide tax-efficient income in retirement; plan for transition to part-time work and ensure succession planning for the business holdings and investment properties. Consider estate planning to mitigate IHT and review pension drawdown strategies."
+}

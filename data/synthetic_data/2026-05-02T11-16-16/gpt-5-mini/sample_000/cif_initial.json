@@ -1,0 +1,203 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Amelia",
+    "middle_names": "Claire",
+    "last_name": "Reid",
+    "known_as": "Amelia Reid",
+    "pronouns": "she/her",
+    "date_of_birth": "1994-07-12",
+    "place_of_birth": "London, UK",
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "07712 345678",
+    "email_address": "amelia.reid@example.co.uk"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgage (owner-occupier)",
+    "postcode": "SW1V 3JT",
+    "house_name_or_number": "12",
+    "street_name": "Pembroke Lane",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "Greater London",
+    "country": "United Kingdom",
+    "move_in_date": "2022-06-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "QQ123456C",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Marketing Manager (Creative & Content)",
+    "employer": "BrightWave Creative Ltd",
+    "employment_started": "2019-09-02",
+    "highest_rate_of_tax_paid": "40%",
+    "notes": "Works in digital marketing and creative campaigns for consumer brands."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base salary",
+      "amount": "£68,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Freelance consultancy (side projects)",
+      "amount": "£8,400",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income (investment portfolio)",
+      "amount": "£1,200",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Student loan (Plan 2)",
+        "amount": "£150",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Mortgage repayment",
+        "amount": "£1,450",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities & council tax",
+        "amount": "£320",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension (Defined contribution)",
+      "provider": "Aviva Workplace Pension",
+      "value": "£46,500",
+      "policy_number": "WP-AV-984321"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Personal SIPP",
+      "provider": "Hargreaves Lansdown SIPP",
+      "value": "£32,800",
+      "policy_number": "HL-SIPP-22109"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Previous employer pension (transferable DC)",
+      "provider": "Standard Life",
+      "value": "£12,400",
+      "policy_number": "SL-PT-7745"
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares ISA",
+      "provider": "Vanguard ISA",
+      "value": "£54,200"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "General investment account",
+      "provider": "AJ Bell",
+      "value": "£18,600"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings (instant access)",
+      "provider": "Monzo",
+      "value": "£9,300"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No ongoing medical conditions; attends annual check-ups.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Grow retirement savings via the SIPP and ISAs, consolidate pensions where beneficial, and build an emergency fund to cover six months' essential expenses. Interested in tax-efficient investing and occasional ethical/ESG opportunities."
+}

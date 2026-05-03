@@ -1,0 +1,188 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Natalie",
+    "middle_names": null,
+    "last_name": "Hughes",
+    "known_as": "Nat",
+    "pronouns": null,
+    "date_of_birth": "1984-05-14",
+    "place_of_birth": "Leeds",
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Separated",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Private rent",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "Moor Road",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Leeds",
+    "county": null,
+    "country": null,
+    "move_in_date": "2021",
+    "previous_addresses": "Previously lived in Bramley after separation."
+  },
+  "dependants": [
+    {
+      "name": "Elliot",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Mia",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "65",
+    "occupation": "Police Sergeant",
+    "employer": "West Yorkshire Police",
+    "employment_started": "Early 2000s (exact year not stated)",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Works full-time for West Yorkshire Police."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£3,250",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Overtime",
+      "amount": "£250",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Average"
+    }
+  ],
+  "incomes_notes": "Main earned income only; no other regular income noted. Child benefit mentioned but not treated as main income. Child maintenance is informal and unreliable.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£210",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "18 months"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£895",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£168",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Gas and electric",
+        "amount": "£145",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution workplace pension",
+      "provider": "West Yorkshire Pension Fund",
+      "value": "£28,400",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Only one pension pot known. No AVCs or extra pension contributions noted. Contributions are standard workplace arrangement, exact rate unknown.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "Barclays",
+      "value": "£7,800"
+    }
+  ],
+  "savings_and_investments_notes": "Easy-access emergency savings. No other significant savings or investments reported.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No diagnosed long-term conditions or major health issues reported. Some stress due to work/parenting but nothing on paper.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will in place; wants children looked after and money to go to them, but not formalised.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Protect the children if anything happens to her, review pension, build an emergency cash buffer, and plan for university costs for both children."
+}

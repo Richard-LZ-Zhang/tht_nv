@@ -1,0 +1,196 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "James",
+    "middle_names": "A.",
+    "last_name": "Walsh",
+    "known_as": "Jim",
+    "pronouns": "he/him",
+    "date_of_birth": "1958-04-12",
+    "place_of_birth": "Bournemouth",
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Widowed",
+    "home_phone": "01202 555 142",
+    "mobile_phone": "07712 345678",
+    "email_address": "james.walsh@example.co.uk"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "BH1 3AA",
+    "house_name_or_number": "12",
+    "street_name": "Pier View Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Bournemouth",
+    "county": "Dorset",
+    "country": "United Kingdom",
+    "move_in_date": "2005-06-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "AB123456C",
+    "employment_status": "Retired (formerly hospitality business owner)",
+    "desired_retirement_age": "65",
+    "occupation": "Hotel proprietor (previously)",
+    "employer": "Walsh Hotel Group (formerly)",
+    "employment_started": "1985-07-01",
+    "highest_rate_of_tax_paid": "45%",
+    "notes": "Sold majority of trading business in 2019; retains property portfolio and management consulting roles."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Private pension (final salary)",
+      "amount": "£48,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£9,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income (residential properties)",
+      "amount": "£38,400",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Dividends & interest",
+      "amount": "£25,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Income is a mix of pensions, rental income from two let properties and investment income. Tax planning in place; some income sits within ISAs.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Overdraft / short term borrowing",
+        "amount": "£0",
+        "frequency": "monthly",
+        "priority": "low",
+        "timeframe": ""
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property maintenance & insurance (portfolio)",
+        "amount": "£12,000",
+        "frequency": "annually",
+        "priority": "medium",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit (final salary)",
+      "provider": "Former Retail Pensions Trustee",
+      "value": "£650,000",
+      "policy_number": "DB-045678"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Personal pension (SIPP)",
+      "provider": "Hargreaves Lansdown",
+      "value": "£420,000",
+      "policy_number": "SIPP-99827"
+    }
+  ],
+  "pensions_notes": "Drawdown in place for SIPP; DB pension indexed and payable immediately.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Stocks & Shares (listed equities)",
+      "provider": "HL",
+      "value": "£1,200,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Investment properties (2 residential, 1 commercial)",
+      "provider": "Private portfolio",
+      "value": "£2,800,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISAs",
+      "provider": "Barclays",
+      "value": "£85,000"
+    }
+  ],
+  "savings_and_investments_notes": "Significant allocation to equities and property; working with solicitor for wills and trusts.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Active and mobile; attends regular GP check-ups. No chronic conditions declared.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place dated 2018, updated 2022; includes provisions for grandchildren.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Daughter, Claire Walsh, DOB 1986-02-10. Attorney for health and property."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Preserve capital and provide income for lifestyle and family bequests. Reduce tax liabilities on investment income and plan intergenerational wealth transfer. Consider downsizing options in 3–5 years and review pension drawdown strategy."
+}

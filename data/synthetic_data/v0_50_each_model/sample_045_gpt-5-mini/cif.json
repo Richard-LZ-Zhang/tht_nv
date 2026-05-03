@@ -1,0 +1,189 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Helen",
+    "middle_names": "A.",
+    "last_name": "Chamberlain",
+    "known_as": "Helen",
+    "pronouns": "she/her",
+    "date_of_birth": "1959-04-16",
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": "Female",
+    "legal_sex": "F",
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "Alan",
+    "middle_names": "J.",
+    "last_name": "Reeves",
+    "known_as": "Alan",
+    "pronouns": "he/him",
+    "date_of_birth": "1958-09-03",
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": "Male",
+    "legal_sex": "M",
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": null,
+    "house_name_or_number": "12",
+    "street_name": "Marine Parade",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Brighton",
+    "county": null,
+    "country": "United Kingdom",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Part-time self-employed (marketing & communications consultant)",
+    "desired_retirement_age": null,
+    "occupation": "Marketing & Communications Consultant",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Retired (local government pension)",
+    "desired_retirement_age": null,
+    "occupation": "Former Local Government Officer",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Self-employed consultancy income (net)",
+      "amount": "£1,800",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Local government pension (net)",
+      "amount": "£1,900",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "State Pension (combined)",
+      "amount": "£560",
+      "frequency": "weekly",
+      "net_or_gross": "net",
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": null,
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council Tax",
+        "amount": "£150",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Building & Contents Insurance",
+        "amount": "£35",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities (gas & electric)",
+        "amount": "£120",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Personal pension (SIPP)",
+      "provider": "Aviva",
+      "value": "£48,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit (Local Government Pension)",
+      "provider": "Local Authority Pension Scheme",
+      "value": "£220,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "Halifax",
+      "value": "£25,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks & Shares ISAs",
+      "provider": null,
+      "value": "£8,200"
+    }
+  ],
+  "savings_and_investments_notes": null,
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No ongoing serious conditions; attends annual check-ups.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Manages high blood pressure",
+    "state_of_health_explanation": "Managed high blood pressure with medication; otherwise mobile and active.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Maintain a steady retirement income, protect Alan's pension, keep estate planning simple and pursue modest tax-efficient growth. Recently discussed a short break in the UK next spring to consider whether to consolidate some accounts."
+}

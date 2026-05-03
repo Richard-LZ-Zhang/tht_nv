@@ -1,0 +1,225 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Ava",
+    "middle_names": "R",
+    "last_name": "Harrington",
+    "known_as": "Ava",
+    "pronouns": "she/her",
+    "date_of_birth": "1986",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Single",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged homeowner",
+    "postcode": "94110",
+    "house_name_or_number": "218",
+    "street_name": "Valencia Street",
+    "address_line_3": "Apt 3B",
+    "address_line_4": "",
+    "town_city": "San Francisco",
+    "county": "",
+    "country": "USA",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "USA",
+    "national_insurance_number": "",
+    "employment_status": "Full time",
+    "desired_retirement_age": "65",
+    "occupation": "Creative Director",
+    "employer": "Lumen Creative Agency",
+    "employment_started": "About 4 years ago",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Receives W-2 income from Lumen; freelance income reported on 1099s. Occasional minor K-1s from a small partnership. Works hybrid. Employer provides a partial 401(k) match; client tries to max 401(k) deferrals and contributes to IRA when possible."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary - Lumen Creative Agency",
+      "amount": "$220,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Freelance consulting income",
+      "amount": "$3,500",
+      "frequency": "Monthly",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividend income",
+      "amount": "$18,000",
+      "frequency": "Annual",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income (2 investment properties)",
+      "amount": "$5,500",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Rental income is from properties in Marin County and Portland, Oregon. Portland property had a one-month vacancy last summer; Marin has been steady. Client makes quarterly estimated tax payments for freelance and rental income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Primary residence mortgage",
+        "amount": "$3,600",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Marin investment property mortgage",
+        "amount": "$2,450",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property taxes (combined)",
+        "amount": "$28,000",
+        "frequency": "Annual",
+        "priority": "",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Homeowners insurance and HOA",
+        "amount": "$650",
+        "frequency": "Monthly",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$480,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Traditional IRA",
+      "provider": "Fidelity",
+      "value": "$160,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Schwab",
+      "value": "$95,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client contributes regularly, tries to max 401(k) up to employer limits, and receives a partial employer match. Holdings are diversified funds; no employer stock. Client is interested in evaluating gradual Roth conversions over multiple years.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Brokerage account",
+      "provider": "TD Ameritrade",
+      "value": "$1,250,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Municipal bond portfolio",
+      "provider": "Local muni boutique",
+      "value": "$325,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Family trust",
+      "provider": "Private trustee",
+      "value": "$850,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings / emergency fund",
+      "provider": "Ally",
+      "value": "$120,000"
+    }
+  ],
+  "savings_and_investments_notes": "Client also owns two investment properties (Marin County and Portland, Oregon), but values were not provided. TD Ameritrade account is mainly equities and ETFs with some concentrated tech/media single-name positions; no margin or options exposure. Municipal bond holdings are in a separate portfolio, mostly California-exempt with some multi-state and some Oregon-exempt exposure. Trust described as a revocable discretionary family trust administered by a private trustee; exact trustee naming to be confirmed. Client has online access to Vanguard, Fidelity, Schwab, TD Ameritrade, Ally, muni manager portal, and trust portal.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Regular checkups; no material health concerns disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No current long-term care needs and not planning separate LTC insurance.",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills are in place.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Marcus Reid, Esq."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Preserve capital, reduce tax drag on investments, and retire comfortably at age 65. Review asset allocation and restructure holdings for better downside protection, tax efficiency, and reduced concentration risk in taxable brokerage positions. Evaluate tax-loss harvesting, tax-aware asset location, muni bond laddering, and gradual Roth conversions. Review estate planning, optimize trust beneficiaries/provisions, and enable the trust to support charitable goals. Establish a small arts education philanthropic vehicle within the next year (private foundation or donor-advised fund), primarily focused on the Bay Area, with possible seed funding of roughly $100,000 to $250,000. Client prefers a conservative starting proposal, delegated advice, consolidated reporting, and quarterly reviews."
+}

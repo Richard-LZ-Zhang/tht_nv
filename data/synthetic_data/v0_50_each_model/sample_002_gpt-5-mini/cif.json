@@ -1,0 +1,221 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Alyssa",
+    "middle_names": "Marie",
+    "last_name": "Garcia",
+    "known_as": "Aly",
+    "pronouns": null,
+    "date_of_birth": "1987-06-12",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Thomas",
+    "middle_names": "E.",
+    "last_name": "Marshall",
+    "known_as": "Tom",
+    "pronouns": null,
+    "date_of_birth": "1977-11-03",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Owner (mortgage)",
+    "postcode": "02139",
+    "house_name_or_number": "42",
+    "street_name": "Union Street",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Cambridge",
+    "county": null,
+    "country": "US",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Mateo",
+      "date_of_birth": "2014",
+      "dependent_until": null
+    },
+    {
+      "name": "Isla",
+      "date_of_birth": "2018",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65-67",
+    "occupation": "Director of Programs",
+    "employer": "HopeWorks Foundation",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Partner",
+    "desired_retirement_age": "65-67",
+    "occupation": "Litigation Partner",
+    "employer": "Marshall & Cole LLP",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$78,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "client2",
+      "name": "Salary (partner draw + bonus)",
+      "amount": "$210,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income (vacation condo)",
+      "amount": "$9,600",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Client2 income includes variable bonuses (figure is approximate).",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "$2,650",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Auto lease",
+        "amount": "$420",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property tax & insurance",
+        "amount": "$950",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$84,200",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Fidelity",
+      "value": "$26,400",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Charles Schwab",
+      "value": "$310,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "$72,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": null,
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage account",
+      "provider": null,
+      "value": "$142,300"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings (emergency fund)",
+      "provider": null,
+      "value": "$36,800"
+    },
+    {
+      "owner": "client2",
+      "investment_type": "College 529 plan",
+      "provider": "Vanguard 529",
+      "value": "$31,200"
+    }
+  ],
+  "savings_and_investments_notes": "Household maintains a conservative-growth portfolio; Aly is monitoring market volatility and considering whether to rebalance.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No ongoing conditions; routine care only.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place.",
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Managed seasonal allergies; otherwise healthy.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place.",
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Retire between ages 65–67 with modest travel; fully fund children's college education; maintain an emergency reserve equivalent to six months' household expenses; review and consider rebalancing conservative-growth portfolio due to recent market volatility."
+}

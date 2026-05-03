@@ -1,0 +1,20 @@
+{
+  "sample_id": "sample_027_gpt-5.4-mini",
+  "generator_model": "gpt-5.4-mini",
+  "generator_seed": "run-2026-05-02:27",
+  "scenario": {
+    "country": "US",
+    "household": "solo",
+    "client_1_age_bracket": "35-44",
+    "wealth_tier": "high_net_worth (multiple properties, significant investments, sizeable pensions)",
+    "client_1_occupation_sector": "creative / media / marketing"
+  },
+  "style_example_source": "synthetic_transcript2",
+  "input_sample_dir": "data/synthetic_data/v0_50_each_model/sample_027_gpt-5.4-mini",
+  "input_files": {
+    "cif": "data/synthetic_data/v0_50_each_model/sample_027_gpt-5.4-mini/cif.json",
+    "transcript": "data/synthetic_data/v0_50_each_model/sample_027_gpt-5.4-mini/transcript.json",
+    "narrative": "data/synthetic_data/v0_50_each_model/sample_027_gpt-5.4-mini/narrative.txt",
+    "meta": "data/synthetic_data/v0_50_each_model/sample_027_gpt-5.4-mini/meta.json"
+  }
+}

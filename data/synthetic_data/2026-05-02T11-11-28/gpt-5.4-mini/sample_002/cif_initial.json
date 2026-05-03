@@ -1,0 +1,176 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Martin",
+    "middle_names": "",
+    "last_name": "Ellis",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1963-09-14",
+    "place_of_birth": "Ohio, USA",
+    "nationality": "American",
+    "gender": "Male",
+    "legal_sex": "Male",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(614) 555-0198",
+    "email_address": "martin.ellis@example.com"
+  },
+  "client_2": {
+    "title": "Ms",
+    "first_name": "Tanya",
+    "middle_names": "",
+    "last_name": "Ellis",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1972-04-28",
+    "place_of_birth": "Indiana, USA",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "Female",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "(317) 555-0127",
+    "email_address": "tanya.ellis@example.com"
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "43215",
+    "house_name_or_number": "214",
+    "street_name": "S High St",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Columbus",
+    "county": "Franklin County",
+    "country": "USA",
+    "move_in_date": "2021-08-01",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Senior loan operations analyst",
+    "employer": "Midwestern Community Bank",
+    "employment_started": "2016-03-21",
+    "highest_rate_of_tax_paid": "22% federal bracket",
+    "notes": "Works mostly in back-office loan administration; eligible for standard 401(k) match."
+  },
+  "employment_client_2": {
+    "country_domiciled": "USA",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Dispatch supervisor",
+    "employer": "Heartland Freight Lines",
+    "employment_started": "2018-11-05",
+    "highest_rate_of_tax_paid": "22% federal bracket",
+    "notes": "Shift-based role with occasional overtime; no current second job."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Take-home pay",
+      "amount": "$4,150",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client2",
+      "name": "Take-home pay",
+      "amount": "$3,250",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Household income covers rent and day-to-day bills, but there is little remaining each month for saving.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Credit card minimums",
+        "amount": "$180",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "$1,450",
+        "frequency": "monthly",
+        "priority": "high",
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": "$245",
+        "frequency": "monthly",
+        "priority": "medium",
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Employer plan",
+      "value": "$28,400",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Employer plan",
+      "value": "$14,700",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Both clients contribute enough to get the employer match, but contributions are kept modest due to cashflow constraints.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Emergency savings account",
+      "provider": "Local credit union",
+      "value": "$3,200"
+    }
+  ],
+  "savings_and_investments_notes": "Savings are kept in cash for emergencies; no brokerage account or property investments.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major ongoing conditions reported.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will completed in 2019.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally well, with seasonal allergies.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Build a larger emergency fund, reduce credit card debt, and review retirement planning to make sure both pensions stay on track for a modest retirement."
+}

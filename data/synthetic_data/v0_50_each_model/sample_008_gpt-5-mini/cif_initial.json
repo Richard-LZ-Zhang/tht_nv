@@ -1,0 +1,222 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Ava",
+    "middle_names": "L.",
+    "last_name": "Reynolds",
+    "known_as": "Ava",
+    "pronouns": "she/her",
+    "date_of_birth": "1992-06-14",
+    "place_of_birth": "Seattle, WA",
+    "nationality": "United States",
+    "gender": "Female",
+    "legal_sex": "F",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "206-555-0187",
+    "email_address": "ava.reynolds@email.com"
+  },
+  "client_2": {
+    "title": "Mr",
+    "first_name": "Mateo",
+    "middle_names": "",
+    "last_name": "Garcia",
+    "known_as": "Mateo",
+    "pronouns": "he/him",
+    "date_of_birth": "1994-11-02",
+    "place_of_birth": "San Diego, CA",
+    "nationality": "United States",
+    "gender": "Male",
+    "legal_sex": "M",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "619-555-2473",
+    "email_address": "mateo.garcia@email.com"
+  },
+  "current_address": {
+    "ownership_status": "Mortgage",
+    "postcode": "98109",
+    "house_name_or_number": "438",
+    "street_name": "Fairview Ave N",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Seattle",
+    "county": "King County",
+    "country": "United States",
+    "move_in_date": "2020-08-01",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Lucas Reynolds-Garcia",
+      "date_of_birth": "2018-03-22",
+      "dependent_until": "2036-03-22"
+    },
+    {
+      "name": "Maya Reynolds-Garcia",
+      "date_of_birth": "2021-10-15",
+      "dependent_until": "2039-10-15"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "SSN: 465-12-7890",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Senior Marketing Manager — Creative & Content",
+    "employer": "Northlight Media Group",
+    "employment_started": "2017-09-04",
+    "highest_rate_of_tax_paid": "32%",
+    "notes": "Leads digital campaigns and brand partnerships; significant bonus potential."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "SSN: 577-23-6611",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "65",
+    "occupation": "Lead Carpenter / Site Foreman",
+    "employer": "Seaport Construction LLC",
+    "employment_started": "2015-06-15",
+    "highest_rate_of_tax_paid": "22%",
+    "notes": "Oversees residential builds and remodeling; overtime common in peak seasons."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Base Salary",
+      "amount": "$125,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client1",
+      "name": "Performance Bonus (average)",
+      "amount": "$18,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Base Salary",
+      "amount": "$72,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Occasional Rental Income (Airbnb spare room)",
+      "amount": "$6,000",
+      "frequency": "annually",
+      "net_or_gross": "net",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Client 1 receives regular annual bonus tied to campaign performance. Client 2 has seasonal overtime.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car Loan (Toyota Highlander)",
+        "amount": "$580",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "3 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage Payment (30yr fixed)",
+        "amount": "$2,450",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Property Taxes & Insurance (estimated)",
+        "amount": "$5,400",
+        "frequency": "annually",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "$78,500",
+      "policy_number": "VN-401K-8932"
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Roth IRA",
+      "provider": "Fidelity",
+      "value": "$24,300",
+      "policy_number": "FD-RIRA-4411"
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "T. Rowe Price",
+      "value": "$36,200",
+      "policy_number": "TRP-401K-1157"
+    }
+  ],
+  "pensions_notes": "Both contribute regularly to employer 401(k); client1 maxes Roth IRA contributions when possible.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Taxable brokerage (equities & ETFs)",
+      "provider": "Vanguard Brokerage",
+      "value": "$92,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings (emergency fund)",
+      "provider": "Ally Bank",
+      "value": "$28,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Stock options / RSUs (vested)",
+      "provider": "Northlight Media Equity Plan",
+      "value": "$34,000"
+    }
+  ],
+  "savings_and_investments_notes": "Portfolio tilted toward growth ETFs and selective individual equities; emergency fund covers ~4 months.",
+  "health_client_1": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Simple will created 2022",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Grow long-term savings for children's education, continue maximizing retirement contributions, and purchase a vacation home within 7–10 years while maintaining a 3–6 month emergency fund."
+}

@@ -1,0 +1,190 @@
+{
+  "client_1": {
+    "title": "Dr.",
+    "first_name": "Laura",
+    "middle_names": "M.",
+    "last_name": "Hughes",
+    "known_as": "Laura",
+    "pronouns": "",
+    "date_of_birth": "1988-05-12",
+    "place_of_birth": "",
+    "nationality": "United States",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Mr.",
+    "first_name": "Daniel",
+    "middle_names": "R.",
+    "last_name": "Moreno",
+    "known_as": "Dan",
+    "pronouns": "",
+    "date_of_birth": "1976-11-03",
+    "place_of_birth": "",
+    "nationality": "United States",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Mortgaged",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "Walnut Street",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Boston",
+    "county": "",
+    "country": "USA",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "",
+    "occupation": "Associate Professor",
+    "employer": "Wellington-Bates University",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": "",
+    "employment_status": "Full-time",
+    "desired_retirement_age": "",
+    "occupation": "Fleet Supervisor",
+    "employer": "NorthStar Logistics",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "University salary",
+      "amount": "$6,200",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "Logistics salary",
+      "amount": "$4,100",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Occasional adjunct teaching / overtime",
+      "amount": "$6,000",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car loan",
+        "amount": "$420",
+        "frequency": "monthly",
+        "priority": "Medium",
+        "timeframe": "3 years remaining"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "$2,100",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": "22 years remaining"
+      },
+      {
+        "owner": "joint",
+        "name": "Home insurance / property tax",
+        "amount": "$450",
+        "frequency": "monthly",
+        "priority": "High",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "University 403(b)",
+      "provider": "Vanguard",
+      "value": "$68,500",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Employer 401(k)",
+      "provider": "Fidelity",
+      "value": "$42,300",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield savings (emergency)",
+      "provider": "Ally Bank",
+      "value": "$15,800"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Traditional IRA",
+      "provider": "Vanguard",
+      "value": "$9,400"
+    }
+  ],
+  "savings_and_investments_notes": "",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place naming spouse; durable power of attorney names spouse",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable POA names spouse"
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place naming spouse; durable power of attorney names spouse",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Durable POA names spouse"
+  },
+  "objectives": "Build retirement savings to supplement Laura’s pension, accelerate mortgage repayment, maintain a three- to six-month emergency fund, review beneficiary designations, and consolidate smaller retirement accounts. Discuss impact of market volatility on retirement timing."
+}

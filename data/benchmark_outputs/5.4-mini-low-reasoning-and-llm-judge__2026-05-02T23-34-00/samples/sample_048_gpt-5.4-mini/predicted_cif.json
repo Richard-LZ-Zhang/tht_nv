@@ -1,0 +1,212 @@
+{
+  "client_1": {
+    "title": "Ms",
+    "first_name": "Sarah",
+    "middle_names": null,
+    "last_name": "Miller",
+    "known_as": "Sarah",
+    "pronouns": null,
+    "date_of_birth": "24 November 1975",
+    "place_of_birth": "Leeds",
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Separated",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Private rent",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Leeds",
+    "county": null,
+    "country": null,
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Emily",
+      "date_of_birth": null,
+      "dependent_until": "Financially dependent"
+    },
+    {
+      "name": "Jacob",
+      "date_of_birth": null,
+      "dependent_until": "Financially dependent"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "60",
+    "occupation": "HGV driver",
+    "employer": "Northern Freight Logistics Ltd",
+    "employment_started": "2018",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Occasional overtime; take-home pay around £2,150 per month."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Net wages",
+      "amount": "£2,150",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child maintenance",
+      "amount": "£320",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "current"
+    }
+  ],
+  "incomes_notes": "Occasional overtime may add around £100 to £200 sometimes, but it is not guaranteed and not relied upon. Client said child benefit is received but asked to leave it out.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Car finance",
+        "amount": "£298",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Store card minimum payment",
+        "amount": "£45",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£795",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£162",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Gas and electricity",
+        "amount": "£150",
+        "frequency": "monthly",
+        "priority": "variable",
+        "timeframe": "current"
+      },
+      {
+        "owner": "client1",
+        "name": "Broadband",
+        "amount": "£35",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      },
+      {
+        "owner": "joint",
+        "name": "Phone contracts",
+        "amount": "£60",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Legal and General",
+      "value": "£6,400",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client believes there may have been an older pension from a previous warehouse job, but details are unclear and it may have been merged or lost in the mix.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings pot",
+      "provider": null,
+      "value": "£850"
+    }
+  ],
+  "savings_and_investments_notes": "No ISAs, premium bonds, or other investments mentioned. Savings are instant access and kept for emergencies.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No major conditions disclosed. Client reported being tired at times but otherwise well.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "No will currently in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "No power of attorney in place."
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Protect the children, reduce monthly pressure/outgoings, build an accessible emergency buffer, and put suitable protection and will arrangements in place."
+}

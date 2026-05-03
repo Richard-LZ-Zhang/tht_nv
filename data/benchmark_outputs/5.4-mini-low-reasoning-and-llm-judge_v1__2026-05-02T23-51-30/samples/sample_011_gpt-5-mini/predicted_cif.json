@@ -1,0 +1,200 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Robert",
+    "middle_names": null,
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "US",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": "617-555-0123",
+    "email_address": "robert.henderson@example.com"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Angela",
+    "middle_names": null,
+    "last_name": "Henderson",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "US",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": "617-555-0456",
+    "email_address": "angela.henderson@gmail.com"
+  },
+  "current_address": {
+    "ownership_status": "Owned with mortgage",
+    "postcode": "02116",
+    "house_name_or_number": "42",
+    "street_name": "Commonwealth Avenue",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Boston",
+    "county": null,
+    "country": "USA",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Emily Henderson",
+      "date_of_birth": null,
+      "dependent_until": "2026-06-30"
+    },
+    {
+      "name": "James Henderson",
+      "date_of_birth": null,
+      "dependent_until": "2034-06-30"
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Semi-retired",
+    "desired_retirement_age": "65",
+    "occupation": "Consultant / former bank executive",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Receives a company pension and does consulting work. Consulting income is variable; baseline noted as £7,200 per year from transcript but amount stated in USD context, so captured as provided."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "67",
+    "occupation": "Process engineer",
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Company pension",
+      "amount": "£28,500",
+      "frequency": "Annually",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "client1",
+      "name": "Consulting income",
+      "amount": "£7,200",
+      "frequency": "Annually",
+      "net_or_gross": null,
+      "timeframe": "Variable"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£85,000",
+      "frequency": "Annually",
+      "net_or_gross": null,
+      "timeframe": null
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income from condo",
+      "amount": "£6,000",
+      "frequency": "Annually",
+      "net_or_gross": null,
+      "timeframe": null
+    }
+  ],
+  "incomes_notes": "Company pension is a defined benefit pension. Consulting income was described as variable and may go up or down. Rental income is net-ish and from a jointly owned condo.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage repayment",
+        "amount": "£1,250",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": null
+      },
+      {
+        "owner": "joint",
+        "name": "Property tax and insurance",
+        "amount": "£650",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": null
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit company pension",
+      "provider": null,
+      "value": null,
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "£62,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client 1 stated the pension is an income benefit rather than a pot value. Provider for client 2's 401(k) was uncertain, possibly Vanguard.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": null,
+      "value": "£18,400"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage account",
+      "provider": null,
+      "value": "£34,250"
+    }
+  ],
+  "savings_and_investments_notes": "Brokerage holds a mix of equities and funds; clients want to reduce downside risk and may consolidate accounts. Preference for lower volatility, diversified funds/ETFs, low fees, and simplicity. No other investments reported beyond 401(k), brokerage, and savings.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally in good health. No smoking and nothing major reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will exists; spouse first, then children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Angela Henderson has power of attorney for Robert Henderson."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally in good health. No smoking and nothing major reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will exists; spouse first, then children.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Robert Henderson has power of attorney for Angela Henderson."
+  },
+  "objectives": "Top up retirement income, keep capital safe, pay off the mortgage within ten years, fund Emily and James' education, maintain liquidity for emergencies, reduce downside risk in the brokerage account while keeping some growth, keep things simple with low fees, and consider ESG preferences excluding tobacco and high-carbon investments."
+}

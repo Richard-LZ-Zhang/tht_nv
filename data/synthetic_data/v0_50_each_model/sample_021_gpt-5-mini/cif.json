@@ -1,0 +1,181 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "David",
+    "middle_names": "",
+    "last_name": "Harris",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1967-04-12",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Margaret",
+    "middle_names": "Anne",
+    "last_name": "Harris",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "1958-09-30",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "18",
+    "street_name": "Willoughby Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Oxford",
+    "county": "",
+    "country": "United Kingdom",
+    "move_in_date": "",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired (formerly Software Engineer)",
+    "desired_retirement_age": "",
+    "occupation": "Software Engineer (retired)",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Retired from full-time work in 2023; does occasional freelance consultancy"
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Workplace pension (defined contribution)",
+      "amount": "£14,500",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "client2",
+      "name": "State Pension",
+      "amount": "£9,600",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    },
+    {
+      "owner": "joint",
+      "name": "Interest / dividends (savings)",
+      "amount": "£1,200",
+      "frequency": "annually",
+      "net_or_gross": "gross",
+      "timeframe": ""
+    }
+  ],
+  "incomes_notes": "Client1 receives DC workplace pension; occasional freelance consultancy income only.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council Tax",
+        "amount": "£1,800",
+        "frequency": "annually",
+        "priority": "Essential",
+        "timeframe": ""
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities & broadband",
+        "amount": "£2,100",
+        "frequency": "annually",
+        "priority": "Essential",
+        "timeframe": ""
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined contribution pension",
+      "provider": "Acorn",
+      "value": "£120,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Personal pension",
+      "provider": "",
+      "value": "£18,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client1 holds the larger workplace DC pension; client2 has a modest personal pension plus state pension.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash savings (instant access)",
+      "provider": "",
+      "value": "£24,500"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks & shares ISA",
+      "provider": "",
+      "value": "£16,200"
+    }
+  ],
+  "savings_and_investments_notes": "Reserve funds held for emergencies and occasional travel.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Arthritis in knees; may need increased support in future",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "Possible in future",
+    "long_term_care_explanation": "May need increased support in coming years; family willing to assist",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills in place",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Preserve capital; generate a reliable retirement income to cover living costs and potential future healthcare for Margaret; retain liquidity for emergencies and occasional travel; cautious, income-focused plan to mitigate market volatility and leave a modest legacy to their two adult children."
+}

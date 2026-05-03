@@ -1,0 +1,189 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "James",
+    "middle_names": "R.",
+    "last_name": "Holloway",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1956",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": "617-555-0101",
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Eleanor",
+    "middle_names": null,
+    "last_name": "Holloway",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "1953",
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": "617-555-0101",
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "owned outright",
+    "postcode": null,
+    "house_name_or_number": "24",
+    "street_name": "Maple Street",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Boston",
+    "county": null,
+    "country": null,
+    "move_in_date": "1995",
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "retired",
+    "desired_retirement_age": null,
+    "occupation": "Professor Emeritus",
+    "employer": "Northeast State University",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired in 2021. Occasionally does guest lectures."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": "retired",
+    "desired_retirement_age": null,
+    "occupation": "School administrator",
+    "employer": "City school district",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Retired now."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State University pension",
+      "amount": "$14,400",
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": "annually"
+    },
+    {
+      "owner": "client2",
+      "name": "School district defined benefit pension",
+      "amount": "$10,800",
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": "annually"
+    },
+    {
+      "owner": "joint",
+      "name": "Social Security",
+      "amount": "$18,000",
+      "frequency": "monthly",
+      "net_or_gross": null,
+      "timeframe": "annually"
+    }
+  ],
+  "incomes_notes": "Pension and Social Security income is received monthly but generally planned on an annual basis. No regular earned income beyond occasional lecture fees.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Property taxes and insurance",
+        "amount": "$4,200",
+        "frequency": "annually",
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and maintenance",
+        "amount": "$350",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Medicare extras (Medigap and Part D premiums)",
+        "amount": "$250",
+        "frequency": "monthly",
+        "priority": null,
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit",
+      "provider": "State University",
+      "value": "$14,400",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit",
+      "provider": "School district",
+      "value": "$10,800",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Annual pension statements are received and survivor benefits exist. Providers were described as the State system and the school district.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings account",
+      "provider": null,
+      "value": "$6,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Traditional IRA",
+      "provider": "Local bank",
+      "value": "$18,200"
+    }
+  ],
+  "savings_and_investments_notes": "They prefer liquid, low-risk, FDIC-insured savings. No other significant investments or brokerage accounts were reported.",
+  "health_client_1": {
+    "current_state_of_health": "Fair",
+    "state_of_health_explanation": "Managing hypertension; takes daily medication and blood pressure is under control.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care insurance in place and no current long-term care needs reported.",
+    "will_exists": "Yes",
+    "information_about_will": "Will exists; executors named; some funeral wishes noted but not formalised.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Eleanor is James's attorney; James is Eleanor's attorney."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Occasional arthritis flare-ups in the knees, otherwise good.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care insurance in place and no current long-term care needs reported.",
+    "will_exists": "Yes",
+    "information_about_will": "Will exists; executors named; some funeral wishes noted but not formalised.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "James is Eleanor's attorney; Eleanor is James's attorney."
+  },
+  "objectives": "Maintain secure income from pensions and Social Security; avoid debt; build and keep an emergency cash reserve of about $8,000-$10,000; keep investments low risk and liquid; address market volatility and rising healthcare costs; keep estate planning straightforward with an equal split and funds available for funeral expenses."
+}

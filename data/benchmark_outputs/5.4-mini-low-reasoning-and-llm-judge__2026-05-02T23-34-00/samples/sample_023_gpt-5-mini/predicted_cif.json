@@ -1,0 +1,226 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Laura",
+    "middle_names": null,
+    "last_name": "Hernandez",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "US",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Divorced",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "78212",
+    "house_name_or_number": "412",
+    "street_name": "E Houston",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "San Antonio",
+    "county": null,
+    "country": "US",
+    "move_in_date": "June 2020",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Mateo",
+      "date_of_birth": "2012",
+      "dependent_until": null
+    },
+    {
+      "name": "Isabella",
+      "date_of_birth": "2016",
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Part time employed",
+    "desired_retirement_age": "65",
+    "occupation": "Registered nurse",
+    "employer": "St. Luke's Community Hospital",
+    "employment_started": "A few years ago",
+    "highest_rate_of_tax_paid": null,
+    "notes": "Works mostly evenings; limits overtime due to childcare."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Take home pay",
+      "amount": "£3,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Child benefit",
+      "amount": "£250",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "Total monthly net income approximately £3,450.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Auto loan",
+        "amount": "£275",
+        "frequency": "Monthly",
+        "priority": "Medium",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "£1,150",
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities",
+        "amount": "£220",
+        "frequency": "Monthly",
+        "priority": "Medium",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Renter's insurance",
+        "amount": "£12",
+        "frequency": "Monthly",
+        "priority": "Low",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Phone bill",
+        "amount": "£60",
+        "frequency": "Monthly",
+        "priority": "Low",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Streaming services",
+        "amount": "£20",
+        "frequency": "Monthly",
+        "priority": "Low",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Childcare / after-school program",
+        "amount": "£100",
+        "frequency": "Monthly",
+        "priority": "Medium",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Groceries",
+        "amount": "£350",
+        "frequency": "Monthly",
+        "priority": "High",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "£6,800",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client believes employer may match up to around 3%; currently contributes a small pre-tax amount. No other retirement accounts or rollovers reported. Beneficiary details may need updating after divorce.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings",
+      "provider": null,
+      "value": "£1,200"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "£6,800"
+    }
+  ],
+  "savings_and_investments_notes": "Client prefers cash for emergency fund and wants flexibility for college savings. Small credit card balance mentioned, under £500, but not included as a savings/investment asset.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No chronic conditions reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "No",
+    "information_about_will": "Has not made a will yet.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Build an emergency fund to £5,000 in three years, reduce high-interest debt, start saving for the children’s college costs, review and potentially increase 401(k) contributions, check employer match, and explore low-cost life/income protection with flexibility in savings options."
+}

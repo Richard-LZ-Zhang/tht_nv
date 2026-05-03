@@ -1,0 +1,206 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Emily",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "14 August 1992",
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": "22 March 1990",
+    "place_of_birth": null,
+    "nationality": "American",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Homeowner with mortgage",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": null,
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Seattle",
+    "county": null,
+    "country": "United States",
+    "move_in_date": null,
+    "previous_addresses": "No other current addresses mentioned."
+  },
+  "dependants": [
+    {
+      "name": "Lily",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Noah",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": "Early sixties",
+    "occupation": "Senior Brand Strategist",
+    "employer": "Northwest Pulse Media",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Base salary $118,000 gross plus average bonus about $14,000 gross."
+  },
+  "employment_client_2": {
+    "country_domiciled": "US",
+    "resident_for_tax": "US",
+    "national_insurance_number": null,
+    "employment_status": "Self-employed",
+    "desired_retirement_age": null,
+    "occupation": "Residential electrician and contractor",
+    "employer": "Carter Electrical Services LLC",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Average drawings about $132,000; income fluctuates seasonally."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£118,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Bonus",
+      "amount": "£14,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Average"
+    },
+    {
+      "owner": "client2",
+      "name": "Drawings",
+      "amount": "£132,000",
+      "frequency": "Annual",
+      "net_or_gross": "Gross",
+      "timeframe": "Average"
+    }
+  ],
+  "incomes_notes": "Emily's bonus is variable but typically around $14,000. David's drawings are lumpy/seasonal.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client2",
+        "name": "Truck and equipment loan",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Mortgage",
+        "amount": "£3,450",
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Vanguard",
+      "value": "£186,500",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SEP IRA",
+      "provider": "Fidelity",
+      "value": "£124,300",
+      "policy_number": null
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Roth IRA",
+      "provider": "Schwab",
+      "value": "£52,800",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client 1 contributes via payroll and sometimes extra; client 2 makes SEP contributions when cash flow allows. Old account was rolled into Fidelity.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Savings / cash savings",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Brokerage / taxable brokerage account",
+      "provider": null,
+      "value": null
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Index funds",
+      "provider": null,
+      "value": null
+    }
+  ],
+  "savings_and_investments_notes": "Approx. $28,000-$30,000 in accessible cash savings mentioned; additional brokerage and joint flexible investment assets noted, no exact values given.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will reviewed after Noah was born; named guardians include Emily's sister Sarah and David's brother Tom.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "POA in place; details not specified."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Minor bad back sometimes from work, not serious.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place; guardians named are Sarah and Tom.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "POA in place; details not specified."
+  },
+  "objectives": "Retirement readiness / retirement planning, children's education funding (flexible approach, likely 529s or similar), tax efficiency, and family/business protection. Also wants more organization and clearer understanding of current position."
+}

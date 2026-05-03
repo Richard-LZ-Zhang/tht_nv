@@ -1,0 +1,217 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "David",
+    "middle_names": "Alan",
+    "last_name": "Harris",
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": "British",
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Single",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": "david@harrisbuild.co.uk"
+  },
+  "client_2": {
+    "title": null,
+    "first_name": null,
+    "middle_names": null,
+    "last_name": null,
+    "known_as": null,
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": null,
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": null,
+    "postcode": "BS8 1UB",
+    "house_name_or_number": "12",
+    "street_name": "Clifton Hill",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Bristol",
+    "county": null,
+    "country": "UK",
+    "move_in_date": null,
+    "previous_addresses": null
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Self-employed",
+    "desired_retirement_age": "65",
+    "occupation": "Director and on-site carpenter",
+    "employer": "Harris Construction Ltd",
+    "employment_started": "2003",
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Owns and runs Harris Construction Ltd; 12-person team; carries out carpentry, refurbishment, client meetings and paperwork. Mostly drawings, occasional salary."
+  },
+  "employment_client_2": {
+    "country_domiciled": null,
+    "resident_for_tax": null,
+    "national_insurance_number": null,
+    "employment_status": null,
+    "desired_retirement_age": null,
+    "occupation": null,
+    "employer": null,
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": null
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Business drawings",
+      "amount": "£9,500",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income from buy-to-let",
+      "amount": "£2,100",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client1",
+      "name": "Dividends from investment portfolio",
+      "amount": "£18,000",
+      "frequency": "Annual",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    }
+  ],
+  "incomes_notes": "No benefits or pension income currently being received.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Commercial workshop loan",
+        "amount": "£1,450",
+        "frequency": "Monthly",
+        "priority": "Priority",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Buy-to-let mortgage",
+        "amount": "£1,100",
+        "frequency": "Monthly",
+        "priority": "Priority",
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Council tax",
+        "amount": "£215",
+        "frequency": "Monthly",
+        "priority": "Priority",
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities and maintenance",
+        "amount": "£420",
+        "frequency": "Monthly",
+        "priority": "Priority",
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Personal pension",
+      "provider": "Aviva",
+      "value": "£420,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Nest",
+      "value": "£185,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "Hargreaves Lansdown",
+      "value": "£310,000",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Client has occasional pension contributions and is considering consolidation. No known protected benefits or tax-free cash protections.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Investment portfolio",
+      "provider": "Fidelity",
+      "value": "£1,250,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash savings",
+      "provider": null,
+      "value": "£120,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Buy-to-let property",
+      "provider": null,
+      "value": "£420,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Commercial workshop property",
+      "provider": null,
+      "value": "£560,000"
+    }
+  ],
+  "savings_and_investments_notes": "Fidelity portfolio is mostly equities with some fixed income and a direct holding in a construction supply company of around 10% of the pot. Client also mentioned keeping around £100,000 as an accessible buffer. No EIS/SEIS, offshore assets, or overseas accounts disclosed. Workshop is owned personally; buy-to-let is mortgaged.",
+  "health_client_1": {
+    "current_state_of_health": "Generally good",
+    "state_of_health_explanation": "Occasional knee issues from work; no surgery planned and no long-term care issues reported.",
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will reviewed in 2020 by a solicitor; no lasting power of attorney currently set up.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "health_client_2": {
+    "current_state_of_health": null,
+    "state_of_health_explanation": null,
+    "smoker": null,
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": null,
+    "information_about_will": null,
+    "power_of_attorney": null,
+    "details_of_individual_with_power_of_attorney": null
+  },
+  "objectives": "Retire at 65; preserve and grow capital for retirement; simplify property holdings; reduce tax over the next five years; consider selling the buy-to-let within up to five years; review whether to keep or sell the workshop and possibly lease it back; consolidate pensions and potentially simplify investments; improve business protection and continuity; consider inheritance planning, lifetime gifting, and setting up lasting power of attorney; maintain an accessible cash buffer and assess more cautious investment options."
+}

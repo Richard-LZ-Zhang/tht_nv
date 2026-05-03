@@ -1,0 +1,206 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Emma",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Emma",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "Daniel",
+    "middle_names": "",
+    "last_name": "Hughes",
+    "known_as": "Dan",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "24",
+    "street_name": "Blenheim Grove",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Leeds",
+    "county": "",
+    "country": "",
+    "move_in_date": "2021",
+    "previous_addresses": "Previously lived in Beeston."
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "",
+    "occupation": "Assistant Store Manager",
+    "employer": "Marks and Spencer",
+    "employment_started": "About 5 years ago",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Paid monthly. Net salary. Occasional overtime and sometimes a small non-guaranteed bonus. Has workplace pension and believes contributions may be via salary sacrifice."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "",
+    "occupation": "Police Constable",
+    "employer": "West Yorkshire Police",
+    "employment_started": "2016",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Paid monthly. Net salary. Occasional overtime and allowances. Member of police defined benefit pension scheme; no AVCs mentioned."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "£2,100 (approx.)",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client2",
+      "name": "Salary",
+      "amount": "£2,500 (approx.)",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "No other regular income disclosed. Both clients may receive occasional overtime; client1 may also receive a small non-guaranteed bonus.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Car finance",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "Committed",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Student loan",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "Committed",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "client2",
+        "name": "Student loan",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "Committed",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": "£1,200+ (approx.)",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "£200+ (approx.)",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities and broadband",
+        "amount": "£200+ (approx.)",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Workplace pension",
+      "provider": "Marks and Spencer",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "Defined benefit pension",
+      "provider": "Police pension scheme",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client1 has a current workplace pension through Marks and Spencer and thinks contributions are around 5% to 6%; investment choice likely default fund. Client2 has a police defined benefit pension, believed to be career average, with annual statements received; no AVCs. Possible small legacy pensions also mentioned: client1 may have an old pot from a previous retail job (possibly Legal & General, uncertain), and client2 may have a small old pot from before joining the police (possibly Aviva, uncertain).",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Easy-access savings account",
+      "provider": "High street bank (unspecified)",
+      "value": "£8,500"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": "£4,200"
+    }
+  ],
+  "savings_and_investments_notes": "No other investments, shares, bonds, crypto, or property disclosed. Joint savings are fully accessible by both clients.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No health issues disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "No will currently in place; has thought about arranging one.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No health issues disclosed.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "No will currently in place.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Main goals are to build a larger emergency fund, save for a first-home deposit, and review pensions/contributions. They want an emergency fund of around 6 months of bills, possibly £10,000 to £12,000, and are targeting a house deposit of about £20,000 to £30,000 over the next 3 to 5 years. They prefer a cautious approach, keeping emergency and house-deposit money safe and accessible, with limited appetite for investment risk on short-term goals."
+}

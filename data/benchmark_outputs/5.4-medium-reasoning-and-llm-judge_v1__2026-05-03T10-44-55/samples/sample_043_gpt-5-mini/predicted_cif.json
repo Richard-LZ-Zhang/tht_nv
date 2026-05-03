@@ -1,0 +1,187 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "James",
+    "middle_names": "A.",
+    "last_name": "Walsh",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "12 April 1958",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "male",
+    "marital_status": "Widowed",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "12",
+    "street_name": "Pier View Road",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Bournemouth",
+    "county": "",
+    "country": "",
+    "move_in_date": "2005",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "United Kingdom",
+    "resident_for_tax": "United Kingdom",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Retired hotel business owner; occasional management consultant; manages property portfolio",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher rate in some years",
+    "notes": "Retired from full-time hotel business in 2019 after sale of majority of trading business. Continues occasional management consulting and oversees rental properties."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Defined benefit / final salary pension",
+      "amount": "£48,500",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£9,500",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Rental income",
+      "amount": "£38,400",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Investment income (dividends and interest)",
+      "amount": "£25,000",
+      "frequency": "Annually",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Client confirmed the listed recurring incomes are gross figures. SIPP withdrawals are ad hoc rather than fixed, currently around £15,000 to £20,000 a year when needed.",
+  "expenses": {
+    "loan_repayments": [],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Property maintenance and insurance",
+        "amount": "£12,000",
+        "frequency": "Annually",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "Defined benefit / final salary",
+      "provider": "Hotel pension scheme trustees",
+      "value": "£650,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "SIPP in drawdown",
+      "provider": "",
+      "value": "£420,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Defined benefit pension is paying £48,500 per year and is indexed. SIPP is already in drawdown; client has taken ad hoc withdrawals over recent years, with no transfers in the last year. Provider details to be confirmed from statements.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "Listed equities / equity funds",
+      "provider": "",
+      "value": "£1,200,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Cash ISAs",
+      "provider": "",
+      "value": "£85,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Investment properties (two residential, one commercial)",
+      "provider": "",
+      "value": "£2,800,000"
+    }
+  ],
+  "savings_and_investments_notes": "Property portfolio value is a market estimate from last year. All properties are owned outright and let. Client is concerned about concentration in equities and property, and is open to rebalancing, consolidation and diversification over time.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Generally healthy and active. No chronic conditions, no regular medication, and only occasional high blood pressure mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "No long-term care arrangements in place and no current concerns; client would review if circumstances changed.",
+    "will_exists": "Yes",
+    "information_about_will": "Will in place. Bulk of estate intended for daughter Claire Walsh, with some minor gifts to friends. Will is a few years old and has not been updated recently.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Claire Walsh (daughter, DOB 10/02/1986) is attorney under lasting power of attorney for health and property."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Preserve capital, maintain sufficient income for lifestyle, and leave an inheritance for family, primarily daughter Claire. Reduce tax where possible and review estate planning, including possible gifting and charitable bequest options. Explore downsizing in 3 to 5 years and model the effect on investments and income. Review options to reduce exposure to equity market volatility and concentration in property, while keeping flexibility. Client would like simple options, including partial annuity quotes, drawdown projections, and possible consolidation of holdings."
+}

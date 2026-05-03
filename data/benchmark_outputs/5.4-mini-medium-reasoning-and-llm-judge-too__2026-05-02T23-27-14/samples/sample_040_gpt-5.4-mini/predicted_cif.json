@@ -1,0 +1,195 @@
+{
+  "client_1": {
+    "title": null,
+    "first_name": "Daniel",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": "Dan",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "client_2": {
+    "title": null,
+    "first_name": "Melissa",
+    "middle_names": null,
+    "last_name": "Carter",
+    "known_as": "Melissa",
+    "pronouns": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "nationality": null,
+    "gender": null,
+    "legal_sex": null,
+    "marital_status": "Married",
+    "home_phone": null,
+    "mobile_phone": null,
+    "email_address": null
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": null,
+    "house_name_or_number": null,
+    "street_name": "N Campbell Ave",
+    "address_line_3": null,
+    "address_line_4": null,
+    "town_city": "Chicago",
+    "county": null,
+    "country": "United States",
+    "move_in_date": "2019",
+    "previous_addresses": null
+  },
+  "dependants": [
+    {
+      "name": "Ethan Carter",
+      "date_of_birth": null,
+      "dependent_until": null
+    },
+    {
+      "name": "Sophie Carter",
+      "date_of_birth": null,
+      "dependent_until": null
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Full-time employed",
+    "desired_retirement_age": null,
+    "occupation": "Marketing manager",
+    "employer": "BrightLine Media Group",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Monthly net pay about $5,400. Occasional small bonuses. 401(k) contributions have been inconsistent recently."
+  },
+  "employment_client_2": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes",
+    "national_insurance_number": null,
+    "employment_status": "Self-employed",
+    "desired_retirement_age": null,
+    "occupation": "Freelance graphic designer",
+    "employer": "Self-employed",
+    "employment_started": null,
+    "highest_rate_of_tax_paid": null,
+    "notes": "Average gross income about $1,200 per month, but variable. Contributions to retirement have been inconsistent."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$5,400",
+      "frequency": "Monthly",
+      "net_or_gross": "Net",
+      "timeframe": "Current"
+    },
+    {
+      "owner": "client2",
+      "name": "Freelance income",
+      "amount": "$1,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Average"
+    }
+  ],
+  "incomes_notes": "Daniel mentioned occasional small bonuses, but they do not budget on them. No other regular income was stated.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Auto loan",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "client1",
+        "name": "Credit card minimum payments",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Rent",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      },
+      {
+        "owner": "joint",
+        "name": "Utilities",
+        "amount": null,
+        "frequency": "Monthly",
+        "priority": null,
+        "timeframe": "Current"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "$42,000",
+      "policy_number": null
+    },
+    {
+      "owner": "client2",
+      "plan_type": "IRA",
+      "provider": "Vanguard",
+      "value": "$18,500",
+      "policy_number": null
+    }
+  ],
+  "pensions_notes": "Both pension contributions have been inconsistent. Daniel believes he is roughly contributing enough to get the match, but is not certain. Melissa contributes irregularly.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "High-yield and standard savings accounts",
+      "provider": null,
+      "value": "$6,500"
+    }
+  ],
+  "savings_and_investments_notes": "Joint, easy-access savings held in two accounts. No brokerage, crypto, or other investments were mentioned outside retirement accounts.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place, completed a couple of years ago.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Melissa said Daniel is her primary power of attorney. Daniel also has power of attorney in place, with Melissa as the reciprocal appointment."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": null,
+    "smoker": "No",
+    "cigarettes_per_day": null,
+    "smoker_since": null,
+    "long_term_care_needed": null,
+    "long_term_care_explanation": null,
+    "will_exists": "Yes",
+    "information_about_will": "Will in place, completed a couple of years ago.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Daniel is Melissa's primary power of attorney."
+  },
+  "objectives": "Tighten the budget, build a proper emergency fund, explore debt consolidation for the car loan and credit cards, and review retirement and protection planning so the household is better covered if one income stops."
+}

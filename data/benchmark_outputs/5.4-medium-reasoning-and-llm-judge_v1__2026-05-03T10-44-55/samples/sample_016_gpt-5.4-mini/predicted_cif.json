@@ -1,0 +1,194 @@
+{
+  "client_1": {
+    "title": "",
+    "first_name": "Emily",
+    "middle_names": "",
+    "last_name": "Harris",
+    "known_as": "Em",
+    "pronouns": "she/her",
+    "date_of_birth": "1993-08-14",
+    "place_of_birth": "Milwaukee, Wisconsin",
+    "nationality": "American",
+    "gender": "Female",
+    "legal_sex": "",
+    "marital_status": "Divorced",
+    "home_phone": "",
+    "mobile_phone": "312-555-0184",
+    "email_address": "emily.harris@example.com"
+  },
+  "client_2": {
+    "title": "",
+    "first_name": "",
+    "middle_names": "",
+    "last_name": "",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Renting",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "N Richmond St",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "Chicago",
+    "county": "",
+    "country": "USA",
+    "move_in_date": "Approximately 2 to 2.5 years ago, after divorce",
+    "previous_addresses": ""
+  },
+  "dependants": [
+    {
+      "name": "Noah",
+      "date_of_birth": "",
+      "dependent_until": ""
+    },
+    {
+      "name": "Lily",
+      "date_of_birth": "",
+      "dependent_until": ""
+    }
+  ],
+  "employment_client_1": {
+    "country_domiciled": "United States",
+    "resident_for_tax": "Yes - US",
+    "national_insurance_number": "",
+    "employment_status": "Employed full-time",
+    "desired_retirement_age": "",
+    "occupation": "Program Manager",
+    "employer": "Lakeview Community Outreach",
+    "employment_started": "2019-04-01",
+    "highest_rate_of_tax_paid": "",
+    "notes": "Paid biweekly. Works in Chicago area with in-person/hybrid pattern. Employer offers 401(k) match and client contributes enough to receive the match."
+  },
+  "employment_client_2": {
+    "country_domiciled": "",
+    "resident_for_tax": "",
+    "national_insurance_number": "",
+    "employment_status": "",
+    "desired_retirement_age": "",
+    "occupation": "",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "",
+    "notes": ""
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "Salary",
+      "amount": "$5,400",
+      "frequency": "monthly",
+      "net_or_gross": "gross",
+      "timeframe": "ongoing"
+    },
+    {
+      "owner": "client1",
+      "name": "Child support",
+      "amount": "$650",
+      "frequency": "monthly",
+      "net_or_gross": "net",
+      "timeframe": "ongoing"
+    }
+  ],
+  "incomes_notes": "Bonus may be paid occasionally but is not guaranteed and is excluded from planning numbers. Client estimated take-home pay at roughly $3,800 monthly.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "client1",
+        "name": "Federal student loan",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Credit card minimum payments",
+        "amount": "",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "client1",
+        "name": "Rent",
+        "amount": "$1,850",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      },
+      {
+        "owner": "client1",
+        "name": "Utilities / internet / mobile",
+        "amount": "$300-$350",
+        "frequency": "monthly",
+        "priority": "",
+        "timeframe": "ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "401(k)",
+      "provider": "Fidelity",
+      "value": "",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Client has one current workplace 401(k) with Fidelity. She contributes enough to receive the employer match. She believes contributions are pre-tax. No other significant pension arrangements identified.",
+  "savings_and_investments": [
+    {
+      "owner": "client1",
+      "investment_type": "High-yield savings account",
+      "provider": "Local bank",
+      "value": "$9,200"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Roth IRA",
+      "provider": "Vanguard",
+      "value": "$6,400"
+    }
+  ],
+  "savings_and_investments_notes": "High-yield savings is kept separate from day-to-day spending and is intended as the emergency fund. Client wants emergency savings held in cash and to build this to an initial target of around $15,000 / roughly 3 months' spending. No existing education savings/529 plans.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "No ongoing medical issues; generally healthy.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "No",
+    "information_about_will": "No will currently in place. Client said her sister would likely be the main person to look after the children if something happened to her.",
+    "power_of_attorney": "No",
+    "details_of_individual_with_power_of_attorney": "Client said her sister Danielle would probably handle finances/practical matters if needed, but nothing is formalized."
+  },
+  "health_client_2": {
+    "current_state_of_health": "",
+    "state_of_health_explanation": "",
+    "smoker": "",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "",
+    "long_term_care_explanation": "",
+    "will_exists": "",
+    "information_about_will": "",
+    "power_of_attorney": "",
+    "details_of_individual_with_power_of_attorney": ""
+  },
+  "objectives": "Primary objective is to build a proper emergency fund, with an initial target of about $15,000 / around 3 months of spending, and to automate savings. Secondary objectives are to start children's education savings (likely 529-style planning), review whether current retirement/401(k) contributions are appropriate, and arrange life insurance so the children and debts would be covered if she died. Client wants these areas reviewed together as one connected plan."
+}

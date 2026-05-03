@@ -1,0 +1,238 @@
+{
+  "client_1": {
+    "title": "Mr",
+    "first_name": "Julian",
+    "middle_names": "Peter",
+    "last_name": "Harrington",
+    "known_as": "Jules",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "client_2": {
+    "title": "Mrs",
+    "first_name": "Helen",
+    "middle_names": "Anne",
+    "last_name": "Harrington",
+    "known_as": "",
+    "pronouns": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "nationality": "British",
+    "gender": "",
+    "legal_sex": "",
+    "marital_status": "Married",
+    "home_phone": "",
+    "mobile_phone": "",
+    "email_address": ""
+  },
+  "current_address": {
+    "ownership_status": "Owned outright",
+    "postcode": "",
+    "house_name_or_number": "",
+    "street_name": "Arundel Gardens",
+    "address_line_3": "",
+    "address_line_4": "",
+    "town_city": "London",
+    "county": "",
+    "country": "UK",
+    "move_in_date": "2018",
+    "previous_addresses": ""
+  },
+  "dependants": [],
+  "employment_client_1": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Creative director; marketing consultant",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Fully retired. Previously worked in advertising and later as a marketing consultant."
+  },
+  "employment_client_2": {
+    "country_domiciled": "UK",
+    "resident_for_tax": "UK",
+    "national_insurance_number": "",
+    "employment_status": "Retired",
+    "desired_retirement_age": "",
+    "occupation": "Publishing operations manager",
+    "employer": "",
+    "employment_started": "",
+    "highest_rate_of_tax_paid": "Higher rate",
+    "notes": "Retired."
+  },
+  "incomes": [
+    {
+      "owner": "client1",
+      "name": "State Pension",
+      "amount": "£1,020",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "In payment"
+    },
+    {
+      "owner": "client2",
+      "name": "State Pension",
+      "amount": "£860",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "In payment"
+    },
+    {
+      "owner": "joint",
+      "name": "Defined benefit pension",
+      "amount": "£2,950",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Investment income (dividends and bond interest)",
+      "amount": "£1,200",
+      "frequency": "Monthly",
+      "net_or_gross": "Gross",
+      "timeframe": "Ongoing"
+    },
+    {
+      "owner": "joint",
+      "name": "Rental income",
+      "amount": "",
+      "frequency": "",
+      "net_or_gross": "",
+      "timeframe": "Ongoing"
+    }
+  ],
+  "incomes_notes": "Income is mostly pooled into a joint account. Current income largely covers spending, with occasional top-ups from savings/cash reserves. The £1,200 monthly investment income excludes rental income.",
+  "expenses": {
+    "loan_repayments": [
+      {
+        "owner": "joint",
+        "name": "Rental property finance / mortgages",
+        "amount": "",
+        "frequency": "",
+        "priority": "",
+        "timeframe": "Ongoing"
+      }
+    ],
+    "housing_expenses": [
+      {
+        "owner": "joint",
+        "name": "Council tax",
+        "amount": "",
+        "frequency": "Monthly",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      },
+      {
+        "owner": "joint",
+        "name": "Property maintenance (home and rentals)",
+        "amount": "",
+        "frequency": "As and when",
+        "priority": "Essential",
+        "timeframe": "Ongoing"
+      }
+    ]
+  },
+  "pensions": [
+    {
+      "owner": "client1",
+      "plan_type": "SIPP",
+      "provider": "",
+      "value": "Approx. £400,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "client1",
+      "plan_type": "Final salary pension",
+      "provider": "BBC",
+      "value": "",
+      "policy_number": ""
+    },
+    {
+      "owner": "client2",
+      "plan_type": "SIPP",
+      "provider": "",
+      "value": "Approx. £250,000-£300,000",
+      "policy_number": ""
+    },
+    {
+      "owner": "joint",
+      "plan_type": "Drawdown arrangement",
+      "provider": "",
+      "value": "Approx. £650,000-£700,000",
+      "policy_number": ""
+    }
+  ],
+  "pensions_notes": "Approximate values only. Julian also has a BBC final salary pension that is difficult to value as a pot; the related pension income includes survivor benefits. There may be one tiny old pension for Julian but it was described as not material.",
+  "savings_and_investments": [
+    {
+      "owner": "joint",
+      "investment_type": "Cash ISA",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Stocks and Shares ISA",
+      "provider": "",
+      "value": ""
+    },
+    {
+      "owner": "joint",
+      "investment_type": "General Investment Account",
+      "provider": "",
+      "value": "Approx. £175,000"
+    },
+    {
+      "owner": "client1",
+      "investment_type": "Premium Bonds",
+      "provider": "NS&I",
+      "value": "Approx. £25,000-£30,000"
+    },
+    {
+      "owner": "joint",
+      "investment_type": "Rental property equity / buy-to-lets",
+      "provider": "",
+      "value": "Approx. £750,000+"
+    }
+  ],
+  "savings_and_investments_notes": "Joint cash ISA and joint stocks and shares ISA held; combined ISA value estimated at approximately £280,000. Property holdings include equity in one rental property plus two additional jointly held buy-to-lets. Properties are mostly paid down but not entirely, and ongoing maintenance is a consideration.",
+  "health_client_1": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Good overall health; no major issues mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills reviewed in 2022.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Helen is attorney; their two adult children are replacement attorneys."
+  },
+  "health_client_2": {
+    "current_state_of_health": "Good",
+    "state_of_health_explanation": "Pretty good overall; nothing major mentioned.",
+    "smoker": "No",
+    "cigarettes_per_day": "",
+    "smoker_since": "",
+    "long_term_care_needed": "No",
+    "long_term_care_explanation": "",
+    "will_exists": "Yes",
+    "information_about_will": "Mirror wills reviewed in 2022.",
+    "power_of_attorney": "Yes",
+    "details_of_individual_with_power_of_attorney": "Julian is attorney; their two adult children are replacement attorneys."
+  },
+  "objectives": "Maintain a low-volatility income in retirement, keep good liquidity/cash reserves for travel, family holiday plans, house and rental property maintenance, and avoid being forced to sell investments during market falls. Prefer steady income and flexibility over annuity-style certainty, with cautious exposure to markets rather than high risk."
+}
